@@ -93,9 +93,15 @@ export const rewisGesetzeLowerCased: RewisGesetze = Object.fromEntries(
 `;
 }
 
-async function main() {
+export async function main() {
 	console.log("Lade Bundesrecht von Rewis.io...");
-	const bundHtml = await fetchHtml(`${BASE_URL}/gesetze/`);
+	let bundHtml;
+	try {
+		bundHtml = await fetchHtml(`${BASE_URL}/gesetze/`);
+	} catch (e) {
+		console.warn(`Bundesrecht von Rewis.io konnte nicht geladen werden: ${e.message}. Bestehender Datenbestand bleibt erhalten.`);
+		return;
+	}
 	const bundLaws = extractCardsFromHtml(bundHtml);
 	console.log(`Gefunden: ${bundLaws.length} Bundesgesetze.`);
 
@@ -162,5 +168,6 @@ async function main() {
 	console.log(`Erfolgreich ${sortedEntries.length} Gesetze nach ${OUTPUT_FILE} geschrieben.`);
 }
 
-await main();
-
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+	await main();
+}
