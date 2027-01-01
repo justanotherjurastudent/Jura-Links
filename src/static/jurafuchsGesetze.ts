@@ -182,6 +182,16 @@ export const jurafuchsGesetze: Record<string, JurafuchsGesetz> = {
 		slug: "amtszeitenregelungsg-bb",
 		jurisdiction: "BB"
 	},
+	AnfG: {
+		title: "Gesetz \u00fcber die Anfechtung von Rechtshandlungen eines Schuldners au\u00dferhalb des Insolvenzverfahrens",
+		slug: "anfg",
+		jurisdiction: "DE"
+	},
+	"AnfG 1999": {
+		title: "Gesetz \u00fcber die Anfechtung von Rechtshandlungen eines Schuldners au\u00dferhalb des Insolvenzverfahrens",
+		slug: "anfg",
+		jurisdiction: "DE"
+	},
 	AO: {
 		title: "Abgabenordnung",
 		slug: "ao",
@@ -281,6 +291,11 @@ export const jurafuchsGesetze: Record<string, JurafuchsGesetz> = {
 		title: "Verordnung der Landesregierung \u00fcber die Arbeitszeit, den Urlaub, den Mutterschutz, die Elternzeit, die Pflegezeiten und den Arbeitsschutz der Beamtinnen, Beamten, Richterinnen und Richter (Arbeitszeit- und Urlaubsverordnung - AzUVO) vom 29. November 2005",
 		slug: "arbeitszeit--und-urlaubsvo-bw",
 		jurisdiction: "BW"
+	},
+	"BAf\u00f6G": {
+		title: "Bundesgesetz \u00fcber individuelle F\u00f6rderung der Ausbildung",
+		slug: "bafoeg",
+		jurisdiction: "DE"
 	},
 	"BAMG BE": {
 		title: "Gesetz \u00fcber die Rechtsverh\u00e4ltnisse der Bezirksamtsmitglieder (Bezirksamtsmitgliedergesetz - BAMG)",
@@ -510,6 +525,16 @@ export const jurafuchsGesetze: Record<string, JurafuchsGesetz> = {
 	BBauG: {
 		title: "Baugesetzbuch",
 		slug: "baugb",
+		jurisdiction: "DE"
+	},
+	BBG: {
+		title: "Bundesbeamtengesetz",
+		slug: "bbg",
+		jurisdiction: "DE"
+	},
+	"BBG 2009": {
+		title: "Bundesbeamtengesetz",
+		slug: "bbg",
 		jurisdiction: "DE"
 	},
 	"BbgAbfBodG BB": {
@@ -987,7 +1012,7 @@ export const jurafuchsGesetze: Record<string, JurafuchsGesetz> = {
 		slug: "bimschv_4",
 		jurisdiction: "DE"
 	},
-	"BImSchV 4 2013": {
+	"BImSchV 4 2026": {
 		title: "Vierte Verordnung zur Durchf\u00fchrung des Bundes-Immissionsschutzgesetzes",
 		slug: "bimschv_4",
 		jurisdiction: "DE"
@@ -1248,7 +1273,7 @@ export const jurafuchsGesetze: Record<string, JurafuchsGesetz> = {
 		jurisdiction: "DE"
 	},
 	"B\u00fcrgerinitiative-VO": {
-		title: "Verordnung (EU) 2019/788 des Europ\u00e4ischen Parlaments und des Ratesvom 17. April 2019\u00fcber die Europ\u00e4ische B\u00fcrgerinitiative",
+		title: "Verordnung (EU) 2019/788 des Europ\u00e4ischen Parlaments und des Ratesvom 17. April 2019\u00fcber die Europ\u00e4ische B\u00fcrgerinitiative(Text von Bedeutung f\u00fcr den EWR)",
 		slug: "buergerinitiative-vo",
 		jurisdiction: "EU"
 	},
@@ -1792,6 +1817,11 @@ export const jurafuchsGesetze: Record<string, JurafuchsGesetz> = {
 		slug: "geng",
 		jurisdiction: "DE"
 	},
+	GenTG: {
+		title: "Gesetz zur Regelung der Gentechnik",
+		slug: "gentg",
+		jurisdiction: "DE"
+	},
 	"Gerichtsverfassungsausf\u00fchrungsgesetz BY": {
 		title: "Gesetz zur Ausf\u00fchrung des Gerichtsverfassungsgesetzes und von Verfahrensgesetzen des Bundes",
 		slug: "bayaggvg",
@@ -1970,6 +2000,11 @@ export const jurafuchsGesetze: Record<string, JurafuchsGesetz> = {
 	GVGEG: {
 		title: "Einf\u00fchrungsgesetz zum Gerichtsverfassungsgesetz",
 		slug: "eggvg",
+		jurisdiction: "DE"
+	},
+	GWB: {
+		title: "Gesetz gegen Wettbewerbsbeschr\u00e4nkungen",
+		slug: "gwb",
 		jurisdiction: "DE"
 	},
 	"HAbwAG HE": {
@@ -2598,7 +2633,7 @@ export const jurafuchsGesetze: Record<string, JurafuchsGesetz> = {
 		jurisdiction: "BE"
 	},
 	"JustG NW": {
-		title: "Gesetz \u00fcber die Justiz im Land Nordrhein-Westfalen (Justizgesetz Nordrhein-Westfalen - JustG NRW)",
+		title: "Gesetz \u00fcber die Justiz im Land Nordrhein-Westfalen (Justizgesetz Nordrhein-Westfalen - JustG NRW) (Justizgesetz Nordrhein-Westfalen - JustG NRW)",
 		slug: "justizgesetz-nw",
 		jurisdiction: "NW"
 	},
@@ -2905,11 +2940,6 @@ export const jurafuchsGesetze: Record<string, JurafuchsGesetz> = {
 	"Landesfischereigesetz NW": {
 		title: "Landesfischereigesetz",
 		slug: "fischereig-nw",
-		jurisdiction: "NW"
-	},
-	"Landesforstgesetz f\u00fcr das Land Nordrhein-Westfalen NW": {
-		title: "Landesforstgesetz f\u00fcr das Land Nordrhein-Westfalen (Landesforstgesetz - LFoG)",
-		slug: "forstg-nw",
 		jurisdiction: "NW"
 	},
 	"Landesgleichstellungsgesetz HB": {
@@ -3373,7 +3403,7 @@ export const jurafuchsGesetze: Record<string, JurafuchsGesetz> = {
 		jurisdiction: "RP"
 	},
 	"LNatSchG NW": {
-		title: "Gesetz zum Schutz der Natur in Nordrhein-Westfalen (Landesnaturschutzgesetz \u2013 LNatSchG NRW)",
+		title: "Gesetz zum Schutz der Natur in Nordrhein-Westfalen (Landesnaturschutzgesetz - LNatSchG NRW)",
 		slug: "landesnaturschutzg-nw",
 		jurisdiction: "NW"
 	},
@@ -3702,15 +3732,15 @@ export const jurafuchsGesetze: Record<string, JurafuchsGesetz> = {
 		slug: "lwaldg-mv",
 		jurisdiction: "MV"
 	},
+	"LWaldG NW": {
+		title: "Waldgesetz f\u00fcr das Land Nordrhein-Westfalen (Landeswaldgesetz - LWaldG)",
+		slug: "forstg-nw",
+		jurisdiction: "NW"
+	},
 	"LWaldG SH": {
 		title: "Waldgesetz f\u00fcr das Land Schleswig-Holstein (Landeswaldgesetz - LWaldG) vom 5. Dezember 2004",
 		slug: "lwaldg-sh",
 		jurisdiction: "SH"
-	},
-	"LWG - NW": {
-		title: "Bekanntmachung der Neufassung des Wassergesetzes f\u00fcr das Land Nordrhein-Westfalen (Landeswassergesetz - LWG -)",
-		slug: "landeswasserg-nw",
-		jurisdiction: "NW"
 	},
 	"LWG BW": {
 		title: "Gesetz \u00fcber die Landtagswahlen (Landtagswahlgesetz - LWG) in der Fassung der Bekanntmachung vom 15. April 2005",
@@ -3721,6 +3751,11 @@ export const jurafuchsGesetze: Record<string, JurafuchsGesetz> = {
 		title: "Gesetz \u00fcber die Wahlen zum Landtag des Landes Hessen (Landtagswahlgesetz - LWG) in der Fassung der Bekanntmachung vom 14. Mai 2022",
 		slug: "lwg-he",
 		jurisdiction: "HE"
+	},
+	"LWG NW": {
+		title: "Bekanntmachung der Neufassung des Wassergesetzes f\u00fcr das Land Nordrhein-Westfalen (Landeswassergesetz - LWG)",
+		slug: "landeswasserg-nw",
+		jurisdiction: "NW"
 	},
 	"LWG RP": {
 		title: "Landeswassergesetz (LWG) vom 14. Juli 2015",
@@ -6232,11 +6267,6 @@ export const jurafuchsGesetze: Record<string, JurafuchsGesetz> = {
 		slug: "vgemo-bay",
 		jurisdiction: "BY"
 	},
-	"Verwaltungsvollstreckungsgesetz f\u00fcr das Land Nordr NW": {
-		title: "Verwaltungsvollstreckungsgesetz f\u00fcr das Land Nordrhein-Westfalen (Verwaltungsvollstreckungsgesetz NRW - VwVG NRW)",
-		slug: "verwaltungsvollstreckungsg-(land)-nw",
-		jurisdiction: "NW"
-	},
 	"VfGHG BY": {
 		title: "Gesetz \u00fcber den Bayerischen Verfassungsgerichtshof",
 		slug: "vfghg-bay",
@@ -6362,6 +6392,11 @@ export const jurafuchsGesetze: Record<string, JurafuchsGesetz> = {
 		slug: "vwvg",
 		jurisdiction: "DE"
 	},
+	"VwVG NW": {
+		title: "Verwaltungsvollstreckungsgesetz f\u00fcr das Land Nordrhein-Westfalen ((Verwaltungsvollstreckungsgesetz NRW - VwVG NRW)",
+		slug: "verwaltungsvollstreckungsg-(land)-nw",
+		jurisdiction: "NW"
+	},
 	"VwVG ST": {
 		title: "Verwaltungsvollstreckungsgesetz des Landes Sachsen-Anhalt (VwVG LSA) in der Fassung der Bekanntmachung vom 20. Februar 2015",
 		slug: "vwvg-lsa",
@@ -6376,6 +6411,16 @@ export const jurafuchsGesetze: Record<string, JurafuchsGesetz> = {
 		title: "Verordnung \u00fcber die Kosten im Verwaltungsvollzugsverfahren (Verwaltungsvollzugskostenverordnung - VwVKVO M-V) vom 28. M\u00e4rz 2012",
 		slug: "vwvkvo-m-v",
 		jurisdiction: "MV"
+	},
+	VwZG: {
+		title: "Verwaltungszustellungsgesetz",
+		slug: "vwzg",
+		jurisdiction: "DE"
+	},
+	"VwZG 2005": {
+		title: "Verwaltungszustellungsgesetz",
+		slug: "vwzg",
+		jurisdiction: "DE"
 	},
 	"VwZVG BY": {
 		title: "Bayerisches Verwaltungszustellungs- und Vollstreckungsgesetz",

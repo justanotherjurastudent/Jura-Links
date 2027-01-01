@@ -186,7 +186,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Approbationsordnung f\u00fcr \u00c4rzte",
 		slug: "appro-2002",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261110"
 	},
 	AbgG: {
 		title: "Gesetz \u00fcber die Rechtsverh\u00e4ltnisse der Mitglieder des Deutschen Bundestages",
@@ -306,7 +306,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber den Verkehr mit Arzneimitteln",
 		slug: "amg-1976",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261117"
 	},
 	"AN-Freiz\u00fcg-VO": {
 		title: "Verordnung (EU) Nr. 492/2011 des Europ\u00e4ischen Parlaments und des Rates vom 5. April 2011 \u00fcber die Freiz\u00fcgigkeit der Arbeitnehmer innerhalb der Union",
@@ -336,13 +336,13 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Abgabenordnung",
 		slug: "ao-1977",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	"AO BUND": {
 		title: "Abgabenordnung",
 		slug: "ao-1977",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	"AO SH": {
 		title: "Amtsordnung f\u00fcr Schleswig-Holstein",
@@ -354,7 +354,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Arbeitsgerichtsgesetz",
 		slug: "arbgg",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	ArbnErfG: {
 		title: "Gesetz \u00fcber Arbeitnehmererfindungen",
@@ -408,7 +408,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Asylbewerberleistungsgesetz",
 		slug: "asylblg",
 		jurisdiction: "bund",
-		lastUpdated: "20260827"
+		lastUpdated: "20261117"
 	},
 	AsylG: {
 		title: "Asylgesetz",
@@ -438,13 +438,13 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber den Aufenthalt, die Erwerbst\u00e4tigkeit und die Integration von Ausl\u00e4ndern im Bundesgebiet",
 		slug: "aufenthg-2004",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	AufenthV: {
 		title: "Aufenthaltsverordnung",
 		slug: "aufenthv",
 		jurisdiction: "bund",
-		lastUpdated: "20260827"
+		lastUpdated: "20261110"
 	},
 	AUG: {
 		title: "Gesetz zur Geltendmachung von Unterhaltsanspr\u00fcchen im Verkehr mit ausl\u00e4ndischen Staaten",
@@ -516,7 +516,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Bundes\u00e4rzteordnung",
 		slug: "b-o",
 		jurisdiction: "bund",
-		lastUpdated: "20260827"
+		lastUpdated: "20261110"
 	},
 	BattDG: {
 		title: "Gesetz zur Durchf\u00fchrung der Verordnung (EU) 2023/1542 betreffend Batterien und Altbatterien",
@@ -894,7 +894,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Bundesbesoldungsgesetz",
 		slug: "bbesg",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261110"
 	},
 	BBG: {
 		title: "Bundesbeamtengesetz",
@@ -1056,7 +1056,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Allgemeine Verordnung zum Beschussgesetz",
 		slug: "beschussv",
 		jurisdiction: "bund",
-		lastUpdated: "20260603"
+		lastUpdated: "20261110"
 	},
 	BeschV: {
 		title: "Verordnung \u00fcber die Besch\u00e4ftigung von Ausl\u00e4nderinnen und Ausl\u00e4ndern",
@@ -1086,7 +1086,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Bewertungsgesetz",
 		slug: "bewg",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	BezO: {
 		title: "Bezirksordnung f\u00fcr den Freistaat Bayern",
@@ -1152,13 +1152,13 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Einf\u00fchrungsgesetz zum B\u00fcrgerlichen Gesetzbuche",
 		slug: "bgbeg",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	BGebG: {
 		title: "Gesetz \u00fcber Geb\u00fchren und Auslagen des Bundes",
 		slug: "bgebg",
 		jurisdiction: "bund",
-		lastUpdated: "20260827"
+		lastUpdated: "20261110"
 	},
 	BHO: {
 		title: "Bundeshaushaltsordnung",
@@ -1170,7 +1170,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz zum Schutz vor sch\u00e4dlichen Umwelteinwirkungen durch Luftverunreinigungen, Ger\u00e4usche, Ersch\u00fctterungen und \u00e4hnliche Vorg\u00e4nge",
 		slug: "bimschg",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	BJagdG: {
 		title: "Bundesjagdgesetz",
@@ -1182,7 +1182,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber das Bundeskriminalamt und die Zusammenarbeit des Bundes und der L\u00e4nder in kriminalpolizeilichen Angelegenheiten",
 		slug: "bkag-2018",
 		jurisdiction: "bund",
-		lastUpdated: "20260713"
+		lastUpdated: "20261117"
 	},
 	BKatV: {
 		title: "Verordnung \u00fcber die Erteilung einer Verwarnung, Regels\u00e4tze f\u00fcr Geldbu\u00dfen und die Anordnung eines Fahrverbotes wegen Ordnungswidrigkeiten im Stra\u00dfenverkehr",
@@ -1212,7 +1212,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Bundesmeldegesetz",
 		slug: "bmg",
 		jurisdiction: "bund",
-		lastUpdated: "20260827"
+		lastUpdated: "20261117"
 	},
 	BMinG: {
 		title: "Gesetz \u00fcber die Rechtsverh\u00e4ltnisse der Mitglieder der Bundesregierung",
@@ -1252,9 +1252,9 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 	},
 	BPolG: {
 		title: "Gesetz \u00fcber die Bundespolizei",
-		slug: "bgsg-1994",
+		slug: "bpolg",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261117"
 	},
 	BRAO: {
 		title: "Bundesrechtsanwaltsordnung",
@@ -1386,7 +1386,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber den Verkehr mit Bet\u00e4ubungsmitteln",
 		slug: "btmg-1981",
 		jurisdiction: "bund",
-		lastUpdated: "20260713"
+		lastUpdated: "20261110"
 	},
 	BtOG: {
 		title: "Betreuungsorganisationsgesetz",
@@ -1464,7 +1464,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber den rechtlichen Schutz von Design",
 		slug: "geschmmg-2004",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261110"
 	},
 	DRiG: {
 		title: "Deutsches Richtergesetz",
@@ -1518,7 +1518,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Eisenbahn-Bau- und Betriebsordnung",
 		slug: "ebo",
 		jurisdiction: "bund",
-		lastUpdated: "20260827"
+		lastUpdated: "20261110"
 	},
 	"EEG 2023": {
 		title: "Gesetz f\u00fcr den Ausbau erneuerbarer Energien",
@@ -1800,7 +1800,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit",
 		slug: "famfg",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	FamGKG: {
 		title: "Gesetz \u00fcber Gerichtskosten in Familiensachen",
@@ -1818,19 +1818,19 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Verordnung \u00fcber die Zulassung von Personen zum Stra\u00dfenverkehr",
 		slug: "fev-2010",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	FGO: {
 		title: "Finanzgerichtsordnung",
 		slug: "fgo",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	FinDAG: {
 		title: "Gesetz \u00fcber die Bundesanstalt f\u00fcr Finanzdienstleistungsaufsicht",
 		slug: "findag",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	FinDAGebV: {
 		title: "Besondere Geb\u00fchrenverordnung des Bundesministeriums der Finanzen zur Finanzdienstleistungsaufsicht",
@@ -1848,7 +1848,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber die allgemeine Freiz\u00fcgigkeit von Unionsb\u00fcrgern",
 		slug: "freiz-gg-eu-2004",
 		jurisdiction: "bund",
-		lastUpdated: "20260827"
+		lastUpdated: "20261110"
 	},
 	FStrG: {
 		title: "Bundesfernstra\u00dfengesetz",
@@ -1884,7 +1884,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Verordnung \u00fcber die Zulassung von Fahrzeugen zum Stra\u00dfenverkehr",
 		slug: "fzv-2023",
 		jurisdiction: "bund",
-		lastUpdated: "20260827"
+		lastUpdated: "20261110"
 	},
 	"G 10": {
 		title: "Gesetz zur Beschr\u00e4nkung des Brief-, Post- und Fernmeldegeheimnisses",
@@ -1962,7 +1962,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber genetische Untersuchungen bei Menschen",
 		slug: "gendg",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261110"
 	},
 	GenG: {
 		title: "Gesetz betreffend die Erwerbs- und Wirtschaftsgenossenschaften",
@@ -1974,7 +1974,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz zur Regelung der Gentechnik",
 		slug: "gentg",
 		jurisdiction: "bund",
-		lastUpdated: "20260603"
+		lastUpdated: "20261117"
 	},
 	GerOrgG: {
 		title: "Landesgesetz \u00fcber die Gliederung und die Bezirke der Gerichte",
@@ -2142,13 +2142,13 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Grundsteuergesetz",
 		slug: "grstg-1973",
 		jurisdiction: "bund",
-		lastUpdated: "20260305"
+		lastUpdated: "20261110"
 	},
 	GVG: {
 		title: "Gerichtsverfassungsgesetz",
 		slug: "gvg",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	GVGEG: {
 		title: "Einf\u00fchrungsgesetz zum Gerichtsverfassungsgesetz",
@@ -2160,7 +2160,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz gegen Wettbewerbsbeschr\u00e4nkungen",
 		slug: "gwb",
 		jurisdiction: "bund",
-		lastUpdated: "20260827"
+		lastUpdated: "20261110"
 	},
 	GwG: {
 		title: "Gesetz \u00fcber das Aufsp\u00fcren von Gewinnen aus schweren Straftaten",
@@ -2256,7 +2256,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Einf\u00fchrungsgesetz zum Handelsgesetzbuch",
 		slug: "hgbeg",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261110"
 	},
 	HGO: {
 		title: "Hessische Gemeindeordnung",
@@ -2370,7 +2370,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber die Werbung auf dem Gebiete des Heilwesens",
 		slug: "heilmwerbg",
 		jurisdiction: "bund",
-		lastUpdated: "20260713"
+		lastUpdated: "20261117"
 	},
 	HwO: {
 		title: "Gesetz zur Ordnung des Handwerks",
@@ -2388,7 +2388,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz zur Verh\u00fctung und Bek\u00e4mpfung von Infektionskrankheiten beim Menschen",
 		slug: "ifsg",
 		jurisdiction: "bund",
-		lastUpdated: "20260713"
+		lastUpdated: "20261117"
 	},
 	IHKG: {
 		title: "Gesetz zur vorl\u00e4ufigen Regelung des Rechts der Industrie- und Handelskammern",
@@ -2412,7 +2412,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber die internationale Rechtshilfe in Strafsachen",
 		slug: "irg",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261110"
 	},
 	IStGHG: {
 		title: "Gesetz \u00fcber die Zusammenarbeit mit dem Internationalen Strafgerichtshof",
@@ -2526,7 +2526,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz zum Umgang mit Konsumcannabis",
 		slug: "kcang",
 		jurisdiction: "bund",
-		lastUpdated: "20260305"
+		lastUpdated: "20261110"
 	},
 	KfzPflVV: {
 		title: "Verordnung \u00fcber den Versicherungsschutz in der Kraftfahrzeug-Haftpflichtversicherung",
@@ -2604,7 +2604,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz zur F\u00f6rderung der Kreislaufwirtschaft und Sicherung der umweltvertr\u00e4glichen Bewirtschaftung von Abf\u00e4llen",
 		slug: "krwg",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261117"
 	},
 	KSchG: {
 		title: "K\u00fcndigungsschutzgesetz",
@@ -2892,13 +2892,13 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Luftsicherheitsgesetz",
 		slug: "luftsig",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261110"
 	},
 	LuftVG: {
 		title: "Luftverkehrsgesetz",
 		slug: "luftvg",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	LuftVGBV: {
 		title: "Verordnung \u00fcber die Beleihung juristischer Personen des privaten Rechts gem\u00e4\u00df \u00a7 30a des Luftverkehrsgesetzes",
@@ -3030,7 +3030,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber den Schutz von Marken und sonstigen Kennzeichen",
 		slug: "markeng",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	MarkenV: {
 		title: "Verordnung zur Ausf\u00fchrung des Markengesetzes",
@@ -3162,7 +3162,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Neue-psychoaktive-Stoffe-Gesetz",
 		slug: "npsg",
 		jurisdiction: "bund",
-		lastUpdated: "20260602"
+		lastUpdated: "20261110"
 	},
 	NVwKostG: {
 		title: "Nieders\u00e4chsisches Verwaltungskostengesetz",
@@ -3270,7 +3270,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber Ordnungswidrigkeiten",
 		slug: "owig-1968",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261117"
 	},
 	PAG: {
 		title: "Gesetz \u00fcber die Aufgaben und Befugnisse der Bayerischen Polizei",
@@ -3288,7 +3288,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Preisangabenverordnung",
 		slug: "pangv-2022",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	PAO: {
 		title: "Patentanwaltsordnung",
@@ -3318,7 +3318,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Passgesetz",
 		slug: "pa-g-1986",
 		jurisdiction: "bund",
-		lastUpdated: "20260827"
+		lastUpdated: "20261110"
 	},
 	PatG: {
 		title: "Patentgesetz",
@@ -3330,7 +3330,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber die Kosten des Deutschen Patent- und Markenamts und des Bundespatentgerichts",
 		slug: "patkostg",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261110"
 	},
 	PatV: {
 		title: "Verordnung zum Verfahren in Patentsachen vor dem Deutschen Patent- und Markenamt",
@@ -3474,7 +3474,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber die Haftung f\u00fcr fehlerhafte Produkte",
 		slug: "prodhaftg",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261110"
 	},
 	PStG: {
 		title: "Personenstandsgesetz",
@@ -3912,7 +3912,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Sozialgesetzbuch (SGB) Zweites Buch (II) - Grundsicherung f\u00fcr Arbeitsuchende",
 		slug: "sgb-2",
 		jurisdiction: "bund",
-		lastUpdated: "20260827"
+		lastUpdated: "20261110"
 	},
 	"SGB 3": {
 		title: "Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsf\u00f6rderung - (Artikel 1 des Gesetzes vom 24. M\u00e4rz 1997, BGBl. I S. 594)",
@@ -3930,7 +3930,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Sozialgesetzbuch (SGB) F\u00fcnftes Buch (V) - Gesetzliche Krankenversicherung - (Artikel 1 des Gesetzes v. 20. Dezember 1988, BGBl. I S. 2477)",
 		slug: "sgb-5",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261117"
 	},
 	"SGB 6": {
 		title: "Sozialgesetzbuch (SGB) Sechstes Buch (VI) - Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes v. 18. Dezember 1989, BGBl. I S. 2261, 1990 I S. 1337)",
@@ -3972,7 +3972,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Sozialgerichtsgesetz",
 		slug: "sgg",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	SiGjurVD: {
 		title: "Gesetz zur Sicherung des juristischen Vorbereitungsdienstes",
@@ -4098,13 +4098,13 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Strafproze\u00dfordnung",
 		slug: "stpo",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	StPOEG: {
 		title: "Einf\u00fchrungsgesetz zur Strafproze\u00dfordnung",
 		slug: "stpoeg",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261110"
 	},
 	StrEG: {
 		title: "Gesetz \u00fcber die Entsch\u00e4digung f\u00fcr Strafverfolgungsma\u00dfnahmen",
@@ -4116,7 +4116,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz zum Schutz vor der sch\u00e4dlichen Wirkung ionisierender Strahlung",
 		slug: "strlschg",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261110"
 	},
 	StrlSchV: {
 		title: "Verordnung zum Schutz vor der sch\u00e4dlichen Wirkung ionisierender Strahlung",
@@ -4128,7 +4128,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Stra\u00dfenverkehrsgesetz",
 		slug: "stvg",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	StVO: {
 		title: "Stra\u00dfenverkehrs-Ordnung",
@@ -4140,7 +4140,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber den Vollzug der Freiheitsstrafe und der freiheitsentziehenden Ma\u00dfregeln der Besserung und Sicherung",
 		slug: "stvollzg",
 		jurisdiction: "bund",
-		lastUpdated: "20260618"
+		lastUpdated: "20261110"
 	},
 	StVZO: {
 		title: "Stra\u00dfenverkehrs-Zulassungs-Ordnung",
@@ -4338,13 +4338,13 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Telekommunikationsgesetz",
 		slug: "tkg-2021",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	"TK\u00dcV": {
 		title: "Verordnung \u00fcber die technische und organisatorische Umsetzung von Ma\u00dfnahmen zur \u00dcberwachung der Telekommunikation",
 		slug: "tk-v-2005",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261110"
 	},
 	TPG: {
 		title: "Gesetz \u00fcber die Spende, Entnahme und \u00dcbertragung von Organen und Geweben",
@@ -4386,7 +4386,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz \u00fcber Unterlassungsklagen bei Verbraucherrechts- und anderen Verst\u00f6\u00dfen",
 		slug: "uklag",
 		jurisdiction: "bund",
-		lastUpdated: "20260702"
+		lastUpdated: "20261110"
 	},
 	UmweltHG: {
 		title: "Umwelthaftungsgesetz",
@@ -4440,7 +4440,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Umweltstatistikgesetz",
 		slug: "ustatg-2005",
 		jurisdiction: "bund",
-		lastUpdated: "20260305"
+		lastUpdated: "20261110"
 	},
 	UStDV: {
 		title: "Umsatzsteuer-Durchf\u00fchrungsverordnung",
@@ -4464,7 +4464,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz gegen den unlauteren Wettbewerb",
 		slug: "uwg-2004",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	UZwG: {
 		title: "Gesetz \u00fcber den unmittelbaren Zwang bei Aus\u00fcbung \u00f6ffentlicher Gewalt durch Vollzugsbeamte des Bundes",
@@ -4680,7 +4680,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Verwaltungsgerichtsordnung",
 		slug: "vwgo",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	VwKostG: {
 		title: "Verwaltungskostengesetz des Landes Schleswig-Holstein",
@@ -4860,7 +4860,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Waffengesetz",
 		slug: "waffg-2002",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261110"
 	},
 	WahlPrG: {
 		title: "Wahlpr\u00fcfungsgesetz",
@@ -4902,7 +4902,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz zur Ordnung des Wasserhaushalts",
 		slug: "whg-2009",
 		jurisdiction: "bund",
-		lastUpdated: "20261023"
+		lastUpdated: "20261110"
 	},
 	WiBeZustVO: {
 		title: "Landesverordnung \u00fcber die Zust\u00e4ndigkeit f\u00fcr Widerspruchsbescheide",
@@ -5028,7 +5028,7 @@ export const gesetzeIoGesetze: Record<string, GesetzeIoGesetz> = {
 		title: "Gesetz, betreffend die Einf\u00fchrung der Zivilproze\u00dfordnung",
 		slug: "zpoeg",
 		jurisdiction: "bund",
-		lastUpdated: "20260507"
+		lastUpdated: "20261110"
 	},
 	ZustG: {
 		title: "Zust\u00e4ndigkeitsgesetz",

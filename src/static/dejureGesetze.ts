@@ -1,8 +1,11 @@
 // Automatisch erzeugt mit `node src/static/updateDejureGesetze.mjs`. Bitte nicht von Hand bearbeiten.
 
 export const dejureGesetze = {
-	"A\\\\u00dcG": {
+	"A\\\\\\\\u00dcG": {
 		title: "Gesetz zur Regelung der Arbeitnehmer\u00fcberlassung",
+	},
+	"A\\u00dcG": {
+		title: "Arbeitnehmer\u00fcberlassungsgesetz",
 	},
 	AAG: {
 		title: "Gesetz \u00fcber den Ausgleich der Arbeitgeberaufwendungen f\u00fcr Entgeltfortzahlung",
@@ -76,7 +79,10 @@ export const dejureGesetze = {
 	"A\u00dcG": {
 		title: "Arbeitnehmer\u00fcberlassungsgesetz",
 	},
-	"B\\\\u00f6rsG": {
+	"B\\\\\\\\u00f6rsG": {
+		title: "B\u00f6rsengesetz",
+	},
+	"B\\u00f6rsG": {
 		title: "B\u00f6rsengesetz",
 	},
 	BauFordSiG: {
@@ -91,8 +97,11 @@ export const dejureGesetze = {
 	BauPG: {
 		title: "Gesetz \u00fcber das Inverkehrbringen von und den freien Warenverkehr mit Bauprodukten zur Umsetzung der Richtlinie 89/106/EWG des Rates vom 21. Dezember 1988 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten \u00fcber Bauprodukte und andere Rechtsakte der Europ\u00e4ischen Gemeinschaft",
 	},
-	"BauPr\\\\u00fcfVO": {
+	"BauPr\\\\\\\\u00fcfVO": {
 		title: "Verordnung des Wirtschaftsministeriums \u00fcber die bautechnische Pr\u00fcfung baulicher Anlagen",
+	},
+	"BauPr\\u00fcfVO": {
+		title: "Baupr\u00fcfverordnung",
 	},
 	"BauPr\u00fcfVO": {
 		title: "Baupr\u00fcfverordnung",
@@ -220,8 +229,11 @@ export const dejureGesetze = {
 	EEG: {
 		title: "Gesetz f\u00fcr den Vorrang Erneuerbarer Energien",
 	},
-	"EEW\\\\u00e4rmeG": {
+	"EEW\\\\\\\\u00e4rmeG": {
 		title: "Gesetz zur F\u00f6rderung Erneuerbarer Energien im W\u00e4rmebereich",
+	},
+	"EEW\\u00e4rmeG": {
+		title: "Erneuerbare-Energien-W\u00e4rmegesetz",
 	},
 	"EEW\u00e4rmeG": {
 		title: "Erneuerbare-Energien-W\u00e4rmegesetz",
@@ -277,8 +289,11 @@ export const dejureGesetze = {
 	"EU-VSchDG": {
 		title: "Gesetz zur Durchf\u00fchrung der Verordnung (EU) 2017/2394 des Europ\u00e4ischen Parlaments und des Rates \u00fcber die Zusammenarbeit zwischen den f\u00fcr die Durchsetzung der Verbraucherschutzgesetze zust\u00e4ndigen nationalen Beh\u00f6rden und zur Aufhebung der Verordnung (EG) Nr. 2006/2004",
 	},
-	"EuGV\\\\u00dc": {
+	"EuGV\\\\\\\\u00dc": {
 		title: "\u00dcbereinkommen \u00fcber die gerichtliche Zust\u00e4ndigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen",
+	},
+	"EuGV\\u00dc": {
+		title: "EuGV\u00dc",
 	},
 	"EuGV\u00dc": {
 		title: "EuGV\u00dc",
@@ -298,8 +313,11 @@ export const dejureGesetze = {
 	EVPG: {
 		title: "Gesetz \u00fcber die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte",
 	},
-	"EW\\\\u00e4rmeG": {
+	"EW\\\\\\\\u00e4rmeG": {
 		title: "Gesetz zur Nutzung erneuerbarer W\u00e4rmeenergie in Baden-W\u00fcrttemberg",
+	},
+	"EW\\u00e4rmeG": {
+		title: "Erneuerbare-W\u00e4rme-Gesetz",
 	},
 	"EW\u00e4rmeG": {
 		title: "Erneuerbare-W\u00e4rme-Gesetz",
@@ -517,7 +535,10 @@ export const dejureGesetze = {
 	LAbfG: {
 		title: "Landesabfallgesetz",
 	},
-	"Lad\\\\u00d6G": {
+	"Lad\\\\\\\\u00d6G": {
+		title: "Gesetz \u00fcber die Laden\u00f6ffnung in Baden-W\u00fcrttemberg",
+	},
+	"Lad\\u00d6G": {
 		title: "Gesetz \u00fcber die Laden\u00f6ffnung in Baden-W\u00fcrttemberg",
 	},
 	"Lad\u00d6G": {
@@ -886,8 +907,11 @@ export const dejureGesetze = {
 	"VOB/B": {
 		title: "Vergabe- und Vertragsordnung f\u00fcr Bauleistungen - Teil B",
 	},
-	"VSt\\\\u00e4ttVO": {
+	"VSt\\\\\\\\u00e4ttVO": {
 		title: "Verordnung des Wirtschaftsministeriums \u00fcber den Bau und Betrieb von Versammlungsst\u00e4tten",
+	},
+	"VSt\\u00e4ttVO": {
+		title: "Versammlungsst\u00e4ttenverordnung",
 	},
 	"VSt\u00e4ttVO": {
 		title: "Versammlungsst\u00e4ttenverordnung",

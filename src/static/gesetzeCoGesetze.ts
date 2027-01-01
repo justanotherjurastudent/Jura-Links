@@ -12,14 +12,209 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "1._BImSchV",
 		jurisdiction: "DE"
 	},
+	"1. ProdSV": {
+		title: "Verordnung \u00fcber elektrische Betriebsmittel",
+		slug: "1._ProdSV",
+		jurisdiction: "DE"
+	},
+	"1. SprengV": {
+		title: "Erste Verordnung zum Sprengstoffgesetz",
+		slug: "1._SprengV",
+		jurisdiction: "DE"
+	},
+	"10. BImSchV": {
+		title: "Verordnung \u00fcber die Beschaffenheit und die Auszeichnung der Qualit\u00e4ten von Kraft- und Brennstoffen",
+		slug: "10._BImSchV",
+		jurisdiction: "DE"
+	},
+	"10. ProdSV": {
+		title: "Verordnung \u00fcber Sportboote und Wassermotorr\u00e4der",
+		slug: "10._ProdSV",
+		jurisdiction: "DE"
+	},
 	"10. S\u00e4chsKVZ SN": {
 		title: "Zehntes S\u00e4chsisches Kostenverzeichnis",
 		slug: "10._S\u00e4chsKVZ",
 		jurisdiction: "SN"
 	},
+	"11. BImSchV": {
+		title: "Verordnung \u00fcber Emissionserkl\u00e4rungen",
+		slug: "11._BImSchV",
+		jurisdiction: "DE"
+	},
+	"11. ProdSV": {
+		title: "Explosionsschutzprodukteverordnung",
+		slug: "11._ProdSV",
+		jurisdiction: "DE"
+	},
+	"12. BImSchV": {
+		title: "St\u00f6rfall-Verordnung",
+		slug: "12._BImSchV",
+		jurisdiction: "DE"
+	},
+	"12. ProdSV": {
+		title: "Aufzugsverordnung",
+		slug: "12._ProdSV",
+		jurisdiction: "DE"
+	},
+	"13. BImSchV": {
+		title: "Verordnung \u00fcber Gro\u00dffeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen",
+		slug: "13._BImSchV",
+		jurisdiction: "DE"
+	},
+	"13. ProdSV": {
+		title: "Aerosolpackungsverordnung",
+		slug: "13._ProdSV",
+		jurisdiction: "DE"
+	},
+	"14. BImSchV": {
+		title: "Verordnung \u00fcber Anlagen der Landesverteidigung",
+		slug: "14._BImSchV",
+		jurisdiction: "DE"
+	},
+	"14. ProdSV": {
+		title: "Druckger\u00e4teverordnung",
+		slug: "14._ProdSV",
+		jurisdiction: "DE"
+	},
+	"16. BImSchV": {
+		title: "Verkehrsl\u00e4rmschutzverordnung",
+		slug: "16._BImSchV",
+		jurisdiction: "DE"
+	},
+	"17. BImSchV": {
+		title: "Verordnung \u00fcber die Verbrennung und die Mitverbrennung von Abf\u00e4llen",
+		slug: "17._BImSchV",
+		jurisdiction: "DE"
+	},
+	"18. BImSchV": {
+		title: "Sportanlagenl\u00e4rmschutzverordnung",
+		slug: "18._BImSchV",
+		jurisdiction: "DE"
+	},
+	"2. BImSchV": {
+		title: "Verordnung zur Emissionsbegrenzung von leichtfl\u00fcchtigen halogenierten organischen Verbindungen",
+		slug: "2._BImSchV",
+		jurisdiction: "DE"
+	},
+	"2. ProdSV": {
+		title: "Verordnung \u00fcber die Sicherheit von Spielzeug",
+		slug: "2._ProdSV",
+		jurisdiction: "DE"
+	},
+	"20. BImSchV": {
+		title: "Verordnung zur Begrenzung der Emissionen fl\u00fcchtiger organischer Verbindungen beim Umf\u00fcllen oder Lagern von Ottokraftstoffen, Kraftstoffgemischen oder Rohbenzin",
+		slug: "20._BImSchV",
+		jurisdiction: "DE"
+	},
+	"21. BImSchV": {
+		title: "Verordnung zur Begrenzung der Kohlenwasserstoffemissionen bei der Betankung von Kraftfahrzeugen",
+		slug: "21._BImSchV",
+		jurisdiction: "DE"
+	},
+	"24. BImSchV": {
+		title: "Verkehrswege-Schallschutzma\u00dfnahmenverordnung",
+		slug: "24._BImSchV",
+		jurisdiction: "DE"
+	},
+	"25. BImSchV": {
+		title: "Verordnung zur Begrenzung von Emissionen aus der Titandioxid-Industrie",
+		slug: "25._BImSchV",
+		jurisdiction: "DE"
+	},
+	"26. BImSchV": {
+		title: "Verordnung \u00fcber elektromagnetische Felder",
+		slug: "26._BImSchV",
+		jurisdiction: "DE"
+	},
+	"27. BImSchV": {
+		title: "Verordnung \u00fcber Anlagen zur Feuerbestattung",
+		slug: "27._BImSchV",
+		jurisdiction: "DE"
+	},
+	"28. BImSchV": {
+		title: "Verordnung zur Durchf\u00fchrung der unionsrechtlichen Verordnung \u00fcber Emissionsgrenzwerte und die Typgenehmigung f\u00fcr Verbrennungsmotoren f\u00fcr nicht f\u00fcr den Stra\u00dfenverkehr bestimmte mobile Maschinen und Ger\u00e4te",
+		slug: "28._BImSchV",
+		jurisdiction: "DE"
+	},
+	"29. BImSchV": {
+		title: "Geb\u00fchrenordnung f\u00fcr Ma\u00dfnahmen bei Typpr\u00fcfungen von Verbrennungsmotoren",
+		slug: "29._BImSchV",
+		jurisdiction: "DE"
+	},
+	"30. BImSchV": {
+		title: "Verordnung \u00fcber Anlagen zur biologischen Behandlung von Abf\u00e4llen",
+		slug: "30._BImSchV",
+		jurisdiction: "DE"
+	},
+	"31. BImSchV": {
+		title: "Verordnung zur Begrenzung der Emissionen fl\u00fcchtiger organischer Verbindungen bei der Verwendung organischer L\u00f6sungsmittel in bestimmten Anlagen",
+		slug: "31._BImSchV",
+		jurisdiction: "DE"
+	},
+	"32. BImSchV": {
+		title: "Ger\u00e4te- und Maschinenl\u00e4rmschutzverordnung",
+		slug: "32._BImSchV",
+		jurisdiction: "DE"
+	},
+	"34. BImSchV": {
+		title: "Verordnung \u00fcber die L\u00e4rmkartierung",
+		slug: "34._BImSchV",
+		jurisdiction: "DE"
+	},
+	"35. BImSchV": {
+		title: "Verordnung zur Kennzeichnung der Kraftfahrzeuge mit geringem Beitrag zur Schadstoffbelastung",
+		slug: "35._BImSchV",
+		jurisdiction: "DE"
+	},
+	"36. BImSchV": {
+		title: "Verordnung zur Durchf\u00fchrung der Regelungen der Biokraftstoffquote",
+		slug: "36._BImSchV",
+		jurisdiction: "DE"
+	},
+	"37. BImSchV": {
+		title: "EU",
+		slug: "37._BImSchV",
+		jurisdiction: "DE"
+	},
+	"38. BImSchV": {
+		title: "Verordnung zur Festlegung weiterer Bestimmungen zur Treibhausgasminderung bei Kraftstoffen",
+		slug: "38._BImSchV",
+		jurisdiction: "DE"
+	},
+	"39. BImSchV": {
+		title: "Verordnung \u00fcber Luftqualit\u00e4tsstandards und Emissionsh\u00f6chstmengen",
+		slug: "39._BImSchV",
+		jurisdiction: "DE"
+	},
 	"4. BImSchV": {
 		title: "Verordnung \u00fcber genehmigungsbed\u00fcrftige Anlagen",
 		slug: "4._BImSchV",
+		jurisdiction: "DE"
+	},
+	"41. BImSchV": {
+		title: "Bekanntgabeverordnung",
+		slug: "41._BImSchV",
+		jurisdiction: "DE"
+	},
+	"42. BImSchV": {
+		title: "Verordnung \u00fcber Verdunstungsk\u00fchlanlagen, K\u00fchlt\u00fcrme und Nassabscheider",
+		slug: "42._BImSchV",
+		jurisdiction: "DE"
+	},
+	"43. BImSchV": {
+		title: "Verordnung \u00fcber nationale Verpflichtungen zur Reduktion der Emissionen bestimmter Luftschadstoffe",
+		slug: "43._BImSchV",
+		jurisdiction: "DE"
+	},
+	"44. BImSchV": {
+		title: "Verordnung \u00fcber mittelgro\u00dfe Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen",
+		slug: "44._BImSchV",
+		jurisdiction: "DE"
+	},
+	"5. BImSchV": {
+		title: "Verordnung \u00fcber Immissionsschutz- und St\u00f6rfallbeauftragte",
+		slug: "5._BImSchV",
 		jurisdiction: "DE"
 	},
 	"5. VermBG": {
@@ -27,15 +222,55 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "5._VermBG",
 		jurisdiction: "DE"
 	},
+	"6. ProdSV": {
+		title: "Verordnung \u00fcber einfache Druckbeh\u00e4lter",
+		slug: "6._ProdSV",
+		jurisdiction: "DE"
+	},
+	"7. BImSchV": {
+		title: "Verordnung zur Auswurfbegrenzung von Holzstaub",
+		slug: "7._BImSchV",
+		jurisdiction: "DE"
+	},
+	"7. PflegeArbbV": {
+		title: "Siebte Pflegearbeitsbedingungenverordnung",
+		slug: "7._PflegeArbbV",
+		jurisdiction: "DE"
+	},
+	"9. BImSchV": {
+		title: "Verordnung \u00fcber das Genehmigungsverfahren",
+		slug: "9._BImSchV",
+		jurisdiction: "DE"
+	},
+	"9. ProdSV": {
+		title: "Maschinenverordnung",
+		slug: "9._ProdSV",
+		jurisdiction: "DE"
+	},
 	AAG: {
 		title: "Aufwendungsausgleichsgesetz",
 		slug: "AAG",
+		jurisdiction: "DE"
+	},
+	"AA\u00dcG": {
+		title: "Anspruchs- und Anwartschafts\u00fcberf\u00fchrungsgesetz",
+		slug: "AA\u00dcG",
+		jurisdiction: "DE"
+	},
+	ABBV: {
+		title: "Abl\u00f6sungsbetr\u00e4ge-Berechnungsverordnung",
+		slug: "ABBV",
 		jurisdiction: "DE"
 	},
 	"AbfG ST": {
 		title: "Abfallgesetz des Landes Sachsen-Anhalt",
 		slug: "AbfG_LSA",
 		jurisdiction: "ST"
+	},
+	"AbfKl\u00e4rV": {
+		title: "Kl\u00e4rschlammverordnung",
+		slug: "AbfKl\u00e4rV",
+		jurisdiction: "DE"
 	},
 	AbfVerbrG: {
 		title: "Abfallverbringungsgesetz",
@@ -67,6 +302,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "AbgG_MV_2007",
 		jurisdiction: "MV"
 	},
+	"AbgG NW": {
+		title: "Abgeordnetengesetz des Landes Nordrhein-Westfalen",
+		slug: "AbgG_NRW",
+		jurisdiction: "NW"
+	},
 	"AbgG SL": {
 		title: "Abgeordnetengesetz",
 		slug: "AbgG_SL",
@@ -76,6 +316,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Abgrabungsgesetz",
 		slug: "AbgrG",
 		jurisdiction: "NW"
+	},
+	AbrStV: {
+		title: "Abrechnungsstellenverordnung",
+		slug: "AbrStV",
+		jurisdiction: "DE"
 	},
 	AbschlagsV: {
 		title: "Verordnung \u00fcber Abschlagszahlungen bei Bautr\u00e4gervertr\u00e4gen",
@@ -87,6 +332,26 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "AbstG",
 		jurisdiction: "BE"
 	},
+	AbwAG: {
+		title: "Abwasserabgabengesetz",
+		slug: "AbwAG",
+		jurisdiction: "DE"
+	},
+	AbwV: {
+		title: "Abwasserverordnung",
+		slug: "AbwV",
+		jurisdiction: "DE"
+	},
+	"ADO NW": {
+		title: "Allgemeine Dienstordnung f\u00fcr Lehrerinnen und Lehrer, Schulleiterinnen und Schulleiter an \u00f6ffentlichen Schulen",
+		slug: "ADO",
+		jurisdiction: "NW"
+	},
+	"Ad\u00dcbAG": {
+		title: "Adoptions\u00fcbereinkommens-Ausf\u00fchrungsgesetz",
+		slug: "Ad\u00dcbAG",
+		jurisdiction: "DE"
+	},
 	AdVermiG: {
 		title: "Adoptionsvermittlungsgesetz",
 		slug: "AdVermiG",
@@ -95,6 +360,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	AdWirkG: {
 		title: "Adoptionswirkungsgesetz",
 		slug: "AdWirkG",
+		jurisdiction: "DE"
+	},
+	AEAO: {
+		title: "Anwendungserlass zur Abgabenordnung",
+		slug: "AEAO",
 		jurisdiction: "DE"
 	},
 	AEG: {
@@ -111,6 +381,536 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Vertrag \u00fcber die Arbeitsweise der Europ\u00e4ischen Union",
 		slug: "AEUV",
 		jurisdiction: "EU"
+	},
+	"AfA-Tabelle Abfallentsorgung": {
+		title: "AfA-Tabelle Abfallentsorgungs- und Recyclingwirtschaft",
+		slug: "AfA-Tabelle_Abfallentsorgung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Aluminiumfolienindustrie": {
+		title: "AfA-Tabelle Aluminiumfolienindustrie",
+		slug: "AfA-Tabelle_Aluminiumfolienindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle AV": {
+		title: "AfA-Tabelle f\u00fcr die allgemein verwendbaren Anlageg\u00fcter",
+		slug: "AfA-Tabelle_AV",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle B\u00e4ckereien": {
+		title: "AfA-Tabelle Brot- und Backwarenindustrie, Herstellung von Tiefk\u00fchl-/Kombinationsbackwaren, B\u00e4ckereien, Konditoreien",
+		slug: "AfA-Tabelle_B\u00e4ckereien",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle B\u00e4der": {
+		title: "AfA-Tabelle Heil-, Kur-, Sport- und Freizeitb\u00e4der",
+		slug: "AfA-Tabelle_B\u00e4der",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Baugewerbe": {
+		title: "AfA-Tabelle Baugewerbe",
+		slug: "AfA-Tabelle_Baugewerbe",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Bekleidungsindustrie": {
+		title: "AfA-Tabelle Bekleidungsindustrie",
+		slug: "AfA-Tabelle_Bekleidungsindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Betonindustrie": {
+		title: "AfA-Tabelle Beton- und Fertigteilindustrie",
+		slug: "AfA-Tabelle_Betonindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Bimsbaustoffindustrie": {
+		title: "AfA-Tabelle Bimsbaustoffindustrie",
+		slug: "AfA-Tabelle_Bimsbaustoffindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Binnenfischerei": {
+		title: "AfA-Tabelle Binnenfischerei, Teichwirtschaft, Fischzucht, fischwirtschaftliche Dienstleistungen",
+		slug: "AfA-Tabelle_Binnenfischerei",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Brauereien": {
+		title: "AfA-Tabelle Brauereien und M\u00e4lzereien",
+		slug: "AfA-Tabelle_Brauereien",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Braunkohlenbergbau": {
+		title: "AfA-Tabelle Braunkohlenbergbau",
+		slug: "AfA-Tabelle_Braunkohlenbergbau",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Chemische Industrie": {
+		title: "AfA-Tabelle Chemische Industrie",
+		slug: "AfA-Tabelle_Chemische_Industrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Chemischreinigung": {
+		title: "AfA-Tabelle Chemischreinigung, W\u00e4scherei, F\u00e4rberei",
+		slug: "AfA-Tabelle_Chemischreinigung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Druckereien": {
+		title: "AfA-Tabelle Druckereien und Verlagsunternehmen mit Druckerei",
+		slug: "AfA-Tabelle_Druckereien",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Energie- und Wasserversorgung": {
+		title: "AfA-Tabelle Energie- und Wasserversorgung",
+		slug: "AfA-Tabelle_Energie-_und_Wasserversorgung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Erd\u00f6lgewinnung": {
+		title: "AfA-Tabelle Erd\u00f6lgewinnung",
+		slug: "AfA-Tabelle_Erd\u00f6lgewinnung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Erd\u00f6lverarbeitung": {
+		title: "AfA-Tabelle Erd\u00f6lverarbeitung",
+		slug: "AfA-Tabelle_Erd\u00f6lverarbeitung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Erd\u00f6lvertrieb": {
+		title: "AfA-Tabelle Vertrieb von Erd\u00f6lerzeugnissen",
+		slug: "AfA-Tabelle_Erd\u00f6lvertrieb",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Erfrischungsgetr\u00e4nke": {
+		title: "AfA-Tabelle Erfrischungsgetr\u00e4nke- und Mineralbrunnenindustrie",
+		slug: "AfA-Tabelle_Erfrischungsgetr\u00e4nke",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Essig- und Senffabrikation": {
+		title: "AfA-Tabelle Essig- und Senffabrikation",
+		slug: "AfA-Tabelle_Essig-_und_Senffabrikation",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Feinkeramik": {
+		title: "AfA-Tabelle Feinkeramische Industrie",
+		slug: "AfA-Tabelle_Feinkeramik",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Feinmechanik und Optik": {
+		title: "AfA-Tabelle Feinmechanische und Optische Industrie",
+		slug: "AfA-Tabelle_Feinmechanik_und_Optik",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Fernmeldedienste": {
+		title: "AfA-Tabelle Fernmeldedienste",
+		slug: "AfA-Tabelle_Fernmeldedienste",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Film und Rundfunk": {
+		title: "AfA-Tabelle Fernseh-, Film- und H\u00f6rfunkwirtschaft",
+		slug: "AfA-Tabelle_Film_und_Rundfunk",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Filmtheater": {
+		title: "AfA-Tabelle Filmtheater",
+		slug: "AfA-Tabelle_Filmtheater",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Fischverarbeitung": {
+		title: "AfA-Tabelle Fischverarbeitungsindustrie",
+		slug: "AfA-Tabelle_Fischverarbeitung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Fleischmehlindustrie": {
+		title: "AfA-Tabelle Fleischmehlindustrie",
+		slug: "AfA-Tabelle_Fleischmehlindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Fleischwarenindustrie": {
+		title: "AfA-Tabelle Fleischwarenindustrie, Fleischer, Schlachth\u00f6fe",
+		slug: "AfA-Tabelle_Fleischwarenindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Forstwirtschaft": {
+		title: "AfA-Tabelle Forstwirtschaft",
+		slug: "AfA-Tabelle_Forstwirtschaft",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Friseurgewerbe": {
+		title: "AfA-Tabelle Friseurgewerbe und Sch\u00f6nheitssalons",
+		slug: "AfA-Tabelle_Friseurgewerbe",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Fruchtsaftindustrie": {
+		title: "AfA-Tabelle Fruchtsaft- und Fruchtweinindustrie",
+		slug: "AfA-Tabelle_Fruchtsaftindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Garnbearbeitung": {
+		title: "AfA-Tabelle Garnbearbeitung in der Textilindustrie",
+		slug: "AfA-Tabelle_Garnbearbeitung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Garten- und Landschaftsbau": {
+		title: "AfA-Tabelle Garten-, Landschafts- und Sportplatzbau",
+		slug: "AfA-Tabelle_Garten-_und_Landschaftsbau",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Gartenbau": {
+		title: "AfA-Tabelle Gartenbau",
+		slug: "AfA-Tabelle_Gartenbau",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Gastgewerbe": {
+		title: "AfA-Tabelle Gastgewerbe",
+		slug: "AfA-Tabelle_Gastgewerbe",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Gesundheitswesen": {
+		title: "AfA-Tabelle Gesundheitswesen",
+		slug: "AfA-Tabelle_Gesundheitswesen",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Gie\u00dfereien": {
+		title: "AfA-Tabelle Eisen-, Stahl- und Tempergie\u00dfereien",
+		slug: "AfA-Tabelle_Gie\u00dfereien",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Glasindustrie": {
+		title: "AfA-Tabelle Glaserzeugende Industrie (Flachglas, Hohlglas und Glasfaser)",
+		slug: "AfA-Tabelle_Glasindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Hafenbetriebe": {
+		title: "AfA-Tabelle Hafenbetriebe",
+		slug: "AfA-Tabelle_Hafenbetriebe",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Hochseefischerei": {
+		title: "AfA-Tabelle Hochsee- und K\u00fcstenfischerei",
+		slug: "AfA-Tabelle_Hochseefischerei",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Holzverarbeitung": {
+		title: "AfA-Tabelle Holzverarbeitende Industrie",
+		slug: "AfA-Tabelle_Holzverarbeitung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Hopfenanbau": {
+		title: "AfA-Tabelle Hopfenanbau",
+		slug: "AfA-Tabelle_Hopfenanbau",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Hutindustrie": {
+		title: "AfA-Tabelle Hut- und Stumpenindustrie",
+		slug: "AfA-Tabelle_Hutindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Hutstoff-Fabrikation": {
+		title: "AfA-Tabelle Hutstoff-Fabrikation",
+		slug: "AfA-Tabelle_Hutstoff-Fabrikation",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Kaffee- und Teeverarbeitung": {
+		title: "AfA-Tabelle Kaffee- und Teeverarbeitung",
+		slug: "AfA-Tabelle_Kaffee-_und_Teeverarbeitung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Kalkindustrie": {
+		title: "AfA-Tabelle Kalk-, Gips- und Kreideindustrie",
+		slug: "AfA-Tabelle_Kalkindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Kalksandsteinindustrie": {
+		title: "AfA-Tabelle Kalksandsteinindustrie",
+		slug: "AfA-Tabelle_Kalksandsteinindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Kautschukindustrie": {
+		title: "AfA-Tabelle Kautschukindustrie",
+		slug: "AfA-Tabelle_Kautschukindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Kraftfahrzeugindustrie": {
+		title: "AfA-Tabelle Kraftfahrzeugindustrie",
+		slug: "AfA-Tabelle_Kraftfahrzeugindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Kreditwirtschaft": {
+		title: "AfA-Tabelle Kreditwirtschaft",
+		slug: "AfA-Tabelle_Kreditwirtschaft",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Kunststoffverarbeitung": {
+		title: "AfA-Tabelle Kunststoff verarbeitende Industrie",
+		slug: "AfA-Tabelle_Kunststoffverarbeitung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Landwirtschaft": {
+		title: "AfA-Tabelle Landwirtschaft und Tierzucht",
+		slug: "AfA-Tabelle_Landwirtschaft",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Lederindustrie": {
+		title: "AfA-Tabelle Lederindustrie (Ledererzeugung)",
+		slug: "AfA-Tabelle_Lederindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Lederwarenindustrie": {
+		title: "AfA-Tabelle Lederwaren- und Kofferindustrie",
+		slug: "AfA-Tabelle_Lederwarenindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Leichtbauplattenindustrie": {
+		title: "AfA-Tabelle Leichtbauplattenindustrie",
+		slug: "AfA-Tabelle_Leichtbauplattenindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Luftfahrt": {
+		title: "AfA-Tabelle Luftfahrtunternehmen und Flughafenbetriebe",
+		slug: "AfA-Tabelle_Luftfahrt",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Maler- und Lackiererhandwerk": {
+		title: "AfA-Tabelle Maler- und Lackiererhandwerk",
+		slug: "AfA-Tabelle_Maler-_und_Lackiererhandwerk",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Maschenindustrie": {
+		title: "AfA-Tabelle Maschenindustrie",
+		slug: "AfA-Tabelle_Maschenindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Maschinenbau": {
+		title: "AfA-Tabelle Maschinenbau",
+		slug: "AfA-Tabelle_Maschinenbau",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Metallwarenindustrie": {
+		title: "AfA-Tabelle Eisen-, Blech- und Metallwarenindustrie",
+		slug: "AfA-Tabelle_Metallwarenindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Molkereien": {
+		title: "AfA-Tabelle Molkereien und sonstige Milchverwertung",
+		slug: "AfA-Tabelle_Molkereien",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle M\u00fchlen": {
+		title: "AfA-Tabelle M\u00fchlen (ohne \u00d6lm\u00fchlen)",
+		slug: "AfA-Tabelle_M\u00fchlen",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Natursteinindustrie": {
+		title: "AfA-Tabelle Naturstein-Industrie f\u00fcr den Wege-, Bahn-, Wasser- und Betonbau",
+		slug: "AfA-Tabelle_Natursteinindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle NE-Metallhalbzeugindustrie": {
+		title: "AfA-Tabelle NE-Metallhalbzeugindustrie (NE-Metallhalbzeugwerke und NE-Metallgie\u00dfereien)",
+		slug: "AfA-Tabelle_NE-Metallhalbzeugindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Obst- und Gem\u00fcseverarbeitung": {
+		title: "AfA-Tabelle Obst- und Gem\u00fcseverarbeitungsindustrie",
+		slug: "AfA-Tabelle_Obst-_und_Gem\u00fcseverarbeitung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle \u00d6lm\u00fchlen": {
+		title: "AfA-Tabelle \u00d6lm\u00fchlen- und Margarineindustrie",
+		slug: "AfA-Tabelle_\u00d6lm\u00fchlen",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Papiererzeugung": {
+		title: "AfA-Tabelle Zellstoff, Holzstoff, Papier und Pappe erzeugende Industrie",
+		slug: "AfA-Tabelle_Papiererzeugung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Papierverarbeitung": {
+		title: "AfA-Tabelle Papier und Pappe verarbeitende Industrie",
+		slug: "AfA-Tabelle_Papierverarbeitung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Personen- und G\u00fcterbef\u00f6rderung": {
+		title: "AfA-Tabelle Personen- und G\u00fcterbef\u00f6rderung (im Stra\u00dfen- und Schienenverkehr)",
+		slug: "AfA-Tabelle_Personen-_und_G\u00fcterbef\u00f6rderung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Pinselindustrie": {
+		title: "AfA-Tabelle Borstenzurichtung und Pinselindustrie",
+		slug: "AfA-Tabelle_Pinselindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Rauchwarenverarbeitung": {
+		title: "AfA-Tabelle Rauchwarenverarbeitung",
+		slug: "AfA-Tabelle_Rauchwarenverarbeitung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle S\u00e4geindustrie": {
+		title: "AfA-Tabelle S\u00e4geindustrie und Holzbearbeitung",
+		slug: "AfA-Tabelle_S\u00e4geindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Schiefer- und Tonindustrie": {
+		title: "AfA-Tabelle Schiefer- und Tonindustrie",
+		slug: "AfA-Tabelle_Schiefer-_und_Tonindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Schiffbau": {
+		title: "AfA-Tabelle Schiffbau",
+		slug: "AfA-Tabelle_Schiffbau",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Schifffahrt": {
+		title: "AfA-Tabelle Hochsee-, K\u00fcsten- und Binnenschiffahrt",
+		slug: "AfA-Tabelle_Schifffahrt",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Schreib- und Zeichenger\u00e4te": {
+		title: "AfA-Tabelle Herstellung von Schreib- und Zeichenger\u00e4ten",
+		slug: "AfA-Tabelle_Schreib-_und_Zeichenger\u00e4te",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Schrott- und Abbruchwirtschaft": {
+		title: "AfA-Tabelle Schrott- und Abbruchwirtschaft",
+		slug: "AfA-Tabelle_Schrott-_und_Abbruchwirtschaft",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Schuhindustrie": {
+		title: "AfA-Tabelle Schuhindustrie",
+		slug: "AfA-Tabelle_Schuhindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Seilbahnen": {
+		title: "AfA-Tabelle Seilschwebebahnen und Schlepplifte",
+		slug: "AfA-Tabelle_Seilbahnen",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Sektkellereien": {
+		title: "AfA-Tabelle Sektkellereien",
+		slug: "AfA-Tabelle_Sektkellereien",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Spielwarenindustrie": {
+		title: "AfA-Tabelle Spielwarenindustrie",
+		slug: "AfA-Tabelle_Spielwarenindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Spinnerei und Weberei": {
+		title: "AfA-Tabelle Gewerbliche Erzeugung und Aufbereitung von Spinnstoffen, Spinnerei, Weberei",
+		slug: "AfA-Tabelle_Spinnerei_und_Weberei",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Stahl- und Eisenbau": {
+		title: "AfA-Tabelle Stahl- und Eisenbau",
+		slug: "AfA-Tabelle_Stahl-_und_Eisenbau",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Stahlverformung": {
+		title: "AfA-Tabelle Stahlverformung",
+		slug: "AfA-Tabelle_Stahlverformung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Steinkohlenbergbau": {
+		title: "AfA-Tabelle Steinkohlebergbau",
+		slug: "AfA-Tabelle_Steinkohlenbergbau",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Steinmetze": {
+		title: "AfA-Tabelle Naturwerksteinindustrie, Steinbildhauer, Steinmetze",
+		slug: "AfA-Tabelle_Steinmetze",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Steinzeugindustrie": {
+		title: "AfA-Tabelle Feuerfeste- und Steinzeugindustrie",
+		slug: "AfA-Tabelle_Steinzeugindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle S\u00fc\u00dfwarenindustrie": {
+		title: "AfA-Tabelle S\u00fc\u00dfwarenindustrie",
+		slug: "AfA-Tabelle_S\u00fc\u00dfwarenindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Tabakanbau": {
+		title: "AfA-Tabelle Tabakanbau",
+		slug: "AfA-Tabelle_Tabakanbau",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Textilveredelung": {
+		title: "AfA-Tabelle Textilveredelung",
+		slug: "AfA-Tabelle_Textilveredelung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Tierk\u00f6rperbeseitigung": {
+		title: "AfA-Tabelle Tierk\u00f6rperbeseitigung (Herstellung von tierischen Futtermitteln)",
+		slug: "AfA-Tabelle_Tierk\u00f6rperbeseitigung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Torfgewinnung": {
+		title: "AfA-Tabelle Torfgewinnung und -aufbereitung",
+		slug: "AfA-Tabelle_Torfgewinnung",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Transportbeton": {
+		title: "AfA-Tabelle Kies-, Sand-, M\u00f6rtel- und Transportbetonindustrie",
+		slug: "AfA-Tabelle_Transportbeton",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Uhrenindustrie": {
+		title: "AfA-Tabelle Uhrenindustrie",
+		slug: "AfA-Tabelle_Uhrenindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Vulkanisierbetriebe": {
+		title: "AfA-Tabelle Vulkanisierbetriebe",
+		slug: "AfA-Tabelle_Vulkanisierbetriebe",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Warenh\u00e4user": {
+		title: "AfA-Tabelle Waren- und Kaufh\u00e4user",
+		slug: "AfA-Tabelle_Warenh\u00e4user",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Weinbau": {
+		title: "AfA-Tabelle Weinbau und Weinhandel",
+		slug: "AfA-Tabelle_Weinbau",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Zahntechniker": {
+		title: "AfA-Tabelle Zahntechniker",
+		slug: "AfA-Tabelle_Zahntechniker",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Zementindustrie": {
+		title: "AfA-Tabelle Zementindustrie",
+		slug: "AfA-Tabelle_Zementindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Ziegelindustrie": {
+		title: "AfA-Tabelle Ziegelindustrie",
+		slug: "AfA-Tabelle_Ziegelindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Zigarettenindustrie": {
+		title: "AfA-Tabelle Zigarettenindustrie",
+		slug: "AfA-Tabelle_Zigarettenindustrie",
+		jurisdiction: "DE"
+	},
+	"AfA-Tabelle Zigarrenfabrikation": {
+		title: "AfA-Tabelle Zigarrenfabrikation",
+		slug: "AfA-Tabelle_Zigarrenfabrikation",
+		jurisdiction: "DE"
+	},
+	AFBG: {
+		title: "Aufstiegsfortbildungsf\u00f6rderungsgesetz",
+		slug: "AFBG",
+		jurisdiction: "DE"
+	},
+	AFGBV: {
+		title: "Autonome-Fahrzeuge-Genehmigungs-und-Betriebs-Verordnung",
+		slug: "AFGBV",
+		jurisdiction: "DE"
+	},
+	AFWoG: {
+		title: "Gesetz \u00fcber den Abbau der Fehlsubventionierung im Wohnungswesen",
+		slug: "AFWoG",
+		jurisdiction: "DE"
 	},
 	"AG Art. 145 HB": {
 		title: "Ausf\u00fchrungsgesetz zu Artikel 145 Absatz 1 der Landesverfassung",
@@ -177,6 +977,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "AGGVG",
 		jurisdiction: "BW"
 	},
+	"AGGVG BY": {
+		title: "Gerichtsverfassungsausf\u00fchrungsgesetz",
+		slug: "AGGVG",
+		jurisdiction: "BY"
+	},
 	"AGGVG HB": {
 		title: "Gesetz zur Ausf\u00fchrung des Gerichtsverfassungsgesetzes",
 		slug: "AGGVG",
@@ -205,6 +1010,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"AGKJHG RP": {
 		title: "Landesgesetz zur Ausf\u00fchrung des Kinder- und Jugendhilfegesetzes",
 		slug: "AGKJHG",
+		jurisdiction: "RP"
+	},
+	"AGSGB XII RP": {
+		title: "Landesgesetz zur Ausf\u00fchrung des Zw\u00f6lften Buches Sozialgesetzbuch",
+		slug: "AGSGB_XII",
 		jurisdiction: "RP"
 	},
 	"AGSGG RP": {
@@ -247,6 +1057,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "AGZPO",
 		jurisdiction: "HB"
 	},
+	"AIFM-DVO": {
+		title: "Delegierte Verordnung 231/2013 zur AIFM-Richtlinie",
+		slug: "AIFM-DVO",
+		jurisdiction: "EU"
+	},
+	"AIFM-RL": {
+		title: "AIFM-Richtlinie",
+		slug: "AIFM-RL",
+		jurisdiction: "EU"
+	},
 	"AIG BB": {
 		title: "Akteneinsichts- und Informationszugangsgesetz",
 		slug: "AIG",
@@ -257,24 +1077,84 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "AktG",
 		jurisdiction: "DE"
 	},
+	"AktO BY": {
+		title: "Aktenordnung f\u00fcr die Gerichte der ordentlichen Gerichtsbarkeit und Staatsanwaltschaften in Bayern",
+		slug: "AktO",
+		jurisdiction: "BY"
+	},
+	ALG: {
+		title: "Gesetz \u00fcber die Alterssicherung der Landwirte",
+		slug: "ALG",
+		jurisdiction: "DE"
+	},
+	"AlkHbfVerbV HH": {
+		title: "Verordnung \u00fcber das Verbot des Verzehrs und des Mitf\u00fchrens alkoholischer Getr\u00e4nke auf \u00f6ffentlichen Fl\u00e4chen im Bereich des Hauptbahnhofes",
+		slug: "AlkHbfVerbV_HA",
+		jurisdiction: "HH"
+	},
+	AlkStG: {
+		title: "Alkoholsteuergesetz2",
+		slug: "AlkStG",
+		jurisdiction: "DE"
+	},
+	"AlkStGVerbV HH": {
+		title: "Verordnung \u00fcber das Verbot des Verzehrs und des Mitf\u00fchrens alkoholischer Getr\u00e4nke auf \u00f6ffentlichen Fl\u00e4chen im Stadtteil St. Georg",
+		slug: "AlkStGVerbV_HA",
+		jurisdiction: "HH"
+	},
 	"AllgVorbehVO NI": {
 		title: "Allgemeine Vorbehaltsverordnung",
 		slug: "AllgVorbehVO",
 		jurisdiction: "NI"
 	},
 	"AllgZustVO-Kom ST": {
-		title: "Allgemeine Zust\u00e4ndigkeitsverordnung\nf\u00fcr die Gemeinden und Landkreise zur Ausf\u00fchrung von Bundesrecht",
+		title: "Allgemeine Zust\u00e4ndigkeitsverordnung f\u00fcr die Gemeinden und Landkreise zur Ausf\u00fchrung von Bundesrecht",
 		slug: "AllgZustVO-Kom",
 		jurisdiction: "ST"
+	},
+	AltfahrzeugV: {
+		title: "Altfahrzeug-Verordnung",
+		slug: "AltfahrzeugV",
+		jurisdiction: "DE"
+	},
+	"Alt\u00f6lV": {
+		title: "Alt\u00f6lverordnung",
+		slug: "Alt\u00f6lV",
+		jurisdiction: "DE"
 	},
 	"AltTZG 1996": {
 		title: "Altersteilzeitgesetz",
 		slug: "AltTZG_1996",
 		jurisdiction: "DE"
 	},
+	AltvDV: {
+		title: "Altersvorsorge-Durchf\u00fchrungsverordnung",
+		slug: "AltvDV",
+		jurisdiction: "DE"
+	},
+	AltZertG: {
+		title: "Altersvorsorgevertr\u00e4ge-Zertifizierungsgesetz",
+		slug: "AltZertG",
+		jurisdiction: "DE"
+	},
 	AMG: {
 		title: "Arzneimittelgesetz",
 		slug: "AMG",
+		jurisdiction: "DE"
+	},
+	AMMVO: {
+		title: "Asyl- und Migrationsmanagement-Verordnung",
+		slug: "AMMVO",
+		jurisdiction: "EU"
+	},
+	AMPreisV: {
+		title: "Arzneimittelpreisverordnung",
+		slug: "AMPreisV",
+		jurisdiction: "DE"
+	},
+	AMVV: {
+		title: "Arzneimittelverschreibungsverordnung",
+		slug: "AMVV",
 		jurisdiction: "DE"
 	},
 	"\u00c4nd. VO Wahrnehmung polizeiliche Vollzugsaufgaben SN": {
@@ -287,6 +1167,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "AnfG",
 		jurisdiction: "DE"
 	},
+	AnlEntG: {
+		title: "Anlegerentsch\u00e4digungsgesetz",
+		slug: "AnlEntG",
+		jurisdiction: "DE"
+	},
+	AnzV: {
+		title: "Anzeigenverordnung",
+		slug: "AnzV",
+		jurisdiction: "DE"
+	},
 	AO: {
 		title: "Abgabenordnung",
 		slug: "AO",
@@ -297,10 +1187,50 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "AO",
 		jurisdiction: "SH"
 	},
+	"AP-VO": {
+		title: "Abschlusspr\u00fcferverordnung",
+		slug: "AP-VO",
+		jurisdiction: "EU"
+	},
+	ApBetrO: {
+		title: "Apothekenbetriebsordnung",
+		slug: "ApBetrO",
+		jurisdiction: "DE"
+	},
+	"APG NW": {
+		title: "Alten- und Pflegegesetz Nordrhein-Westfalen",
+		slug: "APG_NRW",
+		jurisdiction: "NW"
+	},
+	ApO: {
+		title: "Au\u00dfenpr\u00fcfungsordnung",
+		slug: "ApO",
+		jurisdiction: "DE"
+	},
+	"APO-GOSt 2027 NW": {
+		title: "APO-GOSt",
+		slug: "APO-GOSt_2027",
+		jurisdiction: "NW"
+	},
+	"APO-GOSt NW": {
+		title: "Verordnung \u00fcber den Bildungsgang und die Abiturpr\u00fcfung in der gymnasialen Oberstufe",
+		slug: "APO-GOSt",
+		jurisdiction: "NW"
+	},
+	"APO-S I NW": {
+		title: "Ausbildungs- und Pr\u00fcfungsordnung Sekundarstufe I",
+		slug: "APO-S_I",
+		jurisdiction: "NW"
+	},
 	ApoG: {
 		title: "Apothekengesetz",
 		slug: "ApoG",
 		jurisdiction: "DE"
+	},
+	"APVO-AD-VerwD NI": {
+		title: "Verordnung \u00fcber die Ausbildung und Pr\u00fcfung f\u00fcr den allgemeinen Verwaltungsdienst in den Laufbahnen der Fachrichtung Allgemeine Dienste",
+		slug: "APVO-AD-VerwD",
+		jurisdiction: "NI"
 	},
 	ArbGG: {
 		title: "Arbeitsgerichtsgesetz",
@@ -347,6 +1277,21 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "ArbZRL",
 		jurisdiction: "EU"
 	},
+	"ArchivG NW": {
+		title: "Archivgesetz Nordrhein-Westfalen",
+		slug: "ArchivG_NRW",
+		jurisdiction: "NW"
+	},
+	ARegV: {
+		title: "Anreizregulierungsverordnung",
+		slug: "ARegV",
+		jurisdiction: "DE"
+	},
+	"\u00c4rzte-ZV": {
+		title: "Zulassungsverordnung f\u00fcr Vertrags\u00e4rzte",
+		slug: "\u00c4rzte-ZV",
+		jurisdiction: "DE"
+	},
 	ASiG: {
 		title: "Gesetz \u00fcber Betriebs\u00e4rzte, Sicherheitsingenieure und andere Fachkr\u00e4fte f\u00fcr Arbeitssicherheit",
 		slug: "ASiG",
@@ -356,6 +1301,116 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Allgemeines Sicherheits- und Ordnungsgesetz",
 		slug: "ASOG_Bln",
 		jurisdiction: "BE"
+	},
+	"ASR A1.2": {
+		title: "Raumabmessungen und Bewegungsfl\u00e4chen",
+		slug: "ASR_A1.2",
+		jurisdiction: "DE"
+	},
+	"ASR A1.3": {
+		title: "Sicherheits- und Gesundheitsschutzkennzeichnung",
+		slug: "ASR_A1.3",
+		jurisdiction: "DE"
+	},
+	"ASR A1.5": {
+		title: "Fu\u00dfb\u00f6den",
+		slug: "ASR_A1.5",
+		jurisdiction: "DE"
+	},
+	"ASR A1.6": {
+		title: "Fenster, Oberlichter, lichtdurchl\u00e4ssige W\u00e4nde",
+		slug: "ASR_A1.6",
+		jurisdiction: "DE"
+	},
+	"ASR A1.7": {
+		title: "T\u00fcren und Tore",
+		slug: "ASR_A1.7",
+		jurisdiction: "DE"
+	},
+	"ASR A1.8": {
+		title: "Verkehrswege",
+		slug: "ASR_A1.8",
+		jurisdiction: "DE"
+	},
+	"ASR A2.1": {
+		title: "Schutz vor Absturz und herabfallenden Gegenst\u00e4nden, Betreten von Gefahrenbereichen",
+		slug: "ASR_A2.1",
+		jurisdiction: "DE"
+	},
+	"ASR A2.2": {
+		title: "Ma\u00dfnahmen gegen Br\u00e4nde",
+		slug: "ASR_A2.2",
+		jurisdiction: "DE"
+	},
+	"ASR A2.3": {
+		title: "Fluchtwege und Notausg\u00e4nge",
+		slug: "ASR_A2.3",
+		jurisdiction: "DE"
+	},
+	"ASR A3.4": {
+		title: "Beleuchtung und Sichtverbindung",
+		slug: "ASR_A3.4",
+		jurisdiction: "DE"
+	},
+	"ASR A3.5": {
+		title: "Raumtemperatur",
+		slug: "ASR_A3.5",
+		jurisdiction: "DE"
+	},
+	"ASR A3.6": {
+		title: "L\u00fcftung",
+		slug: "ASR_A3.6",
+		jurisdiction: "DE"
+	},
+	"ASR A3.7": {
+		title: "L\u00e4rm",
+		slug: "ASR_A3.7",
+		jurisdiction: "DE"
+	},
+	"ASR A4.1": {
+		title: "Sanit\u00e4rr\u00e4ume",
+		slug: "ASR_A4.1",
+		jurisdiction: "DE"
+	},
+	"ASR A4.2": {
+		title: "Pausen- und Bereitschaftsr\u00e4ume",
+		slug: "ASR_A4.2",
+		jurisdiction: "DE"
+	},
+	"ASR A4.3": {
+		title: "Erste-Hilfe-R\u00e4ume, Mittel und Einrichtungen zur Ersten Hilfe",
+		slug: "ASR_A4.3",
+		jurisdiction: "DE"
+	},
+	"ASR A4.4": {
+		title: "Unterk\u00fcnfte",
+		slug: "ASR_A4.4",
+		jurisdiction: "DE"
+	},
+	"ASR A5.1": {
+		title: "Arbeitspl\u00e4tze in nicht allseits umschlossenen Arbeitsst\u00e4tten und Arbeitspl\u00e4tze im Freien",
+		slug: "ASR_A5.1",
+		jurisdiction: "DE"
+	},
+	"ASR A5.2": {
+		title: "Anforderungen an Arbeitspl\u00e4tze und Verkehrswege auf Baustellen im Grenzbereich zum Stra\u00dfenverkehr \u2013 Stra\u00dfenbaustellen",
+		slug: "ASR_A5.2",
+		jurisdiction: "DE"
+	},
+	"ASR A6": {
+		title: "Bildschirmarbeit",
+		slug: "ASR_A6",
+		jurisdiction: "DE"
+	},
+	"ASR V3": {
+		title: "Gef\u00e4hrdungsbeurteilung",
+		slug: "ASR_V3",
+		jurisdiction: "DE"
+	},
+	"ASR V3a.2": {
+		title: "Barrierefreie Gestaltung von Arbeitsst\u00e4tten",
+		slug: "ASR_V3a.2",
+		jurisdiction: "DE"
 	},
 	AStG: {
 		title: "Au\u00dfensteuergesetz",
@@ -377,10 +1432,25 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "AsylVerfVO",
 		jurisdiction: "EU"
 	},
+	AsylZBV: {
+		title: "Asylzust\u00e4ndigkeitsbestimmungsverordnung",
+		slug: "AsylZBV",
+		jurisdiction: "DE"
+	},
 	"AsylZustVO NW": {
 		title: "Verordnung \u00fcber die verwaltungsgerichtlichen Zust\u00e4ndigkeiten f\u00fcr Rechtsstreitigkeiten nach dem Asylgesetz",
 		slug: "AsylZustVO",
 		jurisdiction: "NW"
+	},
+	AtG: {
+		title: "Atomgesetz",
+		slug: "AtG",
+		jurisdiction: "DE"
+	},
+	ATZV: {
+		title: "Altersteilzeitzuschlagsverordnung",
+		slug: "ATZV",
+		jurisdiction: "DE"
 	},
 	AufenthG: {
 		title: "Aufenthaltsgesetz",
@@ -407,15 +1477,80 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "AufgZuordG_M-V",
 		jurisdiction: "MV"
 	},
+	AufnRL: {
+		title: "Aufnahmerichtlinie",
+		slug: "AufnRL",
+		jurisdiction: "EU"
+	},
+	AUG: {
+		title: "Auslandsunterhaltsgesetz",
+		slug: "AUG",
+		jurisdiction: "DE"
+	},
 	"A\u00dcG": {
 		title: "Arbeitnehmer\u00fcberlassungsgesetz",
 		slug: "A\u00dcG",
 		jurisdiction: "DE"
 	},
 	"AULBErG SH": {
-		title: "Gesetz \u00fcber die Errichtung allgemeiner\nunterer Landesbeh\u00f6rden in Schleswig-Holstein\nin der Fassung der Bekanntmachung",
+		title: "Gesetz \u00fcber die Errichtung allgemeiner unterer Landesbeh\u00f6rden in Schleswig-Holstein",
 		slug: "AULBErG_SH",
 		jurisdiction: "SH"
+	},
+	"AusbEignV 2009": {
+		title: "Ausbilder-Eignungsverordnung",
+		slug: "AusbEignV_2009",
+		jurisdiction: "DE"
+	},
+	AVBWasserV: {
+		title: "Verordnung \u00fcber Allgemeine Bedingungen f\u00fcr die Versorgung mit Wasser",
+		slug: "AVBWasserV",
+		jurisdiction: "DE"
+	},
+	AVV: {
+		title: "Abfallverzeichnis-Verordnung",
+		slug: "AVV",
+		jurisdiction: "DE"
+	},
+	"AVwGebO NW": {
+		title: "Allgemeine Verwaltungsgeb\u00fchrenordnung NRW",
+		slug: "AVwGebO_NRW",
+		jurisdiction: "NW"
+	},
+	AWaffV: {
+		title: "Allgemeine Waffengesetz-Verordnung",
+		slug: "AWaffV",
+		jurisdiction: "DE"
+	},
+	"AWbG NW": {
+		title: "Arbeitnehmerweiterbildungsgesetz",
+		slug: "AWbG",
+		jurisdiction: "NW"
+	},
+	AWG: {
+		title: "Au\u00dfenwirtschaftsgesetz",
+		slug: "AWG",
+		jurisdiction: "DE"
+	},
+	AwSV: {
+		title: "Verordnung \u00fcber Anlagen zum Umgang mit wassergef\u00e4hrdenden Stoffen 1,2",
+		slug: "AwSV",
+		jurisdiction: "DE"
+	},
+	AWV: {
+		title: "Au\u00dfenwirtschaftsverordnung",
+		slug: "AWV",
+		jurisdiction: "DE"
+	},
+	AZRG: {
+		title: "AZR-Gesetz",
+		slug: "AZRG",
+		jurisdiction: "DE"
+	},
+	AZV: {
+		title: "Arbeitszeitverordnung",
+		slug: "AZV",
+		jurisdiction: "DE"
 	},
 	"BAf\u00f6G": {
 		title: "Bundesausbildungsf\u00f6rderungsgesetz",
@@ -431,6 +1566,51 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Bannkreisgesetz",
 		slug: "BannKrG_HA",
 		jurisdiction: "HH"
+	},
+	"B\u00c4O": {
+		title: "Bundes\u00e4rzteordnung",
+		slug: "B\u00c4O",
+		jurisdiction: "DE"
+	},
+	BArchG: {
+		title: "Bundesarchivgesetz",
+		slug: "BArchG",
+		jurisdiction: "DE"
+	},
+	BARL: {
+		title: "Berufsanerkennungsrichtlinie",
+		slug: "BARL",
+		jurisdiction: "EU"
+	},
+	BArtSchV: {
+		title: "Bundesartenschutzverordnung",
+		slug: "BArtSchV",
+		jurisdiction: "DE"
+	},
+	BasisVO: {
+		title: "Lebensmittel-Basisverordnung",
+		slug: "BasisVO",
+		jurisdiction: "EU"
+	},
+	BAStrlSchG: {
+		title: "Gesetz \u00fcber die Errichtung eines Bundesamtes f\u00fcr Strahlenschutz",
+		slug: "BAStrlSchG",
+		jurisdiction: "DE"
+	},
+	BattDG: {
+		title: "Batterierecht-Durchf\u00fchrungsgesetz",
+		slug: "BattDG",
+		jurisdiction: "DE"
+	},
+	BattVO: {
+		title: "Batterieverordnung",
+		slug: "BattVO",
+		jurisdiction: "EU"
+	},
+	BATZV: {
+		title: "Beamtenaltersteilzeitverordnung",
+		slug: "BATZV",
+		jurisdiction: "DE"
 	},
 	BauFordSiG: {
 		title: "Bauforderungssicherungsgesetz",
@@ -472,6 +1652,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BauGVO",
 		jurisdiction: "ST"
 	},
+	"BauKaG NW": {
+		title: "Baukammerngesetz",
+		slug: "BauKaG_NRW",
+		jurisdiction: "NW"
+	},
 	"BauleitplG HH": {
 		title: "Bauleitplanfeststellungsgesetz",
 		slug: "BauleitplG_HA",
@@ -497,6 +1682,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BauO_LSA",
 		jurisdiction: "ST"
 	},
+	BauPG: {
+		title: "Bauproduktengesetz",
+		slug: "BauPG",
+		jurisdiction: "DE"
+	},
 	"BauPr\u00fcfVO BW": {
 		title: "Baupr\u00fcfverordnung",
 		slug: "BauPr\u00fcfVO",
@@ -505,6 +1695,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	BauSparkG: {
 		title: "Gesetz \u00fcber Bausparkassen",
 		slug: "BauSparkG",
+		jurisdiction: "DE"
+	},
+	BausparkV: {
+		title: "Bausparkassen-Verordnung",
+		slug: "BausparkV",
 		jurisdiction: "DE"
 	},
 	BaustellV: {
@@ -542,9 +1737,19 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BayAufVGem",
 		jurisdiction: "BY"
 	},
+	"BayBesG BY": {
+		title: "Bayerisches Besoldungsgesetz",
+		slug: "BayBesG",
+		jurisdiction: "BY"
+	},
 	"BayBG BY": {
 		title: "Bayerisches Beamtengesetz",
 		slug: "BayBG",
+		jurisdiction: "BY"
+	},
+	"BayBhV BY": {
+		title: "Bayerische Beihilfeverordnung",
+		slug: "BayBhV",
 		jurisdiction: "BY"
 	},
 	"BayBO BY": {
@@ -555,6 +1760,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"BayBodSchG BY": {
 		title: "Bayerisches Bodenschutzgesetz",
 		slug: "BayBodSchG",
+		jurisdiction: "BY"
+	},
+	"BayDG BY": {
+		title: "Bayerisches Disziplinargesetz",
+		slug: "BayDG",
 		jurisdiction: "BY"
 	},
 	"BayDiG BY": {
@@ -577,6 +1787,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BayEG",
 		jurisdiction: "BY"
 	},
+	"BayEUG BY": {
+		title: "Bayerisches Gesetz \u00fcber das Erziehungs- und Unterrichtswesen",
+		slug: "BayEUG",
+		jurisdiction: "BY"
+	},
 	"BayFAG BY": {
 		title: "Bayerisches Finanzausgleichsgesetz",
 		slug: "BayFAG",
@@ -587,9 +1802,24 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BayFEV",
 		jurisdiction: "BY"
 	},
+	"BayFwG BY": {
+		title: "Bayerisches Feuerwehrgesetz",
+		slug: "BayFwG",
+		jurisdiction: "BY"
+	},
 	"BayGastV BY": {
 		title: "Bayerische Gastst\u00e4ttenverordnung",
 		slug: "BayGastV",
+		jurisdiction: "BY"
+	},
+	"BayGrStG BY": {
+		title: "Bayerisches Grundsteuergesetz",
+		slug: "BayGrStG",
+		jurisdiction: "BY"
+	},
+	"BayHIG BY": {
+		title: "Bayerisches Hochschulinnovationsgesetz",
+		slug: "BayHIG",
 		jurisdiction: "BY"
 	},
 	"BayImSchG BY": {
@@ -605,6 +1835,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"BayJAVollzG BY": {
 		title: "Bayerisches Jugendarrestvollzugsgesetz",
 		slug: "BayJAVollzG",
+		jurisdiction: "BY"
+	},
+	"BayKiBiG BY": {
+		title: "Bayerisches Kinderbildungs- und -betreuungsgesetz",
+		slug: "BayKiBiG",
 		jurisdiction: "BY"
 	},
 	"BayKommV BY": {
@@ -637,6 +1872,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BayMG",
 		jurisdiction: "BY"
 	},
+	"BayMinG BY": {
+		title: "Bayerisches Ministergesetz",
+		slug: "BayMinG",
+		jurisdiction: "BY"
+	},
 	"BayNatSchG BY": {
 		title: "Bayerisches Naturschutzgesetz",
 		slug: "BayNatSchG",
@@ -647,9 +1887,19 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BayPrG",
 		jurisdiction: "BY"
 	},
+	"BayRKG BY": {
+		title: "Bayerisches Reisekostengesetz",
+		slug: "BayRKG",
+		jurisdiction: "BY"
+	},
 	"BaySchlG BY": {
 		title: "Bayerisches Schlichtungsgesetz",
 		slug: "BaySchlG",
+		jurisdiction: "BY"
+	},
+	"BaySchO BY": {
+		title: "Bayerische Schulordnung",
+		slug: "BaySchO",
 		jurisdiction: "BY"
 	},
 	"BayStrWG BY": {
@@ -678,7 +1928,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "BY"
 	},
 	"BayVerf BY": {
-		title: "Verfassung des Freistaates Bayern in der Fassung der Bekanntmachung",
+		title: "Verfassung des Freistaates Bayern",
 		slug: "BayVerf",
 		jurisdiction: "BY"
 	},
@@ -702,15 +1952,30 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BayWG",
 		jurisdiction: "BY"
 	},
+	BBankG: {
+		title: "Gesetz \u00fcber die Deutsche Bundesbank",
+		slug: "BBankG",
+		jurisdiction: "DE"
+	},
 	"BBauGZustV 2007 RP": {
 		title: "Landesverordnung \u00fcber Zust\u00e4ndigkeiten nach dem Baugesetzbuch",
 		slug: "BBauGZustV_RP_2007",
 		jurisdiction: "RP"
 	},
+	BBergG: {
+		title: "Bundesberggesetz",
+		slug: "BBergG",
+		jurisdiction: "DE"
+	},
 	BBesG: {
 		title: "Bundesbesoldungsgesetz",
 		slug: "BBesG",
 		jurisdiction: "DE"
+	},
+	"BBesG BE": {
+		title: "Bundesbesoldungsgesetz [- \u00dcberleitungsfassung f\u00fcr Berlin -]",
+		slug: "BBesG_BE",
+		jurisdiction: "BE"
 	},
 	BBG: {
 		title: "Bundesbeamtengesetz",
@@ -720,6 +1985,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"BbgAbfBodG BB": {
 		title: "Brandenburgisches Abfall- und Bodenschutzgesetz",
 		slug: "BbgAbfBodG",
+		jurisdiction: "BB"
+	},
+	"BbgBesG BB": {
+		title: "Brandenburgisches Besoldungsgesetz",
+		slug: "BbgBesG",
+		jurisdiction: "BB"
+	},
+	"BbgBestG BB": {
+		title: "Brandenburgisches Bestattungsgesetz",
+		slug: "BbgBestG",
 		jurisdiction: "BB"
 	},
 	"BbgBO BB": {
@@ -752,6 +2027,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BbgGastG",
 		jurisdiction: "BB"
 	},
+	"BbgGStV BB": {
+		title: "Brandenburgische Garagen- und Stellplatzverordnung",
+		slug: "BbgGStV",
+		jurisdiction: "BB"
+	},
 	"BbgHG BB": {
 		title: "Brandenburgisches Hochschulgesetz",
 		slug: "BbgHG",
@@ -780,6 +2060,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"BbgKHEG BB": {
 		title: "Brandenburgisches Krankenhausentwicklungsgesetz",
 		slug: "BbgKHEG",
+		jurisdiction: "BB"
+	},
+	"BbgKiStG BB": {
+		title: "Brandenburgisches Kirchensteuergesetz",
+		slug: "BbgKiStG",
 		jurisdiction: "BB"
 	},
 	"BbgKostO BB": {
@@ -862,6 +2147,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BbgVergG",
 		jurisdiction: "BB"
 	},
+	"BbgVSt\u00e4ttV BB": {
+		title: "Brandenburgische Versammlungsst\u00e4ttenverordnung",
+		slug: "BbgVSt\u00e4ttV",
+		jurisdiction: "BB"
+	},
 	"BbgVwGG BB": {
 		title: "Brandenburgisches Verwaltungsgerichtsgesetz",
 		slug: "BbgVwGG",
@@ -870,6 +2160,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"BbgVwZG BB": {
 		title: "Verwaltungszustellungsgesetz f\u00fcr das Land Brandenburg",
 		slug: "BbgVwZG",
+		jurisdiction: "BB"
+	},
+	"BbgWBG BB": {
+		title: "Brandenburgisches Weiterbildungsgesetz",
+		slug: "BbgWBG",
 		jurisdiction: "BB"
 	},
 	"BbgWG BB": {
@@ -882,6 +2177,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BbgZwVbG",
 		jurisdiction: "BB"
 	},
+	BBhV: {
+		title: "Bundesbeihilfeverordnung",
+		slug: "BBhV",
+		jurisdiction: "DE"
+	},
 	BBiG: {
 		title: "Berufsbildungsgesetz",
 		slug: "BBiG",
@@ -890,6 +2190,21 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	BBodSchG: {
 		title: "Bundes-Bodenschutzgesetz",
 		slug: "BBodSchG",
+		jurisdiction: "DE"
+	},
+	BBodSchV: {
+		title: "Bundes-Bodenschutz- und Altlastenverordnung",
+		slug: "BBodSchV",
+		jurisdiction: "DE"
+	},
+	BBPlG: {
+		title: "Bundesbedarfsplangesetz",
+		slug: "BBPlG",
+		jurisdiction: "DE"
+	},
+	BDG: {
+		title: "Bundesdisziplinargesetz",
+		slug: "BDG",
 		jurisdiction: "DE"
 	},
 	BDSG: {
@@ -907,9 +2222,29 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BeamtVG",
 		jurisdiction: "DE"
 	},
+	"BeamtV\u00dcV": {
+		title: "Beamtenversorgungs-\u00dcbergangsverordnung",
+		slug: "BeamtV\u00dcV",
+		jurisdiction: "DE"
+	},
+	BedGgstV: {
+		title: "Bedarfsgegenst\u00e4ndeverordnung",
+		slug: "BedGgstV",
+		jurisdiction: "DE"
+	},
 	BEEG: {
 		title: "Bundeselterngeld- und Elternzeitgesetz",
 		slug: "BEEG",
+		jurisdiction: "DE"
+	},
+	"BefBezG 2008": {
+		title: "Gesetz \u00fcber befriedete Bezirke f\u00fcr Verfassungsorgane des Bundes",
+		slug: "BefBezG_2008",
+		jurisdiction: "DE"
+	},
+	BEHG: {
+		title: "Brennstoffemissionshandelsgesetz",
+		slug: "BEHG",
 		jurisdiction: "DE"
 	},
 	"BekanntmV BB": {
@@ -962,20 +2297,80 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BerlStrG",
 		jurisdiction: "BE"
 	},
+	BeschG: {
+		title: "Beschussgesetz",
+		slug: "BeschG",
+		jurisdiction: "DE"
+	},
+	BeschussV: {
+		title: "Beschussverordnung",
+		slug: "BeschussV",
+		jurisdiction: "DE"
+	},
 	BeschV: {
 		title: "Besch\u00e4ftigungsverordnung",
 		slug: "BeschV",
 		jurisdiction: "DE"
 	},
+	"BestattG 2020 HH": {
+		title: "Bestattungsgesetz",
+		slug: "BestattG_HA_2020",
+		jurisdiction: "HH"
+	},
+	"BestattG BE": {
+		title: "Bestattungsgesetz",
+		slug: "BestattG_BE",
+		jurisdiction: "BE"
+	},
 	"BestattG BW": {
 		title: "Bestattungsgesetz",
-		slug: "BestattG_BW",
+		slug: "BestattG",
 		jurisdiction: "BW"
+	},
+	"BestattG MV": {
+		title: "Bestattungsgesetz",
+		slug: "BestattG_M-V",
+		jurisdiction: "MV"
+	},
+	"BestattG NI": {
+		title: "Gesetz \u00fcber das Leichen-, Bestattungs- und Friedhofswesen",
+		slug: "BestattG",
+		jurisdiction: "NI"
+	},
+	"BestattG SH": {
+		title: "Bestattungsgesetz",
+		slug: "BestattG",
+		jurisdiction: "SH"
+	},
+	"BestattG SL": {
+		title: "Bestattungsgesetz",
+		slug: "BestattG",
+		jurisdiction: "SL"
+	},
+	"BestattG ST": {
+		title: "Bestattungsgesetz des Landes Sachsen-Anhalt",
+		slug: "BestattG_LSA",
+		jurisdiction: "ST"
+	},
+	"BestG BY": {
+		title: "Bestattungsgesetz",
+		slug: "BestG",
+		jurisdiction: "BY"
 	},
 	"BestG NW": {
 		title: "Bestattungsgesetz",
 		slug: "BestG_NRW",
 		jurisdiction: "NW"
+	},
+	"BestG RP": {
+		title: "Bestattungsgesetz",
+		slug: "BestG",
+		jurisdiction: "RP"
+	},
+	"Bes\u00dcG": {
+		title: "Besoldungs\u00fcberleitungsgesetz",
+		slug: "Bes\u00dcG",
+		jurisdiction: "DE"
 	},
 	BetrAVG: {
 		title: "Betriebsrentengesetz",
@@ -985,6 +2380,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	BetrKV: {
 		title: "Betriebskostenverordnung",
 		slug: "BetrKV",
+		jurisdiction: "DE"
+	},
+	BetrSichV: {
+		title: "Betriebssicherheitsverordnung",
+		slug: "BetrSichV",
 		jurisdiction: "DE"
 	},
 	BetrVG: {
@@ -1000,6 +2400,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	BeurkG: {
 		title: "Beurkundungsgesetz",
 		slug: "BeurkG",
+		jurisdiction: "DE"
+	},
+	BevStatG: {
+		title: "Bev\u00f6lkerungsstatistikgesetz",
+		slug: "BevStatG",
 		jurisdiction: "DE"
 	},
 	BewG: {
@@ -1018,7 +2423,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "RP"
 	},
 	"BezStVerhG BE": {
-		title: "Gesetz zur Abbildung der St\u00e4rkeverh\u00e4ltnisse in der Bezirksverordnetenversammlung im Bezirksamt\ninfolge der Wiederholungswahl des Abgeordnetenhauses am 12. Februar 2023",
+		title: "Gesetz zur Abbildung der St\u00e4rkeverh\u00e4ltnisse in der Bezirksverordnetenversammlung im Bezirksamt infolge der Wiederholungswahl des Abgeordnetenhauses am 12. Februar 2023",
 		slug: "BezStVerhG_BE",
 		jurisdiction: "BE"
 	},
@@ -1028,9 +2433,34 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "HH"
 	},
 	"BezVwG 2011 BE": {
-		title: "Bezirksverwaltungsgesetz\nin der Fassung",
+		title: "Bezirksverwaltungsgesetz",
 		slug: "BezVwG_BE_2011",
 		jurisdiction: "BE"
+	},
+	BFDG: {
+		title: "Bundesfreiwilligendienstgesetz",
+		slug: "BFDG",
+		jurisdiction: "DE"
+	},
+	"BfG MV": {
+		title: "Bildungsfreistellungsgesetz",
+		slug: "BfG_M-V",
+		jurisdiction: "MV"
+	},
+	BfkEG: {
+		title: "Gesetz \u00fcber die Errichtung eines Bundesamtes f\u00fcr die Sicherheit der nuklearen Entsorgung",
+		slug: "BfkEG",
+		jurisdiction: "DE"
+	},
+	BfNatSchG: {
+		title: "Gesetz \u00fcber die Errichtung eines Bundesamtes f\u00fcr Naturschutz",
+		slug: "BfNatSchG",
+		jurisdiction: "DE"
+	},
+	BFSG: {
+		title: "Barrierefreiheitsst\u00e4rkungsgesetz",
+		slug: "BFSG",
+		jurisdiction: "DE"
 	},
 	BGB: {
 		title: "B\u00fcrgerliches Gesetzbuch",
@@ -1052,14 +2482,119 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BGleiG",
 		jurisdiction: "DE"
 	},
+	"BHKG NW": {
+		title: "Gesetz \u00fcber den Brandschutz, die Hilfeleistung und den Katastrophenschutz",
+		slug: "BHKG",
+		jurisdiction: "NW"
+	},
+	BHO: {
+		title: "Bundeshaushaltsordnung",
+		slug: "BHO",
+		jurisdiction: "DE"
+	},
+	"BhVO SH": {
+		title: "Beihilfeverordnung",
+		slug: "BhVO",
+		jurisdiction: "SH"
+	},
+	"BhVO SL": {
+		title: "Beihilfeverordnung",
+		slug: "BhVO",
+		jurisdiction: "SL"
+	},
+	BierStG: {
+		title: "Biersteuergesetz",
+		slug: "BierStG",
+		jurisdiction: "DE"
+	},
+	"BiFreistG ST": {
+		title: "Bildungsfreistellungsgesetz",
+		slug: "BiFreistG_ST",
+		jurisdiction: "ST"
+	},
+	"Bilanz-RL": {
+		title: "Bilanzrichtlinie",
+		slug: "Bilanz-RL",
+		jurisdiction: "EU"
+	},
 	BImSchG: {
 		title: "Bundes-Immissionsschutzgesetz",
 		slug: "BImSchG",
 		jurisdiction: "DE"
 	},
+	BinSchG: {
+		title: "Binnenschiffahrtsgesetz",
+		slug: "BinSchG",
+		jurisdiction: "DE"
+	},
+	BiomasseV: {
+		title: "Biomasseverordnung",
+		slug: "BiomasseV",
+		jurisdiction: "DE"
+	},
+	BioStoffV: {
+		title: "Biostoffverordnung",
+		slug: "BioStoffV",
+		jurisdiction: "DE"
+	},
+	"Biotech-RL": {
+		title: "Biopatentrichtlinie",
+		slug: "Biotech-RL",
+		jurisdiction: "EU"
+	},
+	BiozidVO: {
+		title: "Biozidverordnung",
+		slug: "BiozidVO",
+		jurisdiction: "EU"
+	},
+	"BiUrlG HH": {
+		title: "Hamburgisches Bildungsurlaubsgesetz",
+		slug: "BiUrlG_HA",
+		jurisdiction: "HH"
+	},
+	"BiZeitG BE": {
+		title: "Berliner Bildungszeitgesetz",
+		slug: "BiZeitG",
+		jurisdiction: "BE"
+	},
 	BJagdG: {
 		title: "Bundesjagdgesetz",
 		slug: "BJagdG",
+		jurisdiction: "DE"
+	},
+	BKAG: {
+		title: "Bundeskriminalamtgesetz",
+		slug: "BKAG",
+		jurisdiction: "DE"
+	},
+	BKatV: {
+		title: "Bu\u00dfgeldkatalog-Verordnung",
+		slug: "BKatV",
+		jurisdiction: "DE"
+	},
+	BKGG: {
+		title: "Bundeskindergeldgesetz",
+		slug: "BKGG",
+		jurisdiction: "DE"
+	},
+	BKleingG: {
+		title: "Bundeskleingartengesetz",
+		slug: "BKleingG",
+		jurisdiction: "DE"
+	},
+	BKV: {
+		title: "Berufskrankheiten-Verordnung",
+		slug: "BKV",
+		jurisdiction: "DE"
+	},
+	BLBV: {
+		title: "Bundesleistungsbesoldungsverordnung",
+		slug: "BLBV",
+		jurisdiction: "DE"
+	},
+	BLG: {
+		title: "Bundesleistungsgesetz",
+		slug: "BLG",
 		jurisdiction: "DE"
 	},
 	"BlnDSG BE": {
@@ -1087,9 +2622,29 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BMGAG",
 		jurisdiction: "HE"
 	},
+	BMinG: {
+		title: "Bundesministergesetz",
+		slug: "BMinG",
+		jurisdiction: "DE"
+	},
+	BMR: {
+		title: "Benchmark-Verordnung",
+		slug: "BMR",
+		jurisdiction: "EU"
+	},
+	BMVergV: {
+		title: "Bundesmehrarbeitsverg\u00fctungsverordnung",
+		slug: "BMVergV",
+		jurisdiction: "DE"
+	},
 	BNatSchG: {
 		title: "Bundesnaturschutzgesetz",
 		slug: "BNatSchG",
+		jurisdiction: "DE"
+	},
+	BNDG: {
+		title: "BND-Gesetz",
+		slug: "BNDG",
 		jurisdiction: "DE"
 	},
 	BNichtrSchG: {
@@ -1102,14 +2657,34 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BNotO",
 		jurisdiction: "DE"
 	},
+	BNV: {
+		title: "Bundesnebent\u00e4tigkeitsverordnung",
+		slug: "BNV",
+		jurisdiction: "DE"
+	},
 	"BodSchAG ST": {
 		title: "Bodenschutz-Ausf\u00fchrungsgesetz Sachsen-Anhalt",
 		slug: "BodSchAG_LSA",
 		jurisdiction: "ST"
 	},
+	BOKraft: {
+		title: "Verordnung \u00fcber den Betrieb von Kraftfahrunternehmen im Personenverkehr",
+		slug: "BOKraft",
+		jurisdiction: "DE"
+	},
+	BORA: {
+		title: "Berufsordnung f\u00fcr Rechtsanw\u00e4lte",
+		slug: "BORA",
+		jurisdiction: "DE"
+	},
 	"B\u00f6rsG": {
 		title: "B\u00f6rsengesetz",
 		slug: "B\u00f6rsG",
+		jurisdiction: "DE"
+	},
+	BOStB: {
+		title: "Berufsordnung der Steuerberater",
+		slug: "BOStB",
 		jurisdiction: "DE"
 	},
 	BPersVG: {
@@ -1122,9 +2697,19 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BPersVWO",
 		jurisdiction: "DE"
 	},
+	BPflV: {
+		title: "Bundespflegesatzverordnung",
+		slug: "BPflV",
+		jurisdiction: "DE"
+	},
 	BPolG: {
 		title: "Bundespolizeigesetz",
 		slug: "BPolG",
+		jurisdiction: "DE"
+	},
+	BQFG: {
+		title: "Berufsqualifikationsfeststellungsgesetz",
+		slug: "BQFG",
 		jurisdiction: "DE"
 	},
 	BRAO: {
@@ -1162,6 +2747,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BremBekG",
 		jurisdiction: "HB"
 	},
+	"BremBesG HB": {
+		title: "Bremisches Besoldungsgesetz",
+		slug: "BremBesG",
+		jurisdiction: "HB"
+	},
 	"BremBestattG HB": {
 		title: "Gesetz \u00fcber das Friedhofs- und Bestattungswesen in der Freien Hansestadt Bremen",
 		slug: "BremBestattG",
@@ -1177,14 +2767,19 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BremBGG",
 		jurisdiction: "HB"
 	},
-	"BremBO HB": {
-		title: "Bremische Landesbauordnung",
-		slug: "BremBO",
-		jurisdiction: "HB"
-	},
 	"BremBodSchG HB": {
 		title: "Bremisches Bodenschutzgesetz",
 		slug: "BremBodSchG",
+		jurisdiction: "HB"
+	},
+	"BremBVO HB": {
+		title: "Bremische Beihilfeverordnung",
+		slug: "BremBVO",
+		jurisdiction: "HB"
+	},
+	"BremBZG HB": {
+		title: "Bremisches Bildungszeitgesetz",
+		slug: "BremBZG",
 		jurisdiction: "HB"
 	},
 	"BremDG HB": {
@@ -1205,6 +2800,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"BremEGovG HB": {
 		title: "Gesetz zur F\u00f6rderung der elektronischen Verwaltung in Bremen",
 		slug: "BremEGovG",
+		jurisdiction: "HB"
+	},
+	"BremGarV HB": {
+		title: "Bremische Garagenverordnung",
+		slug: "BremGarV",
 		jurisdiction: "HB"
 	},
 	"BremGastG HB": {
@@ -1237,6 +2837,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BremHilfeG",
 		jurisdiction: "HB"
 	},
+	"BremHundeG HB": {
+		title: "Bremisches Gesetz \u00fcber das Halten von Hunden",
+		slug: "BremHundeG",
+		jurisdiction: "HB"
+	},
 	"BremIFG HB": {
 		title: "Bremer Informationsfreiheitsgesetz",
 		slug: "BremIFG",
@@ -1258,13 +2863,18 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "HB"
 	},
 	"BremKrhG HB": {
-		title: "Bremisches Krankenhausgesetz -",
+		title: "Bremisches Krankenhausgesetz",
 		slug: "BremKrhG",
 		jurisdiction: "HB"
 	},
 	"BremKTG HB": {
 		title: "Bremisches Tageseinrichtungs- und Kindertagespflegegesetz",
 		slug: "BremKTG",
+		jurisdiction: "HB"
+	},
+	"BremLBO HB": {
+		title: "Bremische Landesbauordnung",
+		slug: "BremLBO",
 		jurisdiction: "HB"
 	},
 	"BremLMG HB": {
@@ -1310,6 +2920,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"BremRichterG HB": {
 		title: "Bremisches Richtergesetz",
 		slug: "BremRichterG",
+		jurisdiction: "HB"
+	},
+	"BremRKG HB": {
+		title: "Bremisches Reisekostengesetz",
+		slug: "BremRKG",
 		jurisdiction: "HB"
 	},
 	"BremSchulG HB": {
@@ -1387,6 +3002,31 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BremWRSchG",
 		jurisdiction: "HB"
 	},
+	"BRGO 2025": {
+		title: "Gesch\u00e4ftsordnung des Bundesrates",
+		slug: "BRGO_2025",
+		jurisdiction: "DE"
+	},
+	BRKG: {
+		title: "Bundesreisekostengesetz",
+		slug: "BRKG",
+		jurisdiction: "DE"
+	},
+	BRRG: {
+		title: "Beamtenrechtsrahmengesetz",
+		slug: "BRRG",
+		jurisdiction: "DE"
+	},
+	"Br\u00fcssel-IIb-VO": {
+		title: "Verordnung 2019/1111 \u00fcber Ehesachen, elterliche Verantwortung und internationale Kindesentf\u00fchrungen",
+		slug: "Br\u00fcssel-IIb-VO",
+		jurisdiction: "EU"
+	},
+	"BSI-KritisV": {
+		title: "BSI-Kritisverordnung",
+		slug: "BSI-KritisV",
+		jurisdiction: "DE"
+	},
 	BSIG: {
 		title: "BSI-Gesetz",
 		slug: "BSIG",
@@ -1402,9 +3042,29 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BTGO_2025",
 		jurisdiction: "DE"
 	},
+	"BTHausO 2025": {
+		title: "Hausordnung des Deutschen Bundestages",
+		slug: "BTHausO_2025",
+		jurisdiction: "DE"
+	},
 	BtMG: {
 		title: "Bet\u00e4ubungsmittelgesetz",
 		slug: "BtMG",
+		jurisdiction: "DE"
+	},
+	BtMVV: {
+		title: "Bet\u00e4ubungsmittel-Verschreibungsverordnung",
+		slug: "BtMVV",
+		jurisdiction: "DE"
+	},
+	BtOG: {
+		title: "Betreuungsorganisationsgesetz",
+		slug: "BtOG",
+		jurisdiction: "DE"
+	},
+	BUKG: {
+		title: "Bundesumzugskostengesetz",
+		slug: "BUKG",
 		jurisdiction: "DE"
 	},
 	BUrlG: {
@@ -1417,6 +3077,31 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "BVerfGG",
 		jurisdiction: "DE"
 	},
+	BVerfSchG: {
+		title: "Bundesverfassungsschutzgesetz",
+		slug: "BVerfSchG",
+		jurisdiction: "DE"
+	},
+	BVFG: {
+		title: "Bundesvertriebenengesetz",
+		slug: "BVFG",
+		jurisdiction: "DE"
+	},
+	"BVO BW": {
+		title: "Beihilfeverordnung",
+		slug: "BVO",
+		jurisdiction: "BW"
+	},
+	"BVO NW": {
+		title: "Beihilfenverordnung NRW",
+		slug: "BVO_NRW",
+		jurisdiction: "NW"
+	},
+	"BVO RP": {
+		title: "Beihilfenverordnung Rheinland-Pfalz",
+		slug: "BVO",
+		jurisdiction: "RP"
+	},
 	BWahlG: {
 		title: "Bundeswahlgesetz",
 		slug: "BWahlG",
@@ -1426,6 +3111,26 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Bundeswaldgesetz",
 		slug: "BWaldG",
 		jurisdiction: "DE"
+	},
+	BwFinSVermG: {
+		title: "Bundeswehrfinanzierungs- und sonderverm\u00f6gensgesetz",
+		slug: "BwFinSVermG",
+		jurisdiction: "DE"
+	},
+	BWO: {
+		title: "Bundeswahlordnung",
+		slug: "BWO",
+		jurisdiction: "DE"
+	},
+	BzBlG: {
+		title: "Benzinbleigesetz",
+		slug: "BzBlG",
+		jurisdiction: "DE"
+	},
+	"BzG BW": {
+		title: "Bildungszeitgesetz Baden-W\u00fcrttemberg",
+		slug: "BzG_BW",
+		jurisdiction: "BW"
 	},
 	BZRG: {
 		title: "Bundeszentralregistergesetz",
@@ -1442,14 +3147,94 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "ChemG",
 		jurisdiction: "DE"
 	},
+	"CLP-VO": {
+		title: "CLP-Verordnung",
+		slug: "CLP-VO",
+		jurisdiction: "EU"
+	},
+	CO2KostAufG: {
+		title: "Gesetz zur Aufteilung der Kohlendioxidkosten und zur Aufteilung der Betriebskosten bei Einbau einer mit Gas, Heiz\u00f6l oder Fl\u00fcssiggas beschickten Heizungsanlage",
+		slug: "CO2KostAufG",
+		jurisdiction: "DE"
+	},
+	CRA: {
+		title: "Cyberresilienz-Verordnung",
+		slug: "CRA",
+		jurisdiction: "EU"
+	},
+	CRD: {
+		title: "Kapitalad\u00e4quanzrichtlinie",
+		slug: "CRD",
+		jurisdiction: "EU"
+	},
+	CRR: {
+		title: "Kapitalad\u00e4quanzverordnung",
+		slug: "CRR",
+		jurisdiction: "EU"
+	},
+	CSDDD: {
+		title: "Lieferkettenrichtlinie",
+		slug: "CSDDD",
+		jurisdiction: "EU"
+	},
+	CSDR: {
+		title: "Zentralverwahrerverordnung",
+		slug: "CSDR",
+		jurisdiction: "EU"
+	},
+	CsgG: {
+		title: "Carsharinggesetz",
+		slug: "CsgG",
+		jurisdiction: "DE"
+	},
+	CSRD: {
+		title: "Richtlinie \u00fcber die Nachhaltigkeitsberichterstattung von Unternehmen",
+		slug: "CSRD",
+		jurisdiction: "EU"
+	},
+	CTR: {
+		title: "Verordnung 536/2014 \u00fcber klinische Pr\u00fcfungen mit Humanarzneimitteln",
+		slug: "CTR",
+		jurisdiction: "EU"
+	},
+	"Datenbank-RL": {
+		title: "Datenbankrichtlinie",
+		slug: "Datenbank-RL",
+		jurisdiction: "EU"
+	},
 	"DBauV BY": {
 		title: "Digitale Bauantragsverordnung",
 		slug: "DBauV",
 		jurisdiction: "BY"
 	},
+	DBUStiftG: {
+		title: "Gesetz zur Errichtung einer Stiftung \"Deutsche Bundesstiftung Umwelt\"",
+		slug: "DBUStiftG",
+		jurisdiction: "DE"
+	},
 	DDG: {
 		title: "Digitale-Dienste-Gesetz",
 		slug: "DDG",
+		jurisdiction: "DE"
+	},
+	"DDR-Verf 1949": {
+		title: "Verfassung der DDR (1949)",
+		slug: "DDR-Verf_1949",
+		jurisdiction: "DE"
+	},
+	"DDR-Verf 1968": {
+		title: "Verfassung der DDR (1968)",
+		slug: "DDR-Verf_1968",
+		jurisdiction: "DE"
+	},
+	"DDR-Verf 1974": {
+		title: "Verfassung der DDR (1974)",
+		slug: "DDR-Verf_1974",
+		jurisdiction: "DE"
+	},
+	"De-Mail-G": {
+		title: "De-Mail-Gesetz",
+		slug: "De-Mail-G",
 		jurisdiction: "DE"
 	},
 	"DepG HB": {
@@ -1467,10 +3252,305 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "DesignG",
 		jurisdiction: "DE"
 	},
+	DesignRL: {
+		title: "Richtlinie 98/71 \u00fcber den rechtlichen Schutz von Mustern und Modellen",
+		slug: "DesignRL",
+		jurisdiction: "EU"
+	},
+	"DesignRL 2024": {
+		title: "Richtlinie 2024/2823 \u00fcber den rechtlichen Schutz von Designs",
+		slug: "DesignRL_2024",
+		jurisdiction: "EU"
+	},
+	DesignV: {
+		title: "Designverordnung",
+		slug: "DesignV",
+		jurisdiction: "DE"
+	},
+	DGA: {
+		title: "Daten-Governance-Rechtsakt",
+		slug: "DGA",
+		jurisdiction: "EU"
+	},
+	"DGUV V 1": {
+		title: "Grunds\u00e4tze der Pr\u00e4vention",
+		slug: "DGUV_V_1",
+		jurisdiction: "DE"
+	},
+	"DGUV V 1 2026": {
+		title: "Grunds\u00e4tze der Pr\u00e4vention",
+		slug: "DGUV_V_1_2026",
+		jurisdiction: "DE"
+	},
+	"DGUV V 15": {
+		title: "Elektromagnetische Felder",
+		slug: "DGUV_V_15",
+		jurisdiction: "DE"
+	},
+	"DGUV V 16": {
+		title: "Elektromagnetische Felder",
+		slug: "DGUV_V_16",
+		jurisdiction: "DE"
+	},
+	"DGUV V 17": {
+		title: "Veranstaltungs- und Produktionsst\u00e4tten f\u00fcr szenische Darstellung",
+		slug: "DGUV_V_17",
+		jurisdiction: "DE"
+	},
+	"DGUV V 18": {
+		title: "Veranstaltungs- und Produktionsst\u00e4tten f\u00fcr szenische Darstellung",
+		slug: "DGUV_V_18",
+		jurisdiction: "DE"
+	},
+	"DGUV V 19": {
+		title: "Schausteller- und Zirkusunternehmen",
+		slug: "DGUV_V_19",
+		jurisdiction: "DE"
+	},
+	"DGUV V 2": {
+		title: "Betriebs\u00e4rztinnen und Betriebs\u00e4rzte sowie Fachkr\u00e4fte f\u00fcr Arbeitssicherheit",
+		slug: "DGUV_V_2",
+		jurisdiction: "DE"
+	},
+	"DGUV V 21": {
+		title: "Abwassertechnische Anlagen",
+		slug: "DGUV_V_21",
+		jurisdiction: "DE"
+	},
+	"DGUV V 22": {
+		title: "Abwassertechnische Anlagen",
+		slug: "DGUV_V_22",
+		jurisdiction: "DE"
+	},
+	"DGUV V 23": {
+		title: "Wach- und Sicherungsdienste",
+		slug: "DGUV_V_23",
+		jurisdiction: "DE"
+	},
+	"DGUV V 24": {
+		title: "Wach- und Sicherungsdienste",
+		slug: "DGUV_V_24",
+		jurisdiction: "DE"
+	},
+	"DGUV V 25": {
+		title: "\u00dcberfallpr\u00e4vention",
+		slug: "DGUV_V_25",
+		jurisdiction: "DE"
+	},
+	"DGUV V 29": {
+		title: "Steinbr\u00fcche, Gr\u00e4bereien und Halden",
+		slug: "DGUV_V_29",
+		jurisdiction: "DE"
+	},
+	"DGUV V 3": {
+		title: "Elektrische Anlagen und Betriebsmittel",
+		slug: "DGUV_V_3",
+		jurisdiction: "DE"
+	},
+	"DGUV V 32": {
+		title: "Kernkraftwerke",
+		slug: "DGUV_V_32",
+		jurisdiction: "DE"
+	},
+	"DGUV V 36": {
+		title: "Hafenarbeit",
+		slug: "DGUV_V_36",
+		jurisdiction: "DE"
+	},
+	"DGUV V 37": {
+		title: "Hafenarbeit",
+		slug: "DGUV_V_37",
+		jurisdiction: "DE"
+	},
+	"DGUV V 38": {
+		title: "Bauarbeiten",
+		slug: "DGUV_V_38",
+		jurisdiction: "DE"
+	},
+	"DGUV V 4": {
+		title: "Elektrische Anlagen und Betriebsmittel",
+		slug: "DGUV_V_4",
+		jurisdiction: "DE"
+	},
+	"DGUV V 40": {
+		title: "Taucherarbeiten",
+		slug: "DGUV_V_40",
+		jurisdiction: "DE"
+	},
+	"DGUV V 42": {
+		title: "Zelte und Tragluftbauten",
+		slug: "DGUV_V_42",
+		jurisdiction: "DE"
+	},
+	"DGUV V 43": {
+		title: "M\u00fcllbeseitigung",
+		slug: "DGUV_V_43",
+		jurisdiction: "DE"
+	},
+	"DGUV V 44": {
+		title: "M\u00fcllbeseitigung",
+		slug: "DGUV_V_44",
+		jurisdiction: "DE"
+	},
+	"DGUV V 48": {
+		title: "Stra\u00dfenreinigung",
+		slug: "DGUV_V_48",
+		jurisdiction: "DE"
+	},
+	"DGUV V 49": {
+		title: "Feuerwehren",
+		slug: "DGUV_V_49",
+		jurisdiction: "DE"
+	},
+	"DGUV V 52": {
+		title: "Krane",
+		slug: "DGUV_V_52",
+		jurisdiction: "DE"
+	},
+	"DGUV V 53": {
+		title: "Krane",
+		slug: "DGUV_V_53",
+		jurisdiction: "DE"
+	},
+	"DGUV V 54": {
+		title: "Winden, Hub- und Zugger\u00e4te",
+		slug: "DGUV_V_54",
+		jurisdiction: "DE"
+	},
+	"DGUV V 55": {
+		title: "Winden, Hub- und Zugger\u00e4te",
+		slug: "DGUV_V_55",
+		jurisdiction: "DE"
+	},
+	"DGUV V 56": {
+		title: "Arbeiten mit Schussapparaten",
+		slug: "DGUV_V_56",
+		jurisdiction: "DE"
+	},
+	"DGUV V 57": {
+		title: "Arbeiten mit Schussapparaten",
+		slug: "DGUV_V_57",
+		jurisdiction: "DE"
+	},
+	"DGUV V 60": {
+		title: "Wasserfahrzeuge mit Betriebserlaubnis auf Binnengew\u00e4ssern",
+		slug: "DGUV_V_60",
+		jurisdiction: "DE"
+	},
+	"DGUV V 60 2025": {
+		title: "Binnenschifffahrt \u2013 Binnenschiffe und schwimmende Ger\u00e4te",
+		slug: "DGUV_V_60_2025",
+		jurisdiction: "DE"
+	},
+	"DGUV V 61": {
+		title: "Wasserfahrzeuge mit Betriebserlaubnis auf Binnengew\u00e4ssern",
+		slug: "DGUV_V_61",
+		jurisdiction: "DE"
+	},
+	"DGUV V 62": {
+		title: "Maschinenanlagen auf Wasserfahrzeugen und schwimmenden Ger\u00e4ten",
+		slug: "DGUV_V_62",
+		jurisdiction: "DE"
+	},
+	"DGUV V 63": {
+		title: "Maschinenanlagen auf Wasserfahrzeugen und schwimmenden Ger\u00e4ten",
+		slug: "DGUV_V_63",
+		jurisdiction: "DE"
+	},
+	"DGUV V 64": {
+		title: "Schwimmende Ger\u00e4te",
+		slug: "DGUV_V_64",
+		jurisdiction: "DE"
+	},
+	"DGUV V 67": {
+		title: "Flurf\u00f6rderzeuge",
+		slug: "DGUV_V_67",
+		jurisdiction: "DE"
+	},
+	"DGUV V 68": {
+		title: "Flurf\u00f6rderzeuge",
+		slug: "DGUV_V_68",
+		jurisdiction: "DE"
+	},
+	"DGUV V 69": {
+		title: "Flurf\u00f6rderzeuge",
+		slug: "DGUV_V_69",
+		jurisdiction: "DE"
+	},
+	"DGUV V 70": {
+		title: "Fahrzeuge",
+		slug: "DGUV_V_70",
+		jurisdiction: "DE"
+	},
+	"DGUV V 71": {
+		title: "Fahrzeuge",
+		slug: "DGUV_V_71",
+		jurisdiction: "DE"
+	},
+	"DGUV V 72": {
+		title: "Eisenbahnen",
+		slug: "DGUV_V_72",
+		jurisdiction: "DE"
+	},
+	"DGUV V 73": {
+		title: "Schienenbahnen",
+		slug: "DGUV_V_73",
+		jurisdiction: "DE"
+	},
+	"DGUV V 74": {
+		title: "Seilschwebebahnen und Schlepplifte",
+		slug: "DGUV_V_74",
+		jurisdiction: "DE"
+	},
+	"DGUV V 77": {
+		title: "Arbeiten im Bereich von Gleisen",
+		slug: "DGUV_V_77",
+		jurisdiction: "DE"
+	},
+	"DGUV V 78": {
+		title: "Arbeiten im Bereich von Gleisen",
+		slug: "DGUV_V_78",
+		jurisdiction: "DE"
+	},
+	"DGUV V 79": {
+		title: "Verwendung von Fl\u00fcssiggas",
+		slug: "DGUV_V_79",
+		jurisdiction: "DE"
+	},
+	"DGUV V 80": {
+		title: "Verwendung von Fl\u00fcssiggas",
+		slug: "DGUV_V_80",
+		jurisdiction: "DE"
+	},
+	"DGUV V 81": {
+		title: "Schulen",
+		slug: "DGUV_V_81",
+		jurisdiction: "DE"
+	},
+	"DGUV V 82": {
+		title: "Kindertageseinrichtungen",
+		slug: "DGUV_V_82",
+		jurisdiction: "DE"
+	},
+	"DGUV V 84": {
+		title: "Seeschifffahrt",
+		slug: "DGUV_V_84",
+		jurisdiction: "DE"
+	},
+	"DL-InfoV": {
+		title: "Dienstleistungs-Informationspflichten-Verordnung",
+		slug: "DL-InfoV",
+		jurisdiction: "DE"
+	},
 	DMA: {
 		title: "Digital Markets Act",
 		slug: "DMA",
 		jurisdiction: "EU"
+	},
+	DNG: {
+		title: "Datennutzungsgesetz",
+		slug: "DNG",
+		jurisdiction: "DE"
 	},
 	DORA: {
 		title: "Verordnung 2022/2554 \u00fcber die digitale operationale Resilienz im Finanzsektor",
@@ -1486,6 +3566,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Drittelbeteiligungsgesetz",
 		slug: "DrittelbG",
 		jurisdiction: "DE"
+	},
+	"Drohnen-DVO": {
+		title: "Drohnen-Durchf\u00fchrungsverordnung",
+		slug: "Drohnen-DVO",
+		jurisdiction: "EU"
 	},
 	DSA: {
 		title: "Gesetz \u00fcber digitale Dienste",
@@ -1577,6 +3662,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "Dublin-III-VO",
 		jurisdiction: "EU"
 	},
+	"D\u00fcngG": {
+		title: "D\u00fcngegesetz",
+		slug: "D\u00fcngG",
+		jurisdiction: "DE"
+	},
+	"D\u00fcV": {
+		title: "D\u00fcngeverordnung",
+		slug: "D\u00fcV",
+		jurisdiction: "DE"
+	},
 	DV: {
 		title: "Datenverordnung",
 		slug: "DV",
@@ -1617,10 +3712,30 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "DVOWaffG",
 		jurisdiction: "BW"
 	},
+	DVStB: {
+		title: "Verordnung zur Durchf\u00fchrung der Vorschriften \u00fcber Steuerberater, Steuerbevollm\u00e4chtigte und Berufsaus\u00fcbungsgesellschaften",
+		slug: "DVStB",
+		jurisdiction: "DE"
+	},
+	EAA: {
+		title: "Barrierefreiheitsrichtlinie",
+		slug: "EAA",
+		jurisdiction: "EU"
+	},
 	"EAnsprPG SL": {
 		title: "EA-Gesetz Saarland",
 		slug: "EAnsprPG_SL",
 		jurisdiction: "SL"
+	},
+	"EBA-VO": {
+		title: "EBA-Verordnung",
+		slug: "EBA-VO",
+		jurisdiction: "EU"
+	},
+	"EBAO BY": {
+		title: "Einforderungs- und Beitreibungsanordnung",
+		slug: "EBAO",
+		jurisdiction: "BY"
 	},
 	"EBG BE": {
 		title: "Erschlie\u00dfungsbeitragsgesetz",
@@ -1632,10 +3747,55 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "EBRG",
 		jurisdiction: "DE"
 	},
+	EBV: {
+		title: "Entgeltbescheinigungsverordnung",
+		slug: "EBV",
+		jurisdiction: "DE"
+	},
+	"ECSP-VO": {
+		title: "Schwarmfinanzierungsverordnung",
+		slug: "ECSP-VO",
+		jurisdiction: "EU"
+	},
+	"EDL-G": {
+		title: "Gesetz \u00fcber Energiedienstleistungen und andere Energieeffizienzma\u00dfnahmen",
+		slug: "EDL-G",
+		jurisdiction: "DE"
+	},
+	"EEAusbAkzG ST": {
+		title: "Gesetz zur Akzeptanzsteigerung und Beteiligung beim Ausbau der erneuerbaren Energien",
+		slug: "EEAusbAkzG_ST",
+		jurisdiction: "ST"
+	},
+	"EEG 2023": {
+		title: "Erneuerbare-Energien-Gesetz",
+		slug: "EEG_2023",
+		jurisdiction: "DE"
+	},
 	"EEG NW": {
 		title: "Landesenteignungs- und -entsch\u00e4digungsgesetz",
 		slug: "EEG_NRW",
 		jurisdiction: "NW"
+	},
+	EEV: {
+		title: "Erneuerbare-Energien-Verordnung",
+		slug: "EEV",
+		jurisdiction: "DE"
+	},
+	"EG-FGV": {
+		title: "EG-Fahrzeuggenehmigungsverordnung",
+		slug: "EG-FGV",
+		jurisdiction: "DE"
+	},
+	EGAktG: {
+		title: "Einf\u00fchrungsgesetz zum Aktiengesetz",
+		slug: "EGAktG",
+		jurisdiction: "DE"
+	},
+	EGAO: {
+		title: "Einf\u00fchrungsgesetz zur Abgabenordnung",
+		slug: "EGAO",
+		jurisdiction: "DE"
 	},
 	EGBGB: {
 		title: "Einf\u00fchrungsgesetz zum B\u00fcrgerlichen Gesetzbuche",
@@ -1645,6 +3805,26 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	EGGmbHG: {
 		title: "GmbHG-Einf\u00fchrungsgesetz",
 		slug: "EGGmbHG",
+		jurisdiction: "DE"
+	},
+	EGGVG: {
+		title: "Einf\u00fchrungsgesetz zum Gerichtsverfassungsgesetz",
+		slug: "EGGVG",
+		jurisdiction: "DE"
+	},
+	EGHGB: {
+		title: "Einf\u00fchrungsgesetz zum Handelsgesetzbuch",
+		slug: "EGHGB",
+		jurisdiction: "DE"
+	},
+	EGInsO: {
+		title: "Einf\u00fchrungsgesetz zur Insolvenzordnung",
+		slug: "EGInsO",
+		jurisdiction: "DE"
+	},
+	EGovG: {
+		title: "E-Government-Gesetz",
+		slug: "EGovG",
 		jurisdiction: "DE"
 	},
 	"EGovG BE": {
@@ -1666,6 +3846,31 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "E-Government-Gesetz Nordrhein-Westfalen",
 		slug: "EGovG_NRW",
 		jurisdiction: "NW"
+	},
+	"EGovGRP RP": {
+		title: "E-Government-Gesetz Rheinland-Pfalz",
+		slug: "EGovGRP",
+		jurisdiction: "RP"
+	},
+	EGStGB: {
+		title: "Einf\u00fchrungsgesetz zum Strafgesetzbuch",
+		slug: "EGStGB",
+		jurisdiction: "DE"
+	},
+	EGStPO: {
+		title: "Einf\u00fchrungsgesetz zur Strafproze\u00dfordnung",
+		slug: "EGStPO",
+		jurisdiction: "DE"
+	},
+	EGVVG: {
+		title: "Einf\u00fchrungsgesetz zum Versicherungsvertragsgesetz",
+		slug: "EGVVG",
+		jurisdiction: "DE"
+	},
+	EGZPO: {
+		title: "Gesetz, betreffend die Einf\u00fchrung der Zivilproze\u00dfordnung",
+		slug: "EGZPO",
+		jurisdiction: "DE"
 	},
 	"EigBG BW": {
 		title: "Eigenbetriebsgesetz",
@@ -1692,9 +3897,44 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "EigVO",
 		jurisdiction: "SL"
 	},
+	EinbTestV: {
+		title: "Einb\u00fcrgerungstestverordnung",
+		slug: "EinbTestV",
+		jurisdiction: "DE"
+	},
+	EinigVtr: {
+		title: "Einigungsvertrag",
+		slug: "EinigVtr",
+		jurisdiction: "DE"
+	},
+	EinSiG: {
+		title: "Einlagensicherungsgesetz",
+		slug: "EinSiG",
+		jurisdiction: "DE"
+	},
+	EinwV: {
+		title: "Einwilligungsverwaltungsverordnung",
+		slug: "EinwV",
+		jurisdiction: "DE"
+	},
+	"EIOPA-VO": {
+		title: "EIOPA-Verordnung",
+		slug: "EIOPA-VO",
+		jurisdiction: "EU"
+	},
 	eKFV: {
 		title: "Elektrokleinstfahrzeuge-Verordnung",
 		slug: "eKFV",
+		jurisdiction: "DE"
+	},
+	ElektroG: {
+		title: "Elektro- und Elektronikger\u00e4tegesetz",
+		slug: "ElektroG",
+		jurisdiction: "DE"
+	},
+	EMASPrivilegV: {
+		title: "EMAS-Privilegierungs-Verordnung",
+		slug: "EMASPrivilegV",
 		jurisdiction: "DE"
 	},
 	EMFA: {
@@ -1702,13 +3942,63 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "EMFA",
 		jurisdiction: "EU"
 	},
+	EMIR: {
+		title: "Verordnung 648/2012 \u00fcber OTC-Derivate, zentrale Gegenparteien und Transaktionsregister",
+		slug: "EMIR",
+		jurisdiction: "EU"
+	},
+	EmoG: {
+		title: "Elektromobilit\u00e4tsgesetz",
+		slug: "EmoG",
+		jurisdiction: "DE"
+	},
+	EnEfG: {
+		title: "Energieeffizienzgesetz",
+		slug: "EnEfG",
+		jurisdiction: "DE"
+	},
+	EnergieStG: {
+		title: "Energiesteuergesetz",
+		slug: "EnergieStG",
+		jurisdiction: "DE"
+	},
+	EnFG: {
+		title: "Energiefinanzierungsgesetz",
+		slug: "EnFG",
+		jurisdiction: "DE"
+	},
+	"Enforcement-RL": {
+		title: "Richtlinie 2004/48 zur Durchsetzung der Rechte des geistigen Eigentums",
+		slug: "Enforcement-RL",
+		jurisdiction: "EU"
+	},
+	EnLAG: {
+		title: "Energieleitungsausbaugesetz",
+		slug: "EnLAG",
+		jurisdiction: "DE"
+	},
+	EnSiG: {
+		title: "Energiesicherungsgesetz",
+		slug: "EnSiG",
+		jurisdiction: "DE"
+	},
+	EnStatG: {
+		title: "Energiestatistikgesetz",
+		slug: "EnStatG",
+		jurisdiction: "DE"
+	},
+	EnSTransV: {
+		title: "Energiesteuer- und Stromsteuer-Transparenzverordnung",
+		slug: "EnSTransV",
+		jurisdiction: "DE"
+	},
 	"EnteigG 1971 SH": {
-		title: "Gesetz \u00fcber die Enteignung von Grundeigentum\nVom 11. Juni 1874,\nin der Fassung der Bekanntmachung",
+		title: "Gesetz \u00fcber die Enteignung von Grundeigentum",
 		slug: "EnteigG_SH_1971",
 		jurisdiction: "SH"
 	},
 	"EntEigG 1980 HH": {
-		title: "Hamburgisches Enteignungsgesetz\nin der Fassung",
+		title: "Hamburgisches Enteignungsgesetz",
 		slug: "EntEigG_HA_1980",
 		jurisdiction: "HH"
 	},
@@ -1742,6 +4032,21 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "EnWG",
 		jurisdiction: "DE"
 	},
+	EPPSG: {
+		title: "Studierenden-Energiepreispauschalengesetz",
+		slug: "EPPSG",
+		jurisdiction: "DE"
+	},
+	"EP\u00dcbersVO": {
+		title: "Verordnung \u00fcber die \u00dcbersetzungsregelungen f\u00fcr den einheitlichen Patentschutz",
+		slug: "EP\u00dcbersVO",
+		jurisdiction: "EU"
+	},
+	EPVO: {
+		title: "Verordnung \u00fcber den einheitlichen Patentschutz",
+		slug: "EPVO",
+		jurisdiction: "EU"
+	},
 	ErbbauRG: {
 		title: "Erbbaurechtsgesetz",
 		slug: "ErbbauRG",
@@ -1757,6 +4062,26 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "ErbStG",
 		jurisdiction: "DE"
 	},
+	ErbStH: {
+		title: "Erbschaftsteuer-Hinweise",
+		slug: "ErbStH",
+		jurisdiction: "DE"
+	},
+	ErbStR: {
+		title: "Erbschaftsteuer-Richtlinien",
+		slug: "ErbStR",
+		jurisdiction: "DE"
+	},
+	"ErmittPersVO NW": {
+		title: "Verordnung \u00fcber die Ermittlungspersonen der Staatsanwaltschaft",
+		slug: "ErmittPersVO_NRW",
+		jurisdiction: "NW"
+	},
+	ErsatzbaustoffV: {
+		title: "Ersatzbaustoffverordnung",
+		slug: "ErsatzbaustoffV",
+		jurisdiction: "DE"
+	},
 	"ErschlBeitrGEinhFV 2024 BE": {
 		title: "Verordnung zur Festsetzung von Einheitss\u00e4tzen des Erschlie\u00dfungsbeitragsgesetzes",
 		slug: "ErschlBeitrGEinhFV_BE_2024",
@@ -1766,6 +4091,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Verordnung \u00fcber den elektronischen Rechtsverkehr mit der Justiz im Land Berlin",
 		slug: "ERVJustV",
 		jurisdiction: "BE"
+	},
+	ERVV: {
+		title: "Elektronischer-Rechtsverkehr-Verordnung",
+		slug: "ERVV",
+		jurisdiction: "DE"
 	},
 	"ERVV Ju BY": {
 		title: "E-Rechtsverkehrsverordnung Justiz",
@@ -1777,6 +4107,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "ERVVO",
 		jurisdiction: "HB"
 	},
+	ESchG: {
+		title: "Embryonenschutzgesetz",
+		slug: "ESchG",
+		jurisdiction: "DE"
+	},
+	"ESMA-VO": {
+		title: "ESMA-Verordnung",
+		slug: "ESMA-VO",
+		jurisdiction: "EU"
+	},
 	"EStDV 1955": {
 		title: "Einkommensteuer-Durchf\u00fchrungsverordnung",
 		slug: "EStDV_1955",
@@ -1787,10 +4127,30 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "EStG",
 		jurisdiction: "DE"
 	},
+	EStH: {
+		title: "Einkommensteuer-Hinweise",
+		slug: "EStH",
+		jurisdiction: "DE"
+	},
+	EStR: {
+		title: "Einkommensteuer-Richtlinien",
+		slug: "EStR",
+		jurisdiction: "DE"
+	},
+	"ESZ-VO": {
+		title: "Verordnung \u00fcber das erg\u00e4nzende Schutzzertifikat f\u00fcr Arzneimittel",
+		slug: "ESZ-VO",
+		jurisdiction: "EU"
+	},
 	ETRL: {
 		title: "Entgelttransparenzrichtlinie",
 		slug: "ETRL",
 		jurisdiction: "EU"
+	},
+	"EU-EnergieKBG": {
+		title: "EU-Energiekrisenbeitragsgesetz",
+		slug: "EU-EnergieKBG",
+		jurisdiction: "DE"
 	},
 	"EU-VSchDG": {
 		title: "EU-Verbraucherschutzdurchf\u00fchrungsgesetz",
@@ -1801,6 +4161,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Europaabgeordnetengesetz",
 		slug: "EuAbgG",
 		jurisdiction: "DE"
+	},
+	EUAHiG: {
+		title: "EU-Amtshilfegesetz",
+		slug: "EUAHiG",
+		jurisdiction: "DE"
+	},
+	EUDR: {
+		title: "Entwaldungsverordnung",
+		slug: "EUDR",
+		jurisdiction: "EU"
 	},
 	EuErbVO: {
 		title: "Erbrechtsverordnung",
@@ -1822,10 +4192,35 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "EuMahnverfVO",
 		jurisdiction: "EU"
 	},
+	EuPAG: {
+		title: "Gesetz \u00fcber die T\u00e4tigkeit europ\u00e4ischer Patentanw\u00e4lte in Deutschland",
+		slug: "EuPAG",
+		jurisdiction: "DE"
+	},
+	EuRAG: {
+		title: "Gesetz \u00fcber die T\u00e4tigkeit europ\u00e4ischer Rechtsanw\u00e4lte in Deutschland",
+		slug: "EuRAG",
+		jurisdiction: "DE"
+	},
+	EUrlV: {
+		title: "Erholungsurlaubsverordnung",
+		slug: "EUrlV",
+		jurisdiction: "DE"
+	},
 	"Eurodac-VO": {
 		title: "Eurodac-Verordnung",
 		slug: "Eurodac-VO",
 		jurisdiction: "EU"
+	},
+	"Eurodac-VO 2024": {
+		title: "Eurodac-Verordnung 2024",
+		slug: "Eurodac-VO_2024",
+		jurisdiction: "EU"
+	},
+	"EUStBV 1993": {
+		title: "Einfuhrumsatzsteuer-Befreiungsverordnung",
+		slug: "EUStBV_1993",
+		jurisdiction: "DE"
 	},
 	EUV: {
 		title: "Vertrag \u00fcber die Europ\u00e4ische Union",
@@ -1837,9 +4232,19 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "EuVTVO",
 		jurisdiction: "EU"
 	},
-	EVPG: {
-		title: "Energieverbrauchsrelevante-Produkte-Gesetz",
-		slug: "EVPG",
+	EuWG: {
+		title: "Europawahlgesetz",
+		slug: "EuWG",
+		jurisdiction: "DE"
+	},
+	EUZBBG: {
+		title: "Gesetz \u00fcber die Zusammenarbeit von Bundesregierung und Deutschem Bundestag in Angelegenheiten der Europ\u00e4ischen Union",
+		slug: "EUZBBG",
+		jurisdiction: "DE"
+	},
+	EUZBLG: {
+		title: "Gesetz \u00fcber die Zusammenarbeit von Bund und L\u00e4ndern in Angelegenheiten der Europ\u00e4ischen Union",
+		slug: "EUZBLG",
 		jurisdiction: "DE"
 	},
 	"EW\u00e4rmeG BW": {
@@ -1852,10 +4257,30 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "EWG_Bln",
 		jurisdiction: "BE"
 	},
+	EWKFondsG: {
+		title: "Einwegkunststofffondsgesetz",
+		slug: "EWKFondsG",
+		jurisdiction: "DE"
+	},
 	"EWKG SH": {
 		title: "Energiewende- und Klimaschutzgesetz",
 		slug: "EWKG",
 		jurisdiction: "SH"
+	},
+	EWPBG: {
+		title: "Erdgas-W\u00e4rme-Preisbremsengesetz",
+		slug: "EWPBG",
+		jurisdiction: "DE"
+	},
+	eWpG: {
+		title: "Gesetz \u00fcber elektronische Wertpapiere",
+		slug: "eWpG",
+		jurisdiction: "DE"
+	},
+	FAG: {
+		title: "Finanzausgleichsgesetz",
+		slug: "FAG",
+		jurisdiction: "DE"
 	},
 	"FAG MV": {
 		title: "Finanzausgleichsgesetz Mecklenburg-Vorpommern",
@@ -1866,6 +4291,21 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Gesetz \u00fcber das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit",
 		slug: "FamFG",
 		jurisdiction: "DE"
+	},
+	FamGKG: {
+		title: "Gesetz \u00fcber Gerichtskosten in Familiensachen",
+		slug: "FamGKG",
+		jurisdiction: "DE"
+	},
+	FAO: {
+		title: "Fachanwaltsordnung",
+		slug: "FAO",
+		jurisdiction: "DE"
+	},
+	"FBG HE": {
+		title: "Friedhofs- und Bestattungsgesetz",
+		slug: "FBG",
+		jurisdiction: "HE"
 	},
 	"FeiertG BE": {
 		title: "Gesetz \u00fcber die Sonn- und Feiertage",
@@ -1882,6 +4322,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "FernUSG",
 		jurisdiction: "DE"
 	},
+	FeuerschStG: {
+		title: "Feuerschutzsteuergesetz",
+		slug: "FeuerschStG",
+		jurisdiction: "DE"
+	},
 	FeV: {
 		title: "Fahrerlaubnis-Verordnung",
 		slug: "FeV",
@@ -1892,9 +4337,24 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "FGO",
 		jurisdiction: "DE"
 	},
+	FinaRisikoV: {
+		title: "Finanz- und Risikotragf\u00e4higkeitsinformationenverordnung",
+		slug: "FinaRisikoV",
+		jurisdiction: "DE"
+	},
 	FinDAG: {
 		title: "Finanzdienstleistungsaufsichtsgesetz",
 		slug: "FinDAG",
+		jurisdiction: "DE"
+	},
+	FKAG: {
+		title: "Finanzkonglomerate-Aufsichtsgesetz",
+		slug: "FKAG",
+		jurisdiction: "DE"
+	},
+	FKAustG: {
+		title: "Finanzkonten-Informationsaustauschgesetz",
+		slug: "FKAustG",
 		jurisdiction: "DE"
 	},
 	"FKrG MV": {
@@ -1902,15 +4362,55 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "FKrG_M-V",
 		jurisdiction: "MV"
 	},
+	FKVO: {
+		title: "Fusionskontrollverordnung",
+		slug: "FKVO",
+		jurisdiction: "EU"
+	},
 	FlG: {
 		title: "Fleischgesetz",
 		slug: "FlG",
 		jurisdiction: "DE"
 	},
+	"Fl\u00fcAG NW": {
+		title: "Fl\u00fcchtlingsaufnahmegesetz",
+		slug: "Fl\u00fcAG",
+		jurisdiction: "NW"
+	},
+	FlugDaG: {
+		title: "Fluggastdatengesetz",
+		slug: "FlugDaG",
+		jurisdiction: "DE"
+	},
+	FluggastrechteVO: {
+		title: "Fluggastrechteverordnung",
+		slug: "FluggastrechteVO",
+		jurisdiction: "EU"
+	},
+	FlurbG: {
+		title: "Flurbereinigungsgesetz",
+		slug: "FlurbG",
+		jurisdiction: "DE"
+	},
+	FMSAKostV: {
+		title: "FMSA-Kostenverordnung",
+		slug: "FMSAKostV",
+		jurisdiction: "DE"
+	},
+	"Folgerechts-RL": {
+		title: "Folgerechtsrichtlinie",
+		slug: "Folgerechts-RL",
+		jurisdiction: "EU"
+	},
 	"F\u00f6rmVfVO BE": {
 		title: "Verordnung \u00fcber das f\u00f6rmliche Verwaltungsverfahren",
 		slug: "F\u00f6rmVfVO",
 		jurisdiction: "BE"
+	},
+	FPersV: {
+		title: "Fahrpersonalverordnung",
+		slug: "FPersV",
+		jurisdiction: "DE"
 	},
 	FPfZG: {
 		title: "Familienpflegezeitgesetz",
@@ -1922,19 +4422,29 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "FraktG_HE",
 		jurisdiction: "HE"
 	},
+	"FraktG NW": {
+		title: "Fraktionsgesetz",
+		slug: "FraktG_NRW",
+		jurisdiction: "NW"
+	},
 	"FraktG SL": {
 		title: "Fraktionsrechtsstellungsgesetz",
 		slug: "FraktG_SL",
 		jurisdiction: "SL"
 	},
 	"FraktionsG SH": {
-		title: "Gesetz \u00fcber die Rechtsstellung und Finanzierung der\nFraktionen im Schleswig-Holsteinischen Landtag",
+		title: "Gesetz \u00fcber die Rechtsstellung und Finanzierung der Fraktionen im Schleswig-Holsteinischen Landtag",
 		slug: "FraktionsG",
 		jurisdiction: "SH"
 	},
 	"Freiz\u00fcgG-EU": {
 		title: "Freiz\u00fcgigkeitsgesetz/EU",
 		slug: "Freiz\u00fcgG-EU",
+		jurisdiction: "DE"
+	},
+	FRG: {
+		title: "Fremdrentengesetz",
+		slug: "FRG",
 		jurisdiction: "DE"
 	},
 	"FRGGBbg BB": {
@@ -1951,6 +4461,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Freistellungs- und Urlaubsverordnung NRW",
 		slug: "FrUrlV_NRW",
 		jurisdiction: "NW"
+	},
+	FRV: {
+		title: "Paulskirchenverfassung",
+		slug: "FRV",
+		jurisdiction: "DE"
 	},
 	"FSchVO BE": {
 		title: "Feiertagsschutz-Verordnung",
@@ -1977,6 +4492,26 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "FTG",
 		jurisdiction: "BW"
 	},
+	FuAG: {
+		title: "Funkanlagengesetz",
+		slug: "FuAG",
+		jurisdiction: "DE"
+	},
+	FVG: {
+		title: "Finanzverwaltungsgesetz",
+		slug: "FVG",
+		jurisdiction: "DE"
+	},
+	FzgLiefgMeldV: {
+		title: "Fahrzeuglieferungs-Meldepflichtverordnung",
+		slug: "FzgLiefgMeldV",
+		jurisdiction: "DE"
+	},
+	FZRL: {
+		title: "Familienzusammenf\u00fchrungsrichtlinie",
+		slug: "FZRL",
+		jurisdiction: "EU"
+	},
 	FZulG: {
 		title: "Forschungszulagengesetz",
 		slug: "FZulG",
@@ -1987,15 +4522,50 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "FZV",
 		jurisdiction: "DE"
 	},
+	"G 10": {
+		title: "Artikel 10-Gesetz",
+		slug: "G_10",
+		jurisdiction: "DE"
+	},
+	"G 115": {
+		title: "Artikel 115-Gesetz",
+		slug: "G_115",
+		jurisdiction: "DE"
+	},
 	"G Zentralstelle Gleichberechtigung HB": {
 		title: "Gesetz \u00fcber die Errichtung der Bremischen Zentralstelle f\u00fcr die Verwirklichung der Gleichberechtigung der Frau",
 		slug: "G_Zentralstelle_Gleichberechtigung",
 		jurisdiction: "HB"
 	},
+	GAD: {
+		title: "Gesetz \u00fcber den Ausw\u00e4rtigen Dienst",
+		slug: "GAD",
+		jurisdiction: "DE"
+	},
+	"GarStellVO RP": {
+		title: "Garagen- und Stellplatzanlagenverordnung",
+		slug: "GarStellVO",
+		jurisdiction: "RP"
+	},
 	"GarVO HH": {
 		title: "Garagenverordnung",
 		slug: "GarVO",
 		jurisdiction: "HH"
+	},
+	"GarVO MV": {
+		title: "Garagenverordnung",
+		slug: "GarVO_M-V",
+		jurisdiction: "MV"
+	},
+	"GarVO SH": {
+		title: "Garagen- und Stellplatzverordnung",
+		slug: "GarVO",
+		jurisdiction: "SH"
+	},
+	"GarVO SL": {
+		title: "Garagenverordnung",
+		slug: "GarVO",
+		jurisdiction: "SL"
 	},
 	"GaStellV BY": {
 		title: "Garagen- und Stellplatzverordnung",
@@ -2011,6 +4581,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Gastst\u00e4ttengesetz des Landes Sachsen-Anhalt",
 		slug: "GastG_LSA",
 		jurisdiction: "ST"
+	},
+	"GaStplVO NI": {
+		title: "Garagen- und Stellplatzverordnung",
+		slug: "GaStplVO",
+		jurisdiction: "NI"
 	},
 	"GastV BE": {
 		title: "Gastst\u00e4ttenverordnung",
@@ -2032,19 +4607,39 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "GastVO",
 		jurisdiction: "SH"
 	},
+	"GaV HE": {
+		title: "Garagenverordnung",
+		slug: "GaV",
+		jurisdiction: "HE"
+	},
 	"GaVO BW": {
 		title: "Garagenverordnung",
 		slug: "GaVO",
 		jurisdiction: "BW"
+	},
+	"GaVO ST": {
+		title: "Garagenverordnung",
+		slug: "GaVO",
+		jurisdiction: "ST"
 	},
 	GBO: {
 		title: "Grundbuchordnung",
 		slug: "GBO",
 		jurisdiction: "DE"
 	},
-	GBV: {
-		title: "Grundbuchverf\u00fcgung",
-		slug: "GBV",
+	GbV: {
+		title: "Gefahrgutbeauftragtenverordnung",
+		slug: "GbV",
+		jurisdiction: "DE"
+	},
+	GDNG: {
+		title: "Gesundheitsdatennutzungsgesetz",
+		slug: "GDNG",
+		jurisdiction: "DE"
+	},
+	GDolmG: {
+		title: "Gerichtsdolmetschergesetz",
+		slug: "GDolmG",
 		jurisdiction: "DE"
 	},
 	"GebBtrG BE": {
@@ -2072,9 +4667,29 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "GebOSt",
 		jurisdiction: "DE"
 	},
-	GEG: {
-		title: "Geb\u00e4udeenergiegesetz",
-		slug: "GEG",
+	GebrMG: {
+		title: "Gebrauchsmustergesetz",
+		slug: "GebrMG",
+		jurisdiction: "DE"
+	},
+	GEEV: {
+		title: "Grenz\u00fcberschreitende-Erneuerbare-Energien-Verordnung",
+		slug: "GEEV",
+		jurisdiction: "DE"
+	},
+	"GefHundG SN": {
+		title: "Gesetz zum Schutz der Bev\u00f6lkerung vor gef\u00e4hrlichen Hunden",
+		slug: "GefHundG",
+		jurisdiction: "SN"
+	},
+	GefStoffV: {
+		title: "Gefahrstoffverordnung",
+		slug: "GefStoffV",
+		jurisdiction: "DE"
+	},
+	GEIG: {
+		title: "Geb\u00e4ude-Elektromobilit\u00e4tsinfrastruktur-Gesetz",
+		slug: "GEIG",
 		jurisdiction: "DE"
 	},
 	"GemHVO BW": {
@@ -2132,10 +4747,25 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "GenG",
 		jurisdiction: "DE"
 	},
+	GenTG: {
+		title: "Gentechnikgesetz",
+		slug: "GenTG",
+		jurisdiction: "DE"
+	},
+	GeoZG: {
+		title: "Geodatenzugangsgesetz",
+		slug: "GeoZG",
+		jurisdiction: "DE"
+	},
 	GeringFordVO: {
 		title: "Verordnung 861/2007 zur Einf\u00fchrung eines europ\u00e4ischen Verfahrens f\u00fcr geringf\u00fcgige Forderungen",
 		slug: "GeringFordVO",
 		jurisdiction: "EU"
+	},
+	"GerOrgG BY": {
+		title: "Gerichtsorganisationsgesetz",
+		slug: "GerOrgG",
+		jurisdiction: "BY"
 	},
 	"GerOrgG RP": {
 		title: "Gerichtsorganisationsgesetz",
@@ -2153,7 +4783,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "SL"
 	},
 	"GerStrukG MV": {
-		title: "Gerichtsstrukturgesetz\nin der Fassung der Bekanntmachung",
+		title: "Gerichtsstrukturgesetz",
 		slug: "GerStrukG_MV",
 		jurisdiction: "MV"
 	},
@@ -2165,6 +4795,21 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	GeschGehG: {
 		title: "Gesetz zum Schutz von Gesch\u00e4ftsgeheimnissen",
 		slug: "GeschGehG",
+		jurisdiction: "DE"
+	},
+	GeschGehRL: {
+		title: "Gesch\u00e4ftsgeheimnis-Richtlinie",
+		slug: "GeschGehRL",
+		jurisdiction: "EU"
+	},
+	GesRV: {
+		title: "Gesellschaftsregisterverordnung",
+		slug: "GesRV",
+		jurisdiction: "DE"
+	},
+	GewAbfV: {
+		title: "Gewerbeabfallverordnung",
+		slug: "GewAbfV",
 		jurisdiction: "DE"
 	},
 	GewO: {
@@ -2192,6 +4837,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "GewStG",
 		jurisdiction: "DE"
 	},
+	GewStH: {
+		title: "Gewerbesteuer-Hinweise",
+		slug: "GewStH",
+		jurisdiction: "DE"
+	},
+	GewStR: {
+		title: "Gewerbesteuer-Richtlinien",
+		slug: "GewStR",
+		jurisdiction: "DE"
+	},
 	"GFOBGerErStVtr BE BB": {
 		title: "Staatsvertrag \u00fcber die Errichtung gemeinsamer Fachobergerichte der L\u00e4nder Berlin und Brandenburg",
 		slug: "GFOBGerErStVtr_BE_BB",
@@ -2205,6 +4860,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	GGV: {
 		title: "Geb\u00e4udegrundbuchverf\u00fcgung",
 		slug: "GGV",
+		jurisdiction: "DE"
+	},
+	GIGV: {
+		title: "IOP-Governance-Verordnung",
+		slug: "GIGV",
 		jurisdiction: "DE"
 	},
 	"GJPAStVtr BE BB": {
@@ -2257,9 +4917,19 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "GLKrWG",
 		jurisdiction: "BY"
 	},
+	"Gl\u00fcStV 2021 BY": {
+		title: "Gl\u00fccksspielstaatsvertrag 2021",
+		slug: "Gl\u00fcStV_2021",
+		jurisdiction: "BY"
+	},
 	GmbHG: {
 		title: "Gesetz betreffend die Gesellschaften mit beschr\u00e4nkter Haftung",
 		slug: "GmbHG",
+		jurisdiction: "DE"
+	},
+	GModG: {
+		title: "Geb\u00e4udemodernisierungsgesetz",
+		slug: "GModG",
 		jurisdiction: "DE"
 	},
 	"GnO 2011 HE": {
@@ -2287,6 +4957,21 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "GO",
 		jurisdiction: "SH"
 	},
+	"GO\u00c4": {
+		title: "Geb\u00fchrenordnung f\u00fcr \u00c4rzte",
+		slug: "GO\u00c4",
+		jurisdiction: "DE"
+	},
+	GOZ: {
+		title: "Geb\u00fchrenordnung f\u00fcr Zahn\u00e4rzte",
+		slug: "GOZ",
+		jurisdiction: "DE"
+	},
+	GPSR: {
+		title: "Produktsicherheitsverordnung",
+		slug: "GPSR",
+		jurisdiction: "EU"
+	},
 	"Gr\u00e4bVersammlG BB": {
 		title: "Gr\u00e4berst\u00e4tten-Versammlungsgesetz",
 		slug: "Gr\u00e4bVersammlG",
@@ -2302,14 +4987,39 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "GRefVorbDZulG_SL",
 		jurisdiction: "SL"
 	},
+	"Grenzbeschlagnahme-VO": {
+		title: "Verordnung 608/2013 zur Durchsetzung der Rechte geistigen Eigentums durch die Zollbeh\u00f6rden",
+		slug: "Grenzbeschlagnahme-VO",
+		jurisdiction: "EU"
+	},
+	GrEStG: {
+		title: "Grunderwerbsteuergesetz",
+		slug: "GrEStG",
+		jurisdiction: "DE"
+	},
 	"GrKrV BY": {
 		title: "Gro\u00dfe Kreisst\u00e4dteverordnung",
 		slug: "GrKrV",
 		jurisdiction: "BY"
 	},
+	GroMiKV: {
+		title: "Gro\u00dfkredit- und Millionenkreditverordnung",
+		slug: "GroMiKV",
+		jurisdiction: "DE"
+	},
 	GrStG: {
 		title: "Grundsteuergesetz",
 		slug: "GrStG",
+		jurisdiction: "DE"
+	},
+	"GrStG-Saar SL": {
+		title: "Saarl\u00e4ndisches Grundsteuergesetz",
+		slug: "GrStG-Saar",
+		jurisdiction: "SL"
+	},
+	GrusiGV: {
+		title: "Grundsicherungsgeld-Verordnung",
+		slug: "GrusiGV",
 		jurisdiction: "DE"
 	},
 	"GSchGOrgG MV": {
@@ -2322,15 +5032,20 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "GSG",
 		jurisdiction: "BY"
 	},
+	GSortV: {
+		title: "Verordnung \u00fcber den gemeinschaftlichen Sortenschutz",
+		slug: "GSortV",
+		jurisdiction: "EU"
+	},
 	GVG: {
 		title: "Gerichtsverfassungsgesetz",
 		slug: "GVG",
 		jurisdiction: "DE"
 	},
-	GVGEG: {
-		title: "Einf\u00fchrungsgesetz zum Gerichtsverfassungsgesetz",
-		slug: "GVGEG",
-		jurisdiction: "DE"
+	"GVGA BY": {
+		title: "Gesch\u00e4ftsanweisung f\u00fcr Gerichtsvollzieher",
+		slug: "GVGA",
+		jurisdiction: "BY"
 	},
 	GWB: {
 		title: "Gesetz gegen Wettbewerbsbeschr\u00e4nkungen",
@@ -2377,6 +5092,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "HAKrWG",
 		jurisdiction: "HE"
 	},
+	HalblSchG: {
+		title: "Halbleiterschutzgesetz",
+		slug: "HalblSchG",
+		jurisdiction: "DE"
+	},
 	"HAltBodSchG HE": {
 		title: "Hessisches Altlasten- und Bodenschutzgesetz",
 		slug: "HAltBodSchG",
@@ -2386,6 +5106,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Hamburgische Bauordnung",
 		slug: "HBauO",
 		jurisdiction: "HH"
+	},
+	"HBeihVO HE": {
+		title: "Hessische Beihilfenverordnung",
+		slug: "HBeihVO",
+		jurisdiction: "HE"
+	},
+	"HBesG HE": {
+		title: "Hessisches Besoldungsgesetz",
+		slug: "HBesG",
+		jurisdiction: "HE"
 	},
 	"HBG HE": {
 		title: "Hessisches Beamtengesetz",
@@ -2397,6 +5127,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "HBO",
 		jurisdiction: "HE"
 	},
+	"HBUG HE": {
+		title: "Hessisches Bildungsurlaubsgesetz",
+		slug: "HBUG",
+		jurisdiction: "HE"
+	},
 	"HDG HE": {
 		title: "Hessisches Disziplinargesetz",
 		slug: "HDG",
@@ -2406,6 +5141,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Hessisches Digitalpakt-Schule-Gesetz",
 		slug: "HDigSchulG",
 		jurisdiction: "HE"
+	},
+	HdlKlG: {
+		title: "Handelsklassengesetz",
+		slug: "HdlKlG",
+		jurisdiction: "DE"
 	},
 	"HDSchG HE": {
 		title: "Hessisches Denkmalschutzgesetz",
@@ -2427,6 +5167,31 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "HEGovG",
 		jurisdiction: "HE"
 	},
+	"HeilBerG NW": {
+		title: "Heilberufsgesetz",
+		slug: "HeilBerG",
+		jurisdiction: "NW"
+	},
+	HeilprG: {
+		title: "Heilpraktikergesetz",
+		slug: "HeilprG",
+		jurisdiction: "DE"
+	},
+	"HeilprGDV 1": {
+		title: "Heilpraktikergesetz",
+		slug: "HeilprGDV_1",
+		jurisdiction: "DE"
+	},
+	HeizkostenV: {
+		title: "Verordnung \u00fcber Heizkostenabrechnung",
+		slug: "HeizkostenV",
+		jurisdiction: "DE"
+	},
+	HeizkZuschG: {
+		title: "Heizkostenzuschussgesetz",
+		slug: "HeizkZuschG",
+		jurisdiction: "DE"
+	},
 	"HeNatG HE": {
 		title: "Hessisches Naturschutzgesetz",
 		slug: "HeNatG",
@@ -2447,6 +5212,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "HessHG",
 		jurisdiction: "HE"
 	},
+	"HessJStVollzG HE": {
+		title: "Hessisches Jugendstrafvollzugsgesetz",
+		slug: "HessJStVollzG",
+		jurisdiction: "HE"
+	},
 	"HessNRSG HE": {
 		title: "Hessisches Nichtraucherschutzgesetz",
 		slug: "HessNRSG",
@@ -2455,6 +5225,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"HessVwVG HE": {
 		title: "Hessisches Verwaltungsvollstreckungsgesetz",
 		slug: "HessVwVG",
+		jurisdiction: "HE"
+	},
+	"HFAG HE": {
+		title: "Hessisches Finanzausgleichsgesetz",
+		slug: "HFAG",
 		jurisdiction: "HE"
 	},
 	"HFPG HE": {
@@ -2477,11 +5252,6 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "HGB",
 		jurisdiction: "DE"
 	},
-	HGBEG: {
-		title: "Einf\u00fchrungsgesetz zum Handelsgesetzbuch",
-		slug: "HGBEG",
-		jurisdiction: "DE"
-	},
 	"HGlG HE": {
 		title: "Hessisches Gleichberechtigungsgesetz",
 		slug: "HGlG",
@@ -2497,6 +5267,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "HG\u00f6GD",
 		jurisdiction: "HE"
 	},
+	HGrG: {
+		title: "Haushaltsgrunds\u00e4tzegesetz",
+		slug: "HGrG",
+		jurisdiction: "DE"
+	},
+	"HGrStG HE": {
+		title: "Hessisches Grundsteuergesetz",
+		slug: "HGrStG",
+		jurisdiction: "HE"
+	},
 	HinSchG: {
 		title: "Hinweisgeberschutzgesetz",
 		slug: "HinSchG",
@@ -2507,20 +5287,50 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "HintG",
 		jurisdiction: "BW"
 	},
+	"Hinweise GemHVO HE": {
+		title: "Hinweise zur Gemeindehaushaltsverordnung",
+		slug: "Hinweise_GemHVO",
+		jurisdiction: "HE"
+	},
+	"Hinweise HGO HE": {
+		title: "Hinweise zu den haushaltsrechtlichen Vorschriften der HGO",
+		slug: "Hinweise_HGO",
+		jurisdiction: "HE"
+	},
 	"HITSiG HE": {
 		title: "Hessisches IT-Sicherheitsgesetz",
 		slug: "HITSiG",
 		jurisdiction: "HE"
+	},
+	"HJagdG HE": {
+		title: "Hessisches Jagdgesetz",
+		slug: "HJagdG",
+		jurisdiction: "HE"
+	},
+	"HKaG BY": {
+		title: "Heilberufe-Kammergesetz",
+		slug: "HKaG",
+		jurisdiction: "BY"
 	},
 	"HKHG 2011 HE": {
 		title: "Hessisches Krankenhausgesetz 2011",
 		slug: "HKHG_2011",
 		jurisdiction: "HE"
 	},
+	"HKJGB HE": {
+		title: "Hessisches Kinder- und Jugendhilfegesetzbuch",
+		slug: "HKJGB",
+		jurisdiction: "HE"
+	},
 	"HKlimaG HE": {
 		title: "Hessisches Klimagesetz",
 		slug: "HKlimaG",
 		jurisdiction: "HE"
+	},
+	HkNRG: {
+		title: "Herkunftsnachweisregistergesetz",
+		slug: "HkNRG",
+		jurisdiction: "DE"
 	},
 	"HKO HE": {
 		title: "Hessische Landkreisordnung",
@@ -2535,6 +5345,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"HmbAbfG HH": {
 		title: "Hamburgisches Abfallwirtschaftsgesetz",
 		slug: "HmbAbfG",
+		jurisdiction: "HH"
+	},
+	"HmbBeihVO HH": {
+		title: "Hamburgische Beihilfeverordnung",
+		slug: "HmbBeihVO",
+		jurisdiction: "HH"
+	},
+	"HmbBesG HH": {
+		title: "Hamburgisches Besoldungsgesetz",
+		slug: "HmbBesG",
 		jurisdiction: "HH"
 	},
 	"HmbBG HH": {
@@ -2572,6 +5392,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "HmbGleiG",
 		jurisdiction: "HH"
 	},
+	"HmbGrStG HH": {
+		title: "Hamburgisches Grundsteuergesetz",
+		slug: "HmbGrStG",
+		jurisdiction: "HH"
+	},
 	"HmbHG HH": {
 		title: "Hamburgisches Hochschulgesetz",
 		slug: "HmbHG",
@@ -2592,6 +5417,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "HmbKHG",
 		jurisdiction: "HH"
 	},
+	"HmbKiStG HH": {
+		title: "Hamburgisches Kirchensteuergesetz",
+		slug: "HmbKiStG",
+		jurisdiction: "HH"
+	},
 	"HmbL\u00e4rmSchG HH": {
 		title: "Hamburgisches L\u00e4rmschutzgesetz",
 		slug: "HmbL\u00e4rmSchG",
@@ -2610,6 +5440,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"HmbRDG HH": {
 		title: "Hamburgisches Rettungsdienstgesetz",
 		slug: "HmbRDG",
+		jurisdiction: "HH"
+	},
+	"HmbRKG HH": {
+		title: "Hamburgisches Reisekostengesetz",
+		slug: "HmbRKG",
 		jurisdiction: "HH"
 	},
 	"HmbSG HH": {
@@ -2698,7 +5533,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "HE"
 	},
 	"HPresseG HE": {
-		title: "Hessisches Gesetz \u00fcber Freiheit und Recht der Presse -\nHessisches Pressegesetz",
+		title: "Hessisches Gesetz \u00fcber Freiheit und Recht der Presse - Hessisches Pressegesetz",
 		slug: "HPresseG",
 		jurisdiction: "HE"
 	},
@@ -2722,6 +5557,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "HRiG",
 		jurisdiction: "HE"
 	},
+	"HRKG HE": {
+		title: "Hessisches Reisekostengesetz",
+		slug: "HRKG",
+		jurisdiction: "HE"
+	},
+	HRV: {
+		title: "Handelsregisterverordnung",
+		slug: "HRV",
+		jurisdiction: "DE"
+	},
 	"HSchG HE": {
 		title: "Hessisches Schulgesetz",
 		slug: "HSchG",
@@ -2743,7 +5588,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "HE"
 	},
 	"HSOG-DVO HE": {
-		title: "Verordnung zur Durchf\u00fchrung des Hessischen Gesetzes \u00fcber die \u00f6ffentliche\nSicherheit und Ordnung und des Hessischen Freiwilligen-Polizeidienst-Gesetzes",
+		title: "Verordnung zur Durchf\u00fchrung des Hessischen Gesetzes \u00fcber die \u00f6ffentliche Sicherheit und Ordnung und des Hessischen Freiwilligen-Polizeidienst-Gesetzes",
 		slug: "HSOG-DVO",
 		jurisdiction: "HE"
 	},
@@ -2772,15 +5617,40 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "HUIG",
 		jurisdiction: "HE"
 	},
+	"HumanAM-RL": {
+		title: "Richtlinie 2001/83 zur Schaffung eines Gemeinschaftskodexes f\u00fcr Humanarzneimittel",
+		slug: "HumanAM-RL",
+		jurisdiction: "EU"
+	},
+	"HundeG BE": {
+		title: "Hundegesetz",
+		slug: "HundeG",
+		jurisdiction: "BE"
+	},
 	"HundeG HH": {
 		title: "Hundegesetz",
 		slug: "HundeG",
 		jurisdiction: "HH"
 	},
+	"HundeG SH": {
+		title: "Gesetz \u00fcber das Halten von Hunden",
+		slug: "HundeG",
+		jurisdiction: "SH"
+	},
+	"HundeG ST": {
+		title: "Hundegesetz",
+		slug: "HundeG_LSA",
+		jurisdiction: "ST"
+	},
 	"HundehV BB": {
 		title: "Hundehalterverordnung",
 		slug: "HundehV",
 		jurisdiction: "BB"
+	},
+	"HundehVO MV": {
+		title: "Hundehalterverordnung",
+		slug: "HundehVO_M-V",
+		jurisdiction: "MV"
 	},
 	"HundeVO HE": {
 		title: "Gefahrenabwehrverordnung \u00fcber das Halten und F\u00fchren von Hunden",
@@ -2791,6 +5661,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Hessische Urlaubsverordnung",
 		slug: "HUrlVO",
 		jurisdiction: "HE"
+	},
+	"HuV 2000 BW": {
+		title: "Polizeiverordnung des Innenministeriums und des Ministeriums f\u00fcr L\u00e4ndlichen Raum und Verbraucherschutz \u00fcber das Halten gef\u00e4hrlicher Hunde",
+		slug: "HuV_BW_2000",
+		jurisdiction: "BW"
+	},
+	"HuV SL": {
+		title: "Polizeiverordnung \u00fcber den Schutz der Bev\u00f6lkerung vor gef\u00e4hrlichen Hunden im Saarland",
+		slug: "HuV_SL",
+		jurisdiction: "SL"
 	},
 	"HVerkG HE": {
 		title: "Hessisches Verk\u00fcndungsgesetz",
@@ -2857,6 +5737,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "HwoAufG",
 		jurisdiction: "HE"
 	},
+	"HygieneVO NW": {
+		title: "Hygiene-Verordnung",
+		slug: "HygieneVO_NRW",
+		jurisdiction: "NW"
+	},
+	IDNrG: {
+		title: "Identifikationsnummerngesetz",
+		slug: "IDNrG",
+		jurisdiction: "DE"
+	},
 	IFG: {
 		title: "Informationsfreiheitsgesetz",
 		slug: "IFG",
@@ -2877,9 +5767,29 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "IFG_NRW",
 		jurisdiction: "NW"
 	},
+	IFR: {
+		title: "Verordnung 2019/2033 \u00fcber Aufsichtsanforderungen an Wertpapierfirmen",
+		slug: "IFR",
+		jurisdiction: "EU"
+	},
 	IfSG: {
 		title: "Infektionsschutzgesetz",
 		slug: "IfSG",
+		jurisdiction: "DE"
+	},
+	IHKG: {
+		title: "Gesetz zur vorl\u00e4ufigen Regelung des Rechts der Industrie- und Handelskammern",
+		slug: "IHKG",
+		jurisdiction: "DE"
+	},
+	"IHKG NW": {
+		title: "IHKG",
+		slug: "IHKG_NRW",
+		jurisdiction: "NW"
+	},
+	ImmoWertV: {
+		title: "Immobilienwertermittlungsverordnung",
+		slug: "ImmoWertV",
 		jurisdiction: "DE"
 	},
 	"ImmSchZustLVO MV": {
@@ -2892,8 +5802,23 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "ImSchZuVO",
 		jurisdiction: "RP"
 	},
+	"InfoSoc-RL": {
+		title: "Richtlinie 2001/29 zur Harmonisierung des Urheberrechts in der Informationsgesellschaft",
+		slug: "InfoSoc-RL",
+		jurisdiction: "EU"
+	},
+	"IngKaG RP": {
+		title: "Landesgesetz zum Schutz der Berufsbezeichnungen im Ingenieurwesen und \u00fcber die Ingenieurkammer Rheinland-Pfalz",
+		slug: "IngKaG",
+		jurisdiction: "RP"
+	},
+	InhKontrollV: {
+		title: "Inhaberkontrollverordnung",
+		slug: "InhKontrollV",
+		jurisdiction: "DE"
+	},
 	"InMinZustV 2008 TH": {
-		title: "Th\u00fcringer Verordnung zur Bestimmung von Zust\u00e4ndigkeiten\nim Gesch\u00e4ftsbereich des Innenministeriums",
+		title: "Th\u00fcringer Verordnung zur Bestimmung von Zust\u00e4ndigkeiten im Gesch\u00e4ftsbereich des Innenministeriums",
 		slug: "InMinZustV_TH_2008",
 		jurisdiction: "TH"
 	},
@@ -2902,25 +5827,75 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "InsO",
 		jurisdiction: "DE"
 	},
+	InsStatG: {
+		title: "Insolvenzstatistikgesetz",
+		slug: "InsStatG",
+		jurisdiction: "DE"
+	},
+	InstitutsVergV: {
+		title: "Institutsverg\u00fctungsverordnung",
+		slug: "InstitutsVergV",
+		jurisdiction: "DE"
+	},
 	InsVfVO: {
 		title: "Verordnung \u00fcber Insolvenzverfahren",
 		slug: "InsVfVO",
 		jurisdiction: "EU"
+	},
+	InsVV: {
+		title: "Insolvenzrechtliche Verg\u00fctungsverordnung",
+		slug: "InsVV",
+		jurisdiction: "DE"
+	},
+	IntFamRVG: {
+		title: "Internationales Familienrechtsverfahrensgesetz",
+		slug: "IntFamRVG",
+		jurisdiction: "DE"
+	},
+	IntV: {
+		title: "Integrationskursverordnung",
+		slug: "IntV",
+		jurisdiction: "DE"
 	},
 	IntVG: {
 		title: "Integrationsverantwortungsgesetz",
 		slug: "IntVG",
 		jurisdiction: "DE"
 	},
+	InvStG: {
+		title: "Investmentsteuergesetz",
+		slug: "InvStG",
+		jurisdiction: "DE"
+	},
+	"InvZulG 2010": {
+		title: "Investitionszulagengesetz 2010",
+		slug: "InvZulG_2010",
+		jurisdiction: "DE"
+	},
+	"Iran-EmbargoVO": {
+		title: "Iran-Embargoverordnung",
+		slug: "Iran-EmbargoVO",
+		jurisdiction: "EU"
+	},
 	IRG: {
 		title: "Gesetz \u00fcber die internationale Rechtshilfe in Strafsachen",
 		slug: "IRG",
+		jurisdiction: "DE"
+	},
+	IStGHG: {
+		title: "IStGH-Gesetz",
+		slug: "IStGHG",
 		jurisdiction: "DE"
 	},
 	"ITJG SH": {
 		title: "IT-Justizgesetz",
 		slug: "ITJG",
 		jurisdiction: "SH"
+	},
+	IVDR: {
+		title: "Verordnung \u00fcber In-vitro-Diagnostika",
+		slug: "IVDR",
+		jurisdiction: "EU"
 	},
 	"IZG ST": {
 		title: "Informationszugangsgesetz Sachsen-Anhalt",
@@ -2971,6 +5946,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Juristenausbildungsgesetz",
 		slug: "JAG",
 		jurisdiction: "SL"
+	},
+	"JAG ST": {
+		title: "Juristenausbildungsgesetz Sachsen-Anhalt",
+		slug: "JAG_LSA",
+		jurisdiction: "ST"
+	},
+	JAktAV: {
+		title: "Justizaktenaufbewahrungsverordnung",
+		slug: "JAktAV",
+		jurisdiction: "DE"
 	},
 	"JAO BE": {
 		title: "Berliner Juristenausbildungsordnung",
@@ -3042,6 +6027,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "JGG",
 		jurisdiction: "DE"
 	},
+	"JI-RL": {
+		title: "JI-Richtlinie",
+		slug: "JI-RL",
+		jurisdiction: "EU"
+	},
 	"JKostG HB": {
 		title: "Bremisches Justizkostengesetz",
 		slug: "JKostG",
@@ -3098,7 +6088,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "BW"
 	},
 	"JVollzGB II BW": {
-		title: "Justizvollzugsgesetzbuch \u2013 Buch 2 \u2013 Justizvollzugsgesetzbuch",
+		title: "Justizvollzugsgesetzbuch \u2013 Buch 2 \u2013 Untersuchungshaftvollzug",
 		slug: "JVollzGB_II",
 		jurisdiction: "BW"
 	},
@@ -3116,6 +6106,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Aufnahmeverordnung",
 		slug: "JVorbDZulV_HA_2004",
 		jurisdiction: "HH"
+	},
+	KaffeeStG: {
+		title: "Kaffeesteuergesetz",
+		slug: "KaffeeStG",
+		jurisdiction: "DE"
 	},
 	"KAG BB": {
 		title: "Kommunalabgabengesetz f\u00fcr das Land Brandenburg",
@@ -3138,7 +6133,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "HE"
 	},
 	"KAG MV": {
-		title: "Kommunalabgabengesetz - KAG M-V\nin der Fassung der Bekanntmachung",
+		title: "Kommunalabgabengesetz",
 		slug: "KAG_M-V",
 		jurisdiction: "MV"
 	},
@@ -3172,6 +6167,36 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "KAGB",
 		jurisdiction: "DE"
 	},
+	KAnG: {
+		title: "Bundes-Klimaanpassungsgesetz",
+		slug: "KAnG",
+		jurisdiction: "DE"
+	},
+	"KAnGBln BE": {
+		title: "Berliner Klimaanpassungsgesetz",
+		slug: "KAnGBln",
+		jurisdiction: "BE"
+	},
+	KapErhStG: {
+		title: "Gesetz \u00fcber steuerrechtliche Ma\u00dfnahmen bei Erh\u00f6hung des Nennkapitals aus Gesellschaftsmitteln",
+		slug: "KapErhStG",
+		jurisdiction: "DE"
+	},
+	KapMuG: {
+		title: "Kapitalanleger-Musterverfahrensgesetz",
+		slug: "KapMuG",
+		jurisdiction: "DE"
+	},
+	KartVO: {
+		title: "Kartellverfahrensverordnung",
+		slug: "KartVO",
+		jurisdiction: "EU"
+	},
+	KassenSichV: {
+		title: "Kassensicherungsverordnung",
+		slug: "KassenSichV",
+		jurisdiction: "DE"
+	},
 	KatSchErwG: {
 		title: "Gesetz \u00fcber die Erweiterung des Katastrophenschutzes",
 		slug: "KatSchErwG",
@@ -3182,10 +6207,30 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "KatSG",
 		jurisdiction: "BE"
 	},
+	KCanG: {
+		title: "Konsumcannabisgesetz",
+		slug: "KCanG",
+		jurisdiction: "DE"
+	},
+	KErzG: {
+		title: "Gesetz \u00fcber die religi\u00f6se Kindererziehung",
+		slug: "KErzG",
+		jurisdiction: "DE"
+	},
 	"KFAG SL": {
 		title: "Kommunalfinanzausgleichsgesetz",
 		slug: "KFAG",
 		jurisdiction: "SL"
+	},
+	KfWV: {
+		title: "KfW-Verordnung",
+		slug: "KfWV",
+		jurisdiction: "DE"
+	},
+	KfzPflVV: {
+		title: "Kraftfahrzeug-Pflichtversicherungsverordnung",
+		slug: "KfzPflVV",
+		jurisdiction: "DE"
 	},
 	"KG BY": {
 		title: "Kostengesetz",
@@ -3202,8 +6247,23 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "KGG",
 		jurisdiction: "SL"
 	},
+	"KH-RL": {
+		title: "Kraftfahrzeug-Haftpflichtrichtlinie",
+		slug: "KH-RL",
+		jurisdiction: "EU"
+	},
+	KHEntgG: {
+		title: "Krankenhausentgeltgesetz",
+		slug: "KHEntgG",
+		jurisdiction: "DE"
+	},
+	KHG: {
+		title: "Krankenhausfinanzierungsgesetz",
+		slug: "KHG",
+		jurisdiction: "DE"
+	},
 	"KHG 2015 SL": {
-		title: "Saarl\u00e4ndisches Krankenhausgesetz Vom 13. Juli 2005 in der Fassung der Bekanntmachung",
+		title: "Saarl\u00e4ndisches Krankenhausgesetz",
 		slug: "KHG_SL_2015",
 		jurisdiction: "SL"
 	},
@@ -3227,20 +6287,125 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "KI-VO",
 		jurisdiction: "EU"
 	},
+	"KibeG HH": {
+		title: "Hamburger Kinderbetreuungsgesetz",
+		slug: "KibeG",
+		jurisdiction: "HH"
+	},
+	"KiBiz NW": {
+		title: "Kinderbildungsgesetz",
+		slug: "KiBiz",
+		jurisdiction: "NW"
+	},
+	"Kif\u00f6G MV": {
+		title: "Kindertagesf\u00f6rderungsgesetz",
+		slug: "Kif\u00f6G_M-V",
+		jurisdiction: "MV"
+	},
+	"KiF\u00f6G ST": {
+		title: "Kinderf\u00f6rderungsgesetz",
+		slug: "KiF\u00f6G",
+		jurisdiction: "ST"
+	},
+	"KirchStG BY": {
+		title: "Kirchensteuergesetz",
+		slug: "KirchStG",
+		jurisdiction: "BY"
+	},
 	"KiSchuG BE": {
 		title: "Berliner Kinderschutzgesetz",
 		slug: "KiSchuG",
 		jurisdiction: "BE"
+	},
+	"KiStG 1950 HE": {
+		title: "Kirchensteuergesetz",
+		slug: "KiStG_HE_1950",
+		jurisdiction: "HE"
+	},
+	"KiStG BE": {
+		title: "Kirchensteuergesetz",
+		slug: "KiStG",
+		jurisdiction: "BE"
+	},
+	"KiStG BW": {
+		title: "Kirchensteuergesetz",
+		slug: "KiStG",
+		jurisdiction: "BW"
+	},
+	"KiStG HB": {
+		title: "Kirchensteuergesetz",
+		slug: "KiStG",
+		jurisdiction: "HB"
+	},
+	"KiStG MV": {
+		title: "Kirchensteuergesetz Mecklenburg-Vorpommern",
+		slug: "KiStG_M-V",
+		jurisdiction: "MV"
+	},
+	"KiStG NW": {
+		title: "Kirchensteuergesetz",
+		slug: "KiStG",
+		jurisdiction: "NW"
+	},
+	"KiStG RP": {
+		title: "Kirchensteuergesetz",
+		slug: "KiStG",
+		jurisdiction: "RP"
+	},
+	"KiStG SH": {
+		title: "Kirchensteuergesetz",
+		slug: "KiStG",
+		jurisdiction: "SH"
+	},
+	"KiStG ST": {
+		title: "Kirchensteuergesetz",
+		slug: "KiStG_LSA",
+		jurisdiction: "ST"
+	},
+	"KiStG-Saar SL": {
+		title: "Saarl\u00e4ndisches Kirchensteuergesetz",
+		slug: "KiStG-Saar",
+		jurisdiction: "SL"
+	},
+	"KiStRG NI": {
+		title: "Kirchensteuerrahmengesetz",
+		slug: "KiStRG",
+		jurisdiction: "NI"
+	},
+	"KitaF\u00f6G BE": {
+		title: "Kindertagesf\u00f6rderungsgesetz",
+		slug: "KitaF\u00f6G",
+		jurisdiction: "BE"
+	},
+	"KitaG BB": {
+		title: "Kindertagesst\u00e4ttengesetz",
+		slug: "KitaG",
+		jurisdiction: "BB"
 	},
 	"KiTaG BW": {
 		title: "Kindertagesbetreuungsgesetz",
 		slug: "KiTaG",
 		jurisdiction: "BW"
 	},
+	"KiTaG RP": {
+		title: "Landesgesetz \u00fcber die Erziehung, Bildung und Betreuung von Kindern in Tageseinrichtungen und in Kindertagespflege",
+		slug: "KiTaG",
+		jurisdiction: "RP"
+	},
+	"KiTaG SH": {
+		title: "Kindertagesf\u00f6rderungsgesetz",
+		slug: "KiTaG",
+		jurisdiction: "SH"
+	},
 	"KlimaG BW": {
 		title: "Klimagesetz Baden-W\u00fcrttemberg",
 		slug: "KlimaG_BW",
 		jurisdiction: "BW"
+	},
+	"KomAbwV NW": {
+		title: "Kommunalabwasserverordnung",
+		slug: "KomAbwV_NRW",
+		jurisdiction: "NW"
 	},
 	"KomBekVO SN": {
 		title: "Kommunalbekanntmachungsverordnung",
@@ -3261,6 +6426,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Kommunalhaushaltsverordnung Nordrhein-Westfalen",
 		slug: "KomHVO_NRW",
 		jurisdiction: "NW"
+	},
+	"KomHVO ST": {
+		title: "Kommunalhaushaltsverordnung",
+		slug: "KomHVO",
+		jurisdiction: "ST"
 	},
 	"KomLbG SL": {
 		title: "Gesetz zur Kommunalisierung unterer Landesbeh\u00f6rden",
@@ -3297,6 +6467,41 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "KonnexAG",
 		jurisdiction: "NW"
 	},
+	KonsG: {
+		title: "Konsulargesetz",
+		slug: "KonsG",
+		jurisdiction: "DE"
+	},
+	KonzVgV: {
+		title: "Konzessionsvergabeverordnung",
+		slug: "KonzVgV",
+		jurisdiction: "DE"
+	},
+	"KostVfg BY": {
+		title: "Kostenverf\u00fcgung",
+		slug: "KostVfg",
+		jurisdiction: "BY"
+	},
+	KraftNAV: {
+		title: "Kraftwerks-Netzanschlussverordnung",
+		slug: "KraftNAV",
+		jurisdiction: "DE"
+	},
+	"KraftStG 2002": {
+		title: "Kraftfahrzeugsteuergesetz 2002",
+		slug: "KraftStG_2002",
+		jurisdiction: "DE"
+	},
+	"Krisen-VO": {
+		title: "Krisenverordnung",
+		slug: "Krisen-VO",
+		jurisdiction: "EU"
+	},
+	KRITISDachG: {
+		title: "KRITIS-Dachgesetz",
+		slug: "KRITISDachG",
+		jurisdiction: "DE"
+	},
 	"KrO NW": {
 		title: "Kreisordnung f\u00fcr das Land Nordrhein-Westfalen, Bekanntmachung der Neufassung",
 		slug: "KrO_NRW",
@@ -3307,8 +6512,33 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "KrO",
 		jurisdiction: "SH"
 	},
+	KrWaffGenV: {
+		title: "Kriegswaffengenehmigungsverordnung",
+		slug: "KrWaffGenV",
+		jurisdiction: "DE"
+	},
+	KrWaffKontrG: {
+		title: "Gesetz \u00fcber die Kontrolle von Kriegswaffen",
+		slug: "KrWaffKontrG",
+		jurisdiction: "DE"
+	},
+	"KrWaffKontrGDV 1": {
+		title: "Erste Verordnung zur Durchf\u00fchrung des Gesetzes \u00fcber die Kontrolle von Kriegswaffen",
+		slug: "KrWaffKontrGDV_1",
+		jurisdiction: "DE"
+	},
+	"KrWaffKontrGDV 2": {
+		title: "Zweite Verordnung zur Durchf\u00fchrung des Gesetzes \u00fcber die Kontrolle von Kriegswaffen",
+		slug: "KrWaffKontrGDV_2",
+		jurisdiction: "DE"
+	},
+	KrWaffUnbrUmgV: {
+		title: "Kriegswaffenunbrauchbarmachungs- und -umgangsverordnung",
+		slug: "KrWaffUnbrUmgV",
+		jurisdiction: "DE"
+	},
 	"KRWAG HE": {
-		title: "Gesetz zur Regelung des Austritts aus Kirchen,\nReligions- oder Weltanschauungsgemeinschaften des \u00f6ffentlichen Rechts",
+		title: "Gesetz zur Regelung des Austritts aus Kirchen, Religions- oder Weltanschauungsgemeinschaften des \u00f6ffentlichen Rechts",
 		slug: "KRWAG",
 		jurisdiction: "HE"
 	},
@@ -3317,9 +6547,29 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "KrWG",
 		jurisdiction: "DE"
 	},
+	KrZwMG: {
+		title: "Kreditzweitmarktgesetz",
+		slug: "KrZwMG",
+		jurisdiction: "DE"
+	},
 	KSchG: {
 		title: "K\u00fcndigungsschutzgesetz",
 		slug: "KSchG",
+		jurisdiction: "DE"
+	},
+	KSG: {
+		title: "Bundes-Klimaschutzgesetz",
+		slug: "KSG",
+		jurisdiction: "DE"
+	},
+	KSpTG: {
+		title: "Kohlendioxid-Speicherung-und-Transport-Gesetz",
+		slug: "KSpTG",
+		jurisdiction: "DE"
+	},
+	"KStDV 1994": {
+		title: "K\u00f6rperschaftsteuer-Durchf\u00fchrungsverordnung 1994",
+		slug: "KStDV_1994",
 		jurisdiction: "DE"
 	},
 	KStG: {
@@ -3327,14 +6577,39 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "KStG",
 		jurisdiction: "DE"
 	},
+	KStH: {
+		title: "K\u00f6rperschaftsteuer-Hinweise",
+		slug: "KStH",
+		jurisdiction: "DE"
+	},
+	KStR: {
+		title: "K\u00f6rperschaftsteuer-Richtlinien",
+		slug: "KStR",
+		jurisdiction: "DE"
+	},
+	KSVG: {
+		title: "K\u00fcnstlersozialversicherungsgesetz",
+		slug: "KSVG",
+		jurisdiction: "DE"
+	},
 	"KSVG SL": {
 		title: "Kommunalselbstverwaltungsgesetz",
 		slug: "KSVG",
 		jurisdiction: "SL"
 	},
+	KTFG: {
+		title: "Klima- und Transformationsfondsgesetz",
+		slug: "KTFG",
+		jurisdiction: "DE"
+	},
 	KunstUrhG: {
 		title: "Gesetz betreffend das Urheberrecht an Werken der bildenden K\u00fcnste und der Photographie",
 		slug: "KunstUrhG",
+		jurisdiction: "DE"
+	},
+	"K\u00dcO": {
+		title: "Kehr- und \u00dcberpr\u00fcfungsordnung",
+		slug: "K\u00dcO",
 		jurisdiction: "DE"
 	},
 	"KUVO SH": {
@@ -3351,6 +6626,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Durchf\u00fchrungsverordnung zur Kommunalverfassung",
 		slug: "KV-DVO",
 		jurisdiction: "MV"
+	},
+	KVBG: {
+		title: "Kohleverstromungsbeendigungsgesetz",
+		slug: "KVBG",
+		jurisdiction: "DE"
 	},
 	"KVG ST": {
 		title: "Kommunalverfassungsgesetz",
@@ -3372,6 +6652,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "KWG",
 		jurisdiction: "DE"
 	},
+	"KWG HE": {
+		title: "Hessisches Kommunalwahlgesetz",
+		slug: "KWG",
+		jurisdiction: "HE"
+	},
 	"KWG RP": {
 		title: "Kommunalwahlgesetz",
 		slug: "KWG",
@@ -3381,6 +6666,31 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Kommunalwahlgesetz f\u00fcr das Land Sachsen-Anhalt",
 		slug: "KWG_LSA",
 		jurisdiction: "ST"
+	},
+	KWGWpIGVermV: {
+		title: "KWG-WpIG-Vermittlerverordnung",
+		slug: "KWGWpIGVermV",
+		jurisdiction: "DE"
+	},
+	KWKAusV: {
+		title: "KWK-Ausschreibungsverordnung",
+		slug: "KWKAusV",
+		jurisdiction: "DE"
+	},
+	"KWKG 2025": {
+		title: "Kraft-W\u00e4rme-Kopplungsgesetz",
+		slug: "KWKG_2025",
+		jurisdiction: "DE"
+	},
+	KWMV: {
+		title: "Kriegswaffenmeldeverordnung",
+		slug: "KWMV",
+		jurisdiction: "DE"
+	},
+	"KWO HE": {
+		title: "Kommunalwahlordnung",
+		slug: "KWO",
+		jurisdiction: "HE"
 	},
 	"KWO ST": {
 		title: "Kommunalwahlordnung f\u00fcr das Land Sachsen-Anhalt",
@@ -3417,6 +6727,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "Lad\u00d6G",
 		jurisdiction: "BW"
 	},
+	LAG: {
+		title: "Lastenausgleichsgesetz",
+		slug: "LAG",
+		jurisdiction: "DE"
+	},
 	"LandesgleichstellungsG HB": {
 		title: "Landesgleichstellungsgesetz",
 		slug: "LandesgleichstellungsG",
@@ -3426,6 +6741,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Landesplanungsgesetz",
 		slug: "LaplaG",
 		jurisdiction: "SH"
+	},
+	"L\u00e4rmVibrationsArbSchV": {
+		title: "L\u00e4rm- und Vibrations-Arbeitsschutzverordnung",
+		slug: "L\u00e4rmVibrationsArbSchV",
+		jurisdiction: "DE"
+	},
+	LasthandhabV: {
+		title: "Lastenhandhabungsverordnung",
+		slug: "LasthandhabV",
+		jurisdiction: "DE"
 	},
 	"LBauO MV": {
 		title: "Landesbauordnung Mecklenburg-Vorpommern",
@@ -3437,15 +6762,45 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LBauO",
 		jurisdiction: "RP"
 	},
+	LBAV: {
+		title: "Laufbahnbef\u00e4higungsanerkennungsverordnung",
+		slug: "LBAV",
+		jurisdiction: "DE"
+	},
 	"LBeamtVG NW": {
 		title: "Landesbeamtenversorgungsgesetz",
 		slug: "LBeamtVG_NRW",
 		jurisdiction: "NW"
 	},
+	"LBeamtVGBW BW": {
+		title: "Landesbeamtenversorgungsgesetz Baden-W\u00fcrttemberg",
+		slug: "LBeamtVGBW",
+		jurisdiction: "BW"
+	},
+	"LBesG MV": {
+		title: "Landesbesoldungsgesetz",
+		slug: "LBesG_M-V",
+		jurisdiction: "MV"
+	},
 	"LBesG NW": {
 		title: "Landesbesoldungsgesetz",
 		slug: "LBesG_NRW",
 		jurisdiction: "NW"
+	},
+	"LBesG RP": {
+		title: "Landesbesoldungsgesetz",
+		slug: "LBesG",
+		jurisdiction: "RP"
+	},
+	"LBesG ST": {
+		title: "Landesbesoldungsgesetz",
+		slug: "LBesG_LSA",
+		jurisdiction: "ST"
+	},
+	"LBesGBW BW": {
+		title: "Landesbesoldungsgesetz Baden-W\u00fcrttemberg",
+		slug: "LBesGBW",
+		jurisdiction: "BW"
 	},
 	"LBG BB": {
 		title: "Landesbeamtengesetz",
@@ -3487,6 +6842,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LBG_LSA",
 		jurisdiction: "ST"
 	},
+	"LBhVO BE": {
+		title: "Landesbeihilfeverordnung",
+		slug: "LBhVO",
+		jurisdiction: "BE"
+	},
 	"LBKG RP": {
 		title: "Brand- und Katastrophenschutzgesetz",
 		slug: "LBKG",
@@ -3517,6 +6877,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LBodSchG_M-V",
 		jurisdiction: "MV"
 	},
+	"LBodSchG NW": {
+		title: "Landesbodenschutzgesetz",
+		slug: "LBodSchG",
+		jurisdiction: "NW"
+	},
 	"LBodSchG RP": {
 		title: "Landesbodenschutzgesetz",
 		slug: "LBodSchG",
@@ -3542,6 +6907,21 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LbVO",
 		jurisdiction: "RP"
 	},
+	"LBZG RP": {
+		title: "Landesbildungszeitgesetz",
+		slug: "LBZG",
+		jurisdiction: "RP"
+	},
+	"LDG BW": {
+		title: "Landesdisziplinargesetz",
+		slug: "LDG",
+		jurisdiction: "BW"
+	},
+	"LDG NW": {
+		title: "Landesdisziplinargesetz",
+		slug: "LDG_NRW",
+		jurisdiction: "NW"
+	},
 	"LDSG BW": {
 		title: "Landesdatenschutzgesetz",
 		slug: "LDSG",
@@ -3556,6 +6936,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Landesdatenschutzgesetz",
 		slug: "LDSG",
 		jurisdiction: "SH"
+	},
+	LenkzeitVO: {
+		title: "Verordnung 561/2006 \u00fcber Lenk- und Ruhezeiten im Stra\u00dfenverkehr",
+		slug: "LenkzeitVO",
+		jurisdiction: "EU"
 	},
 	"LEnteigG RP": {
 		title: "Landesenteignungsgesetz",
@@ -3642,6 +7027,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LGG",
 		jurisdiction: "SL"
 	},
+	"LGrStG BW": {
+		title: "Landesgrundsteuergesetz",
+		slug: "LGrStG",
+		jurisdiction: "BW"
+	},
 	"LGZuwG BE": {
 		title: "Landgerichtszuweisungsgesetz",
 		slug: "LGZuwG",
@@ -3657,30 +7047,65 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LHG_M-V",
 		jurisdiction: "MV"
 	},
+	"LHO BB": {
+		title: "Landeshaushaltsordnung",
+		slug: "LHO",
+		jurisdiction: "BB"
+	},
 	"LHO BE": {
 		title: "Landeshaushaltsordnung",
 		slug: "LHO",
 		jurisdiction: "BE"
+	},
+	"LHO BW": {
+		title: "Landeshaushaltsordnung f\u00fcr Baden-W\u00fcrttemberg",
+		slug: "LHO",
+		jurisdiction: "BW"
 	},
 	"LHO HB": {
 		title: "Landeshaushaltsordnung",
 		slug: "LHO",
 		jurisdiction: "HB"
 	},
+	"LHO HE": {
+		title: "Hessische Landeshaushaltsordnung",
+		slug: "LHO",
+		jurisdiction: "HE"
+	},
+	"LHO HH": {
+		title: "Landeshaushaltsordnung",
+		slug: "LHO",
+		jurisdiction: "HH"
+	},
 	"LHO MV": {
 		title: "Landeshaushaltsordnung Mecklenburg-Vorpommern",
 		slug: "LHO",
 		jurisdiction: "MV"
+	},
+	"LHO NI": {
+		title: "Nieders\u00e4chsische Landeshaushaltsordnung",
+		slug: "LHO",
+		jurisdiction: "NI"
 	},
 	"LHO NW": {
 		title: "Landeshaushaltsordnung",
 		slug: "LHO",
 		jurisdiction: "NW"
 	},
+	"LHO RP": {
+		title: "Landeshaushaltsordnung",
+		slug: "LHO",
+		jurisdiction: "RP"
+	},
 	"LHO SH": {
-		title: "Landeshaushaltsordnung Schleswig-Holstein - LHO\nin der Fassung der Bekanntmachung",
+		title: "Landeshaushaltsordnung Schleswig-Holstein",
 		slug: "LHO",
 		jurisdiction: "SH"
+	},
+	"LHO ST": {
+		title: "Landeshaushaltsordnung des Landes Sachsen-Anhalt",
+		slug: "LHO",
+		jurisdiction: "ST"
 	},
 	"LHundG NW": {
 		title: "Landeshundegesetz",
@@ -3727,8 +7152,13 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LImSchG",
 		jurisdiction: "SH"
 	},
+	LiqV: {
+		title: "Liquidit\u00e4tsverordnung",
+		slug: "LiqV",
+		jurisdiction: "DE"
+	},
 	"LJG NW": {
-		title: "Bekanntmachung der Neufassung des Landesjagdgesetzes Nordrhein-Westfalen",
+		title: "Landesjagdgesetz Nordrhein-Westfalen",
 		slug: "LJG_NRW",
 		jurisdiction: "NW"
 	},
@@ -3768,7 +7198,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "MV"
 	},
 	"LKHG SH": {
-		title: "Krankenhausgesetz f\u00fcr das Land Schleswig-Holstein\n-Landeskrankenhausgesetz-",
+		title: "Landeskrankenhausgesetz",
 		slug: "LKHG",
 		jurisdiction: "SH"
 	},
@@ -3822,6 +7252,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LkSG",
 		jurisdiction: "DE"
 	},
+	LKV: {
+		title: "Los-Kennzeichnungs-Verordnung",
+		slug: "LKV",
+		jurisdiction: "DE"
+	},
 	"LKWG MV": {
 		title: "Landes- und Kommunalwahlgesetz",
 		slug: "LKWG_M-V",
@@ -3847,6 +7282,31 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LMG",
 		jurisdiction: "RP"
 	},
+	LMHV: {
+		title: "Lebensmittelhygiene-Verordnung",
+		slug: "LMHV",
+		jurisdiction: "DE"
+	},
+	LMIDV: {
+		title: "Lebensmittelinformations-Durchf\u00fchrungsverordnung",
+		slug: "LMIDV",
+		jurisdiction: "DE"
+	},
+	"LMinG NW": {
+		title: "Landesministergesetz, Bekanntmachung der Neufassung",
+		slug: "LMinG_NRW",
+		jurisdiction: "NW"
+	},
+	LMIV: {
+		title: "Lebensmittelinformationsverordnung",
+		slug: "LMIV",
+		jurisdiction: "EU"
+	},
+	"LMRStV 2006": {
+		title: "Lebensmittelrechtliche Straf",
+		slug: "LMRStV_2006",
+		jurisdiction: "DE"
+	},
 	"LNatSchG NW": {
 		title: "Landesnaturschutzgesetz",
 		slug: "LNatSchG_NRW",
@@ -3862,6 +7322,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LNatSchG",
 		jurisdiction: "SH"
 	},
+	LNGG: {
+		title: "LNG-Beschleunigungsgesetz",
+		slug: "LNGG",
+		jurisdiction: "DE"
+	},
+	LNGV: {
+		title: "LNG-Verordnung",
+		slug: "LNGV",
+		jurisdiction: "DE"
+	},
 	"LNRG RP": {
 		title: "Landesnachbarrechtsgesetz",
 		slug: "LNRG",
@@ -3871,6 +7341,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Landesnichtraucherschutzgesetz",
 		slug: "LNRSchG",
 		jurisdiction: "BW"
+	},
+	LobbyRG: {
+		title: "Lobbyregistergesetz",
+		slug: "LobbyRG",
+		jurisdiction: "DE"
 	},
 	"L\u00d6ffZeitG ST": {
 		title: "Laden\u00f6ffnungszeitengesetz Sachsen-Anhalt",
@@ -3886,6 +7361,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Landesorganisationsgesetz",
 		slug: "LOG",
 		jurisdiction: "BB"
+	},
+	"LOG BE": {
+		title: "Landesorganisationsgesetz",
+		slug: "LOG_BE",
+		jurisdiction: "BE"
 	},
 	"L\u00d6G HH": {
 		title: "Laden\u00f6ffnungsgesetz",
@@ -3977,10 +7457,30 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LPVG",
 		jurisdiction: "NW"
 	},
+	"LRHG NW": {
+		title: "Gesetz \u00fcber den Landesrechnungshof Nordrhein-Westfalen",
+		slug: "LRHG",
+		jurisdiction: "NW"
+	},
+	"LRKG BW": {
+		title: "Landesreisekostengesetz",
+		slug: "LRKG",
+		jurisdiction: "BW"
+	},
+	"LRKG MV": {
+		title: "Landesreisekostengesetz",
+		slug: "LRKG_M-V",
+		jurisdiction: "MV"
+	},
 	"LRKG NW": {
 		title: "Landesreisekostengesetz",
 		slug: "LRKG",
 		jurisdiction: "NW"
+	},
+	"LRKG RP": {
+		title: "Landesreisekostengesetz",
+		slug: "LRKG",
+		jurisdiction: "RP"
 	},
 	"LRuaNeuOG HE": {
 		title: "Kommunalisierungsgesetz",
@@ -3997,9 +7497,24 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LSchliG",
 		jurisdiction: "SH"
 	},
+	"LSchuWG NW": {
+		title: "Landesschuldenwesengesetz",
+		slug: "LSchuWG",
+		jurisdiction: "NW"
+	},
 	LStDV: {
 		title: "Lohnsteuer-Durchf\u00fchrungsverordnung",
 		slug: "LStDV",
+		jurisdiction: "DE"
+	},
+	LStH: {
+		title: "Lohnsteuer-Hinweise",
+		slug: "LStH",
+		jurisdiction: "DE"
+	},
+	LStR: {
+		title: "Lohnsteuer-Richtlinien",
+		slug: "LStR",
 		jurisdiction: "DE"
 	},
 	"LStrG RP": {
@@ -4017,19 +7532,19 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LTG_SL",
 		jurisdiction: "SL"
 	},
-	"LTGO 2021 MV": {
-		title: "Gesch\u00e4ftsordnung des Landtages Mecklenburg-Vorpommern",
-		slug: "LTGO_MV_2021",
-		jurisdiction: "MV"
-	},
 	"LTGO 2021 ST": {
-		title: "Gesch\u00e4ftsordnung des Landtages von Sachsen-Anhalt\nin der Fassung der Bekanntmachung",
+		title: "Gesch\u00e4ftsordnung des Landtages von Sachsen-Anhalt",
 		slug: "LTGO_ST_2021",
 		jurisdiction: "ST"
 	},
-	"LTGO 2023 SL": {
-		title: "Bekanntmachung der Neufassung der Gesch\u00e4ftsordnung des Landtages des Saarlandes",
-		slug: "LTGO_SL_2023",
+	"LTGO 2026 MV": {
+		title: "Gesch\u00e4ftsordnung des Landtages Mecklenburg-Vorpommern der neunten Wahlperiode",
+		slug: "LTGO_MV_2026",
+		jurisdiction: "MV"
+	},
+	"LTGO 2026 SL": {
+		title: "Gesch\u00e4ftsordnung des Landtages des Saarlandes",
+		slug: "LTGO_SL_2026",
 		jurisdiction: "SL"
 	},
 	"LTranspG RP": {
@@ -4042,10 +7557,20 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LuftSiG",
 		jurisdiction: "DE"
 	},
-	"Lug\u00dc": {
-		title: "Lugano-\u00dcbereinkommen",
-		slug: "Lug\u00dc",
-		jurisdiction: "EU"
+	LuftVG: {
+		title: "Luftverkehrsgesetz",
+		slug: "LuftVG",
+		jurisdiction: "DE"
+	},
+	LuftVO: {
+		title: "Luftverkehrs-Ordnung",
+		slug: "LuftVO",
+		jurisdiction: "DE"
+	},
+	LuftVStG: {
+		title: "Luftverkehrsteuergesetz",
+		slug: "LuftVStG",
+		jurisdiction: "DE"
 	},
 	"LUIG MV": {
 		title: "Landes-Umweltinformationsgesetz",
@@ -4107,6 +7632,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LVO",
 		jurisdiction: "BB"
 	},
+	"LVO NW": {
+		title: "Laufbahnverordnung",
+		slug: "LVO_NRW",
+		jurisdiction: "NW"
+	},
+	"LVOPol NW": {
+		title: "Laufbahnverordnung der Polizei",
+		slug: "LVOPol_NRW",
+		jurisdiction: "NW"
+	},
 	"LVVO BE": {
 		title: "Lehrverpflichtungsverordnung",
 		slug: "LVVO",
@@ -4147,11 +7682,6 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "LVwZG",
 		jurisdiction: "RP"
 	},
-	"LWaG MV": {
-		title: "Wassergesetz des Landes Mecklenburg-Vorpommern",
-		slug: "LWaG",
-		jurisdiction: "MV"
-	},
 	"LWahlG RP": {
 		title: "Landeswahlgesetz",
 		slug: "LWahlG",
@@ -4161,6 +7691,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Landeswahlgesetz",
 		slug: "LWahlG",
 		jurisdiction: "SH"
+	},
+	"LWaK\u00fcG MV": {
+		title: "Landeswasser- und K\u00fcstenschutzgesetz",
+		slug: "LWaK\u00fcG_M-V",
+		jurisdiction: "MV"
 	},
 	"LWaldG BB": {
 		title: "Waldgesetz des Landes Brandenburg",
@@ -4233,7 +7768,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "BW"
 	},
 	"LwUmwuLBehV MV": {
-		title: "Landesverordnung \u00fcber die Errichtung von unteren Landesbeh\u00f6rden\nder Landwirtschafts- und Umweltverwaltung",
+		title: "Landesverordnung \u00fcber die Errichtung von unteren Landesbeh\u00f6rden der Landwirtschafts- und Umweltverwaltung",
 		slug: "LwUmwuLBehV_MV",
 		jurisdiction: "MV"
 	},
@@ -4247,9 +7782,34 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "MaBV",
 		jurisdiction: "DE"
 	},
+	MAR: {
+		title: "Marktmissbrauchsverordnung",
+		slug: "MAR",
+		jurisdiction: "EU"
+	},
+	MaRisk: {
+		title: "Mindestanforderungen an das Risikomanagement",
+		slug: "MaRisk",
+		jurisdiction: "DE"
+	},
 	MarkenG: {
 		title: "Markengesetz",
 		slug: "MarkenG",
+		jurisdiction: "DE"
+	},
+	MarkenRL: {
+		title: "Markenrichtlinie",
+		slug: "MarkenRL",
+		jurisdiction: "EU"
+	},
+	MarkenV: {
+		title: "Markenverordnung",
+		slug: "MarkenV",
+		jurisdiction: "DE"
+	},
+	"Ma\u00dfstG": {
+		title: "Ma\u00dfst\u00e4begesetz",
+		slug: "Ma\u00dfstG",
 		jurisdiction: "DE"
 	},
 	"MBG SH": {
@@ -4257,10 +7817,25 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "MBG_Schl.-H.",
 		jurisdiction: "SH"
 	},
+	MDR: {
+		title: "Medizinprodukteverordnung",
+		slug: "MDR",
+		jurisdiction: "EU"
+	},
+	MedCanG: {
+		title: "Medizinal-Cannabisgesetz",
+		slug: "MedCanG",
+		jurisdiction: "DE"
+	},
 	"MedienG ST": {
 		title: "Mediengesetz des Landes Sachsen-Anhalt",
 		slug: "MedienG_LSA",
 		jurisdiction: "ST"
+	},
+	MessEG: {
+		title: "Mess- und Eichgesetz",
+		slug: "MessEG",
+		jurisdiction: "DE"
 	},
 	"MetropolG HE": {
 		title: "Gesetz \u00fcber die Metropolregion Frankfurt/Rhein-Main",
@@ -4287,9 +7862,39 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "MG_NRW",
 		jurisdiction: "NW"
 	},
+	MgFSG: {
+		title: "Gesetz \u00fcber die Mitbestimmung der Arbeitnehmer bei grenz\u00fcberschreitendem Formwechsel und grenz\u00fcberschreitender Spaltung",
+		slug: "MgFSG",
+		jurisdiction: "DE"
+	},
+	MiCAR: {
+		title: "Verordnung \u00fcber M\u00e4rkte f\u00fcr Kryptowerte",
+		slug: "MiCAR",
+		jurisdiction: "EU"
+	},
+	MietRVerbG: {
+		title: "Gesetz zur Verbesserung des Mietrechts und zur Begrenzung des Mietanstiegs sowie zur Regelung von Ingenieur- und Architektenleistungen",
+		slug: "MietRVerbG",
+		jurisdiction: "DE"
+	},
+	"MiFID II": {
+		title: "Richtlinie 2014/65 \u00fcber M\u00e4rkte f\u00fcr Finanzinstrumente",
+		slug: "MiFID_II",
+		jurisdiction: "EU"
+	},
+	MiFIR: {
+		title: "Verordnung 600/2014 \u00fcber M\u00e4rkte f\u00fcr Finanzinstrumente",
+		slug: "MiFIR",
+		jurisdiction: "EU"
+	},
 	MiLoG: {
 		title: "Mindestlohngesetz",
 		slug: "MiLoG",
+		jurisdiction: "DE"
+	},
+	MiLoV4: {
+		title: "Vierte Mindestlohnanpassungsverordnung",
+		slug: "MiLoV4",
 		jurisdiction: "DE"
 	},
 	"MindAbstUmsG BE": {
@@ -4307,10 +7912,55 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "MinG_SH",
 		jurisdiction: "SH"
 	},
+	MinStG: {
+		title: "Mindeststeuergesetz",
+		slug: "MinStG",
+		jurisdiction: "DE"
+	},
+	MiStra: {
+		title: "Anordnung \u00fcber Mitteilungen in Strafsachen",
+		slug: "MiStra",
+		jurisdiction: "DE"
+	},
 	MitbestG: {
 		title: "Mitbestimmungsgesetz",
 		slug: "MitbestG",
 		jurisdiction: "DE"
+	},
+	MontanMitbestG: {
+		title: "Gesetz \u00fcber die Mitbestimmung der Arbeitnehmer in den Aufsichtsr\u00e4ten und Vorst\u00e4nden der Unternehmen des Bergbaus und der Eisen und Stahl erzeugenden Industrie",
+		slug: "MontanMitbestG",
+		jurisdiction: "DE"
+	},
+	MontanMitbestGErgG: {
+		title: "Gesetz zur Erg\u00e4nzung des Gesetzes \u00fcber die Mitbestimmung der Arbeitnehmer in den Aufsichtsr\u00e4ten und Vorst\u00e4nden der Unternehmen des Bergbaus und der Eisen und Stahl erzeugenden Industrie",
+		slug: "MontanMitbestGErgG",
+		jurisdiction: "DE"
+	},
+	MPBetreibV: {
+		title: "Medizinprodukte-Betreiberverordnung",
+		slug: "MPBetreibV",
+		jurisdiction: "DE"
+	},
+	MPDG: {
+		title: "Medizinprodukterecht-Durchf\u00fchrungsgesetz",
+		slug: "MPDG",
+		jurisdiction: "DE"
+	},
+	MPG: {
+		title: "Medizinproduktegesetz",
+		slug: "MPG",
+		jurisdiction: "DE"
+	},
+	MsbG: {
+		title: "Messstellenbetriebsgesetz",
+		slug: "MsbG",
+		jurisdiction: "DE"
+	},
+	"MStV BY": {
+		title: "Medienstaatsvertrag",
+		slug: "MStV",
+		jurisdiction: "BY"
 	},
 	"MStV HSH HH": {
 		title: "Medienstaatsvertrag HSH",
@@ -4322,9 +7972,34 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "MStV",
 		jurisdiction: "SL"
 	},
+	"M\u00fcG": {
+		title: "Markt\u00fcberwachungsgesetz",
+		slug: "M\u00fcG",
+		jurisdiction: "DE"
+	},
+	MuSchEltZV: {
+		title: "Mutterschutz- und Elternzeitverordnung",
+		slug: "MuSchEltZV",
+		jurisdiction: "DE"
+	},
 	MuSchG: {
 		title: "Mutterschutzgesetz",
 		slug: "MuSchG",
+		jurisdiction: "DE"
+	},
+	"MwSt-DVO": {
+		title: "Mehrwertsteuer-Durchf\u00fchrungsverordnung",
+		slug: "MwSt-DVO",
+		jurisdiction: "EU"
+	},
+	MwStSystRL: {
+		title: "Mehrwertsteuer-Systemrichtlinie",
+		slug: "MwStSystRL",
+		jurisdiction: "EU"
+	},
+	NABEG: {
+		title: "Netzausbaubeschleunigungsgesetz \u00dcbertragungsnetz",
+		slug: "NABEG",
 		jurisdiction: "DE"
 	},
 	"NAbfG NI": {
@@ -4360,6 +8035,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	NachwG: {
 		title: "Nachweisgesetz",
 		slug: "NachwG",
+		jurisdiction: "DE"
+	},
+	"Nam\u00c4ndG": {
+		title: "Namens\u00e4nderungsgesetz",
+		slug: "Nam\u00c4ndG",
 		jurisdiction: "DE"
 	},
 	"NatSchAG MV": {
@@ -4402,6 +8082,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "NBauVorlVO",
 		jurisdiction: "NI"
 	},
+	"NBesG NI": {
+		title: "Nieders\u00e4chsisches Besoldungsgesetz",
+		slug: "NBesG",
+		jurisdiction: "NI"
+	},
 	"NBG NI": {
 		title: "Nieders\u00e4chsisches Beamtengesetz",
 		slug: "NBG",
@@ -4411,6 +8096,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Nachbarschaftsgesetz",
 		slug: "NbG",
 		jurisdiction: "ST"
+	},
+	"NBhVO NI": {
+		title: "Nieders\u00e4chsische Beihilfeverordnung",
+		slug: "NBhVO",
+		jurisdiction: "NI"
 	},
 	"NBildUG NI": {
 		title: "Nieders\u00e4chsisches Bildungsurlaubsgesetz",
@@ -4442,6 +8132,26 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "NEG",
 		jurisdiction: "NI"
 	},
+	NemV: {
+		title: "Nahrungserg\u00e4nzungsmittelverordnung",
+		slug: "NemV",
+		jurisdiction: "DE"
+	},
+	NetzDG: {
+		title: "Netzwerkdurchsetzungsgesetz",
+		slug: "NetzDG",
+		jurisdiction: "DE"
+	},
+	NetzResV: {
+		title: "Netzreserveverordnung",
+		slug: "NetzResV",
+		jurisdiction: "DE"
+	},
+	NeuansiedlungsVO: {
+		title: "Neuansiedlungsverordnung",
+		slug: "NeuansiedlungsVO",
+		jurisdiction: "EU"
+	},
 	"NGastG NI": {
 		title: "Nieders\u00e4chsisches Gastst\u00e4ttengesetz",
 		slug: "NGastG",
@@ -4450,6 +8160,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"NGG NI": {
 		title: "Nieders\u00e4chsisches Gleichberechtigungsgesetz",
 		slug: "NGG",
+		jurisdiction: "NI"
+	},
+	"NGrStG NI": {
+		title: "Nieders\u00e4chsisches Grundsteuergesetz",
+		slug: "NGrStG",
 		jurisdiction: "NI"
 	},
 	"NHG NI": {
@@ -4471,6 +8186,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Nichtraucherschutzgesetz NRW",
 		slug: "NiSchG_NRW",
 		jurisdiction: "NW"
+	},
+	NiSG: {
+		title: "Gesetz zum Schutz vor nichtionisierender Strahlung bei der Anwendung am Menschen",
+		slug: "NiSG",
+		jurisdiction: "DE"
 	},
 	"NJAG NI": {
 		title: "Nieders\u00e4chsisches Gesetz zur Ausbildung der Juristinnen und Juristen",
@@ -4505,6 +8225,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"NKHG NI": {
 		title: "Nieders\u00e4chsisches Krankenhausgesetz",
 		slug: "NKHG",
+		jurisdiction: "NI"
+	},
+	"NKiTaG NI": {
+		title: "Nieders\u00e4chsisches Gesetz \u00fcber Kindertagesst\u00e4tten und Kindertagespflege",
+		slug: "NKiTaG",
+		jurisdiction: "NI"
+	},
+	"NKlimaG NI": {
+		title: "Nieders\u00e4chsisches Klimagesetz",
+		slug: "NKlimaG",
 		jurisdiction: "NI"
 	},
 	"NKomVG NI": {
@@ -4552,6 +8282,21 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "NNatSchG",
 		jurisdiction: "NI"
 	},
+	NotAktVV: {
+		title: "Verordnung \u00fcber die F\u00fchrung notarieller Akten und Verzeichnisse",
+		slug: "NotAktVV",
+		jurisdiction: "DE"
+	},
+	NotSanG: {
+		title: "Notfallsanit\u00e4tergesetz",
+		slug: "NotSanG",
+		jurisdiction: "DE"
+	},
+	NotViKoV: {
+		title: "Verordnung \u00fcber den Betrieb eines Videokommunikationssystems f\u00fcr notarielle Urkundst\u00e4tigkeiten1",
+		slug: "NotViKoV",
+		jurisdiction: "DE"
+	},
 	"NPersVG NI": {
 		title: "Nieders\u00e4chsisches Personalvertretungsgesetz",
 		slug: "NPersVG",
@@ -4591,6 +8336,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Nachbarrechtsgesetz",
 		slug: "NRG",
 		jurisdiction: "BW"
+	},
+	"NRKVO NI": {
+		title: "Nieders\u00e4chsische Reisekostenverordnung",
+		slug: "NRKVO",
+		jurisdiction: "NI"
 	},
 	"NROG NI": {
 		title: "Nieders\u00e4chsisches Raumordnungsgesetz",
@@ -4637,6 +8387,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "NStrG",
 		jurisdiction: "NI"
 	},
+	"NtV NW": {
+		title: "Nebent\u00e4tigkeitsverordnung",
+		slug: "NtV_NRW",
+		jurisdiction: "NW"
+	},
 	"NTVergG NI": {
 		title: "Nieders\u00e4chsisches Tariftreue- und Vergabegesetz",
 		slug: "NTVergG",
@@ -4650,6 +8405,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"NVOZustG NI": {
 		title: "Nieders\u00e4chsisches Gesetz \u00fcber Verordnungen und Zust\u00e4ndigkeiten",
 		slug: "NVOZustG",
+		jurisdiction: "NI"
+	},
+	"NVSt\u00e4ttVO NI": {
+		title: "Nieders\u00e4chsische Versammlungsst\u00e4ttenverordnung",
+		slug: "NVSt\u00e4ttVO",
 		jurisdiction: "NI"
 	},
 	"NVwKostG NI": {
@@ -4708,7 +8468,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "TH"
 	},
 	"OBZustV RP": {
-		title: "Landesverordnung \u00fcber die Zust\u00e4ndigkeit der allgemeinen Ordnungsbeh\u00f6rden\nin der Fassung",
+		title: "Landesverordnung \u00fcber die Zust\u00e4ndigkeit der allgemeinen Ordnungsbeh\u00f6rden",
 		slug: "OBZustV_RP",
 		jurisdiction: "RP"
 	},
@@ -4728,14 +8488,44 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "HB"
 	},
 	"\u00d6ffPrivZusG SH": {
-		title: "Gesetz \u00fcber die Zusammenarbeit zwischen\nTr\u00e4gern der \u00f6ffentlichen Verwaltung und Privaten",
+		title: "Gesetz \u00fcber die Zusammenarbeit zwischen Tr\u00e4gern der \u00f6ffentlichen Verwaltung und Privaten",
 		slug: "\u00d6ffPrivZusG_SH",
 		jurisdiction: "SH"
+	},
+	"OGAW-RL": {
+		title: "OGAW-Richtlinie",
+		slug: "OGAW-RL",
+		jurisdiction: "EU"
+	},
+	"\u00d6GDG NW": {
+		title: "Gesetz \u00fcber den \u00f6ffentlichen Gesundheitsdienst des Landes Nordrhein-Westfalen",
+		slug: "\u00d6GDG_NRW",
+		jurisdiction: "NW"
+	},
+	"\u00d6kodesignG": {
+		title: "\u00d6kodesign-Gesetz",
+		slug: "\u00d6kodesignG",
+		jurisdiction: "DE"
+	},
+	"Online-SatCab-RL": {
+		title: "Richtlinie 2019/789 \u00fcber Online-\u00dcbertragungen von Sendeunternehmen",
+		slug: "Online-SatCab-RL",
+		jurisdiction: "EU"
+	},
+	"\u00d6PNVG NW": {
+		title: "Gesetz \u00fcber den \u00f6ffentlichen Personennahverkehr in Nordrhein-Westfalen",
+		slug: "\u00d6PNVG_NRW",
+		jurisdiction: "NW"
 	},
 	"OrgG ST": {
 		title: "Organisationsgesetz Sachsen-Anhalt",
 		slug: "OrgG_LSA",
 		jurisdiction: "ST"
+	},
+	OStrV: {
+		title: "Arbeitsschutzverordnung zu k\u00fcnstlicher optischer Strahlung",
+		slug: "OStrV",
+		jurisdiction: "DE"
 	},
 	OWiG: {
 		title: "Gesetz \u00fcber Ordnungswidrigkeiten",
@@ -4760,6 +8550,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	PAngV: {
 		title: "Preisangabenverordnung",
 		slug: "PAngV",
+		jurisdiction: "DE"
+	},
+	PAO: {
+		title: "Patentanwaltsordnung",
+		slug: "PAO",
 		jurisdiction: "DE"
 	},
 	PartG: {
@@ -4787,6 +8582,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "PatG",
 		jurisdiction: "DE"
 	},
+	PatKostG: {
+		title: "Patentkostengesetz",
+		slug: "PatKostG",
+		jurisdiction: "DE"
+	},
+	PatV: {
+		title: "Patentverordnung",
+		slug: "PatV",
+		jurisdiction: "DE"
+	},
 	PAuswG: {
 		title: "Personalausweisgesetz",
 		slug: "PAuswG",
@@ -4801,6 +8606,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Personalvertretungsgesetz",
 		slug: "PersVG",
 		jurisdiction: "BE"
+	},
+	"PersVG MV": {
+		title: "Landespersonalvertretungsgesetz",
+		slug: "PersVG_M-V",
+		jurisdiction: "MV"
 	},
 	"PetB\u00fcG MV": {
 		title: "Petitions- und B\u00fcrgerbeauftragtengesetz",
@@ -4820,6 +8630,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	PfandBG: {
 		title: "Pfandbriefgesetz",
 		slug: "PfandBG",
+		jurisdiction: "DE"
+	},
+	"Pf\u00e4ndfreiGrBek 2026": {
+		title: "Pf\u00e4ndungsfreigrenzenbekanntmachung 2026",
+		slug: "Pf\u00e4ndfreiGrBek_2026",
 		jurisdiction: "DE"
 	},
 	PflAFinV: {
@@ -4842,9 +8657,24 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "PflegeZG",
 		jurisdiction: "DE"
 	},
+	PflSchG: {
+		title: "Pflanzenschutzgesetz",
+		slug: "PflSchG",
+		jurisdiction: "DE"
+	},
 	PflVG: {
 		title: "Pflichtversicherungsgesetz",
 		slug: "PflVG",
+		jurisdiction: "DE"
+	},
+	PKGrG: {
+		title: "Kontrollgremiumgesetz",
+		slug: "PKGrG",
+		jurisdiction: "DE"
+	},
+	PlanZV: {
+		title: "Planzeichenverordnung",
+		slug: "PlanZV",
 		jurisdiction: "DE"
 	},
 	"POG BY": {
@@ -4878,7 +8708,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "TH"
 	},
 	"PolB\u00fcrgBG HE": {
-		title: "Gesetz \u00fcber die unabh\u00e4ngige B\u00fcrger- und Polizeibeauftragte oder\nden unabh\u00e4ngigen B\u00fcrger- und Polizeibeauftragten des Landes Hessen",
+		title: "Gesetz \u00fcber die unabh\u00e4ngige B\u00fcrger- und Polizeibeauftragte oder den unabh\u00e4ngigen B\u00fcrger- und Polizeibeauftragten des Landes Hessen",
 		slug: "PolB\u00fcrgBG_HE",
 		jurisdiction: "HE"
 	},
@@ -4907,8 +8737,23 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "PolKV",
 		jurisdiction: "BY"
 	},
+	PostG: {
+		title: "Postgesetz",
+		slug: "PostG",
+		jurisdiction: "DE"
+	},
+	PostPersRG: {
+		title: "Postpersonalrechtsgesetz",
+		slug: "PostPersRG",
+		jurisdiction: "DE"
+	},
+	PPWR: {
+		title: "Verpackungsverordnung",
+		slug: "PPWR",
+		jurisdiction: "EU"
+	},
 	"PrAmt\u00dcbk 2005 SH": {
-		title: "\u00dcbereinkunft der L\u00e4nder Freie Hansestadt Bremen,\nFreie und Hansestadt Hamburg und Schleswig-Holstein\n\u00fcber ein Gemeinsames Pr\u00fcfungsamt und die\nPr\u00fcfungsordnung f\u00fcr die zweite Staatspr\u00fcfung f\u00fcr Juristen\nin der Fassung",
+		title: "\u00dcbereinkunft der L\u00e4nder Freie Hansestadt Bremen, Freie und Hansestadt Hamburg und Schleswig-Holstein \u00fcber ein Gemeinsames Pr\u00fcfungsamt und die Pr\u00fcfungsordnung f\u00fcr die zweite Staatspr\u00fcfung f\u00fcr Juristen",
 		slug: "PrAmt\u00dcbk_SH_2005",
 		jurisdiction: "SH"
 	},
@@ -4952,6 +8797,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "PrIGgstV_HA_2020",
 		jurisdiction: "HH"
 	},
+	"PRIIP-VO": {
+		title: "PRIIP-Verordnung",
+		slug: "PRIIP-VO",
+		jurisdiction: "EU"
+	},
 	"PrivSchG SL": {
 		title: "Privatschulgesetz",
 		slug: "PrivSchG",
@@ -4967,14 +8817,49 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "ProdHaftG",
 		jurisdiction: "DE"
 	},
+	ProdSG: {
+		title: "Produktsicherheitsgesetz",
+		slug: "ProdSG",
+		jurisdiction: "DE"
+	},
+	ProspektVO: {
+		title: "Prospektverordnung",
+		slug: "ProspektVO",
+		jurisdiction: "EU"
+	},
 	ProstG: {
 		title: "Prostitutionsgesetz",
 		slug: "ProstG",
 		jurisdiction: "DE"
 	},
+	ProstSchG: {
+		title: "Prostituiertenschutzgesetz",
+		slug: "ProstSchG",
+		jurisdiction: "DE"
+	},
+	"PSA-BV": {
+		title: "PSA-Benutzungsverordnung",
+		slug: "PSA-BV",
+		jurisdiction: "DE"
+	},
+	"PSM-ESZ-VO": {
+		title: "Verordnung \u00fcber das erg\u00e4nzende Schutzzertifikat f\u00fcr Pflanzenschutzmittel",
+		slug: "PSM-ESZ-VO",
+		jurisdiction: "EU"
+	},
 	PStG: {
 		title: "Personenstandsgesetz",
 		slug: "PStG",
+		jurisdiction: "DE"
+	},
+	PStTG: {
+		title: "Plattformen-Steuertransparenzgesetz",
+		slug: "PStTG",
+		jurisdiction: "DE"
+	},
+	PStV: {
+		title: "Personenstandsverordnung",
+		slug: "PStV",
 		jurisdiction: "DE"
 	},
 	"PsychHG SH": {
@@ -5002,9 +8887,29 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "PsychKHG",
 		jurisdiction: "SL"
 	},
+	PsychThG: {
+		title: "Psychotherapeutengesetz",
+		slug: "PsychThG",
+		jurisdiction: "DE"
+	},
 	PUAG: {
 		title: "Untersuchungsausschussgesetz",
 		slug: "PUAG",
+		jurisdiction: "DE"
+	},
+	PublG: {
+		title: "Publizit\u00e4tsgesetz",
+		slug: "PublG",
+		jurisdiction: "DE"
+	},
+	QVO: {
+		title: "Qualifikationsverordnung",
+		slug: "QVO",
+		jurisdiction: "EU"
+	},
+	RAVPV: {
+		title: "Rechtsanwaltsverzeichnis- und -postfachverordnung",
+		slug: "RAVPV",
 		jurisdiction: "DE"
 	},
 	"RBG HB": {
@@ -5032,6 +8937,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "RDV",
 		jurisdiction: "DE"
 	},
+	REACH: {
+		title: "REACH-Verordnung",
+		slug: "REACH",
+		jurisdiction: "EU"
+	},
+	RechKredV: {
+		title: "Kreditinstituts-Rechnungslegungsverordnung",
+		slug: "RechKredV",
+		jurisdiction: "DE"
+	},
 	"RefUnterhV SL": {
 		title: "Verordnung \u00fcber die Gew\u00e4hrung von Unterhaltsbeihilfe an Rechtsreferendarinnen und Rechtsreferendare",
 		slug: "RefUnterhV_SL",
@@ -5042,10 +8957,40 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "RegPr\u00e4s-RegBezG_HE",
 		jurisdiction: "HE"
 	},
+	REITG: {
+		title: "REIT-Gesetz",
+		slug: "REITG",
+		jurisdiction: "DE"
+	},
+	REMIT: {
+		title: "Verordnung 1227/2011 \u00fcber die Integrit\u00e4t und Transparenz des Energiegro\u00dfhandelsmarkts",
+		slug: "REMIT",
+		jurisdiction: "EU"
+	},
+	RennwLottG: {
+		title: "Rennwett- und Lotteriegesetz",
+		slug: "RennwLottG",
+		jurisdiction: "DE"
+	},
+	"RettG NW": {
+		title: "Rettungsgesetz NRW",
+		slug: "RettG_NRW",
+		jurisdiction: "NW"
+	},
+	RiFlEtikettG: {
+		title: "Rindfleischetikettierungsgesetz",
+		slug: "RiFlEtikettG",
+		jurisdiction: "DE"
+	},
 	"RiStBV BY": {
 		title: "Richtlinien f\u00fcr das Strafverfahren und das Bu\u00dfgeldverfahren",
 		slug: "RiStBV",
 		jurisdiction: "BY"
+	},
+	RiWG: {
+		title: "Richterwahlgesetz",
+		slug: "RiWG",
+		jurisdiction: "DE"
 	},
 	ROG: {
 		title: "Raumordnungsgesetz",
@@ -5072,6 +9017,21 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "RPflG",
 		jurisdiction: "DE"
 	},
+	RsprEinhG: {
+		title: "Gesetz zur Wahrung der Einheitlichkeit der Rechtsprechung der obersten Gerichtsh\u00f6fe des Bundes",
+		slug: "RsprEinhG",
+		jurisdiction: "DE"
+	},
+	RStruktFG: {
+		title: "Restrukturierungsfondsgesetz",
+		slug: "RStruktFG",
+		jurisdiction: "DE"
+	},
+	"R\u00fcckfGrenzVO": {
+		title: "R\u00fcckf\u00fchrungsgrenzverfahrensverordnung",
+		slug: "R\u00fcckfGrenzVO",
+		jurisdiction: "EU"
+	},
 	RVG: {
 		title: "Rechtsanwaltsverg\u00fctungsgesetz",
 		slug: "RVG",
@@ -5092,9 +9052,29 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "S\u00e4chsAbwAG",
 		jurisdiction: "SN"
 	},
+	"S\u00e4chsAGPassPAuswG SN": {
+		title: "Gesetz zur Ausf\u00fchrung des Pass- und Personalausweisgesetzes im Freistaat Sachsen",
+		slug: "S\u00e4chsAGPassPAuswG",
+		jurisdiction: "SN"
+	},
+	"S\u00e4chsBesG SN": {
+		title: "S\u00e4chsisches Besoldungsgesetz",
+		slug: "S\u00e4chsBesG",
+		jurisdiction: "SN"
+	},
+	"S\u00e4chsBestG SN": {
+		title: "S\u00e4chsisches Bestattungsgesetz",
+		slug: "S\u00e4chsBestG",
+		jurisdiction: "SN"
+	},
 	"S\u00e4chsBG SN": {
 		title: "S\u00e4chsisches Beamtengesetz",
 		slug: "S\u00e4chsBG",
+		jurisdiction: "SN"
+	},
+	"S\u00e4chsBhVO SN": {
+		title: "S\u00e4chsische Beihilfeverordnung",
+		slug: "S\u00e4chsBhVO",
 		jurisdiction: "SN"
 	},
 	"S\u00e4chsBO SN": {
@@ -5137,6 +9117,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "S\u00e4chsEntEG",
 		jurisdiction: "SN"
 	},
+	"S\u00e4chsGarStellplVO SN": {
+		title: "S\u00e4chsische Garagen- und Stellplatzverordnung",
+		slug: "S\u00e4chsGarStellplVO",
+		jurisdiction: "SN"
+	},
 	"S\u00e4chsGastG SN": {
 		title: "S\u00e4chsisches Gastst\u00e4ttengesetz",
 		slug: "S\u00e4chsGastG",
@@ -5150,6 +9135,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"S\u00e4chsGewODVO SN": {
 		title: "Verordnung der S\u00e4chsischen Staatsregierung zur Durchf\u00fchrung der Gewerbeordnung",
 		slug: "S\u00e4chsGewODVO",
+		jurisdiction: "SN"
+	},
+	"S\u00e4chsGrStMG SN": {
+		title: "S\u00e4chsisches Grundsteuermesszahlengesetz",
+		slug: "S\u00e4chsGrStMG",
 		jurisdiction: "SN"
 	},
 	"S\u00e4chsHSG SN": {
@@ -5182,13 +9172,23 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "S\u00e4chsKHG",
 		jurisdiction: "SN"
 	},
+	"S\u00e4chsKiStG SN": {
+		title: "S\u00e4chsisches Kirchensteuergesetz",
+		slug: "S\u00e4chsKiStG",
+		jurisdiction: "SN"
+	},
+	"S\u00e4chsKitaG SN": {
+		title: "Gesetz \u00fcber Kindertagesbetreuung",
+		slug: "S\u00e4chsKitaG",
+		jurisdiction: "SN"
+	},
 	"S\u00e4chsKomHVO SN": {
 		title: "S\u00e4chsische Kommunalhaushaltsverordnung",
 		slug: "S\u00e4chsKomHVO",
 		jurisdiction: "SN"
 	},
 	"S\u00e4chsKomVerfRDVO SN": {
-		title: "S\u00e4chsische Kommunalverfassungsrechts\u00addurchf\u00fchrungsverordnung",
+		title: "S\u00e4chsische Kommunalverfassungsrechtsdurchf\u00fchrungsverordnung",
 		slug: "S\u00e4chsKomVerfRDVO",
 		jurisdiction: "SN"
 	},
@@ -5257,6 +9257,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "S\u00e4chsPVDG",
 		jurisdiction: "SN"
 	},
+	"S\u00e4chsRKG SN": {
+		title: "S\u00e4chsisches Reisekostengesetz",
+		slug: "S\u00e4chsRKG",
+		jurisdiction: "SN"
+	},
 	"S\u00e4chsSchulG SN": {
 		title: "S\u00e4chsisches Schulgesetz",
 		slug: "S\u00e4chsSchulG",
@@ -5273,7 +9278,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "SN"
 	},
 	"S\u00e4chsUVPG SN": {
-		title: "Gesetz \u00fcber die Umweltvertr\u00e4glichkeitspr\u00fcfung im Freistaat Sachsen",
+		title: "S\u00e4chsisches Umweltvertr\u00e4glichkeitspr\u00fcfungsgesetz",
 		slug: "S\u00e4chsUVPG",
 		jurisdiction: "SN"
 	},
@@ -5295,6 +9300,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"S\u00e4chsVertrVO SN": {
 		title: "S\u00e4chsische Vertretungsverordnung",
 		slug: "S\u00e4chsVertrVO",
+		jurisdiction: "SN"
+	},
+	"S\u00e4chsVSt\u00e4ttVO SN": {
+		title: "S\u00e4chsische Versammlungsst\u00e4ttenverordnung",
+		slug: "S\u00e4chsVSt\u00e4ttVO",
 		jurisdiction: "SN"
 	},
 	"S\u00e4chsVwKG SN": {
@@ -5342,9 +9352,49 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "S\u00e4chsWG",
 		jurisdiction: "SN"
 	},
+	SAG: {
+		title: "Sanierungs- und Abwicklungsgesetz",
+		slug: "SAG",
+		jurisdiction: "DE"
+	},
+	SanktDG: {
+		title: "Sanktionsdurchsetzungsgesetz",
+		slug: "SanktDG",
+		jurisdiction: "DE"
+	},
+	SanktionsRL: {
+		title: "Sanktionsrichtlinie",
+		slug: "SanktionsRL",
+		jurisdiction: "EU"
+	},
+	"Satelliten- und Kabel-RL": {
+		title: "Satelliten- und Kabelrichtlinie",
+		slug: "Satelliten-_und_Kabel-RL",
+		jurisdiction: "EU"
+	},
 	"SAWG SL": {
 		title: "Saarl\u00e4ndisches Abfallwirtschaftsgesetz",
 		slug: "SAWG",
+		jurisdiction: "SL"
+	},
+	"SBauVO NW": {
+		title: "Sonderbauverordnung",
+		slug: "SBauVO_NRW",
+		jurisdiction: "NW"
+	},
+	"SBEBG SL": {
+		title: "Saarl\u00e4ndisches Bildungs-, Erziehungs- und Betreuungsgesetz",
+		slug: "SBEBG",
+		jurisdiction: "SL"
+	},
+	"SBesG SL": {
+		title: "Saarl\u00e4ndisches Besoldungsgesetz",
+		slug: "SBesG",
+		jurisdiction: "SL"
+	},
+	"SBFG SL": {
+		title: "Saarl\u00e4ndisches Bildungsfreistellungsgesetz",
+		slug: "SBFG",
 		jurisdiction: "SL"
 	},
 	"SBG SL": {
@@ -5352,9 +9402,29 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "SBG",
 		jurisdiction: "SL"
 	},
+	SBGG: {
+		title: "Gesetz \u00fcber die Selbstbestimmung in Bezug auf den Geschlechtseintrag",
+		slug: "SBGG",
+		jurisdiction: "DE"
+	},
+	SchadRegProtAG: {
+		title: "EG",
+		slug: "SchadRegProtAG",
+		jurisdiction: "DE"
+	},
+	"SchAG NW": {
+		title: "Schiedsamtsgesetz",
+		slug: "SchAG_NRW",
+		jurisdiction: "NW"
+	},
 	ScheckG: {
 		title: "Scheckgesetz",
 		slug: "ScheckG",
+		jurisdiction: "DE"
+	},
+	SchfHwG: {
+		title: "Schornsteinfeger-Handwerksgesetz",
+		slug: "SchfHwG",
 		jurisdiction: "DE"
 	},
 	"SchG BB": {
@@ -5362,15 +9432,30 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "SchG",
 		jurisdiction: "BB"
 	},
+	"Schl\u00e4rmschG": {
+		title: "Gesetz zum Schienenl\u00e4rmschutz",
+		slug: "Schl\u00e4rmschG",
+		jurisdiction: "DE"
+	},
 	"SchoG SL": {
 		title: "Schulordnungsgesetz",
 		slug: "SchoG",
 		jurisdiction: "SL"
 	},
+	SchRG: {
+		title: "Gesetz \u00fcber Rechte an eingetragenen Schiffen und Schiffsbauwerken",
+		slug: "SchRG",
+		jurisdiction: "DE"
+	},
 	"SchStG ST": {
 		title: "Schiedsstellen- und Schlichtungsgesetz",
 		slug: "SchStG",
 		jurisdiction: "ST"
+	},
+	SchuFV: {
+		title: "Schuldnerverzeichnisf\u00fchrungsverordnung",
+		slug: "SchuFV",
+		jurisdiction: "DE"
 	},
 	"SchulG NW": {
 		title: "Schulgesetz NRW",
@@ -5392,9 +9477,14 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "SchulG_LSA",
 		jurisdiction: "ST"
 	},
-	"SchulOrdnMa\u00dfnV 2012 ST": {
+	"SchulO 2009 RP": {
+		title: "\u00dcbergreifende Schulordnung",
+		slug: "SchulO_RP_2009",
+		jurisdiction: "RP"
+	},
+	"SchulOrdnMa\u00dfnV 2026 ST": {
 		title: "Verordnung \u00fcber schulische Ordnungsma\u00dfnahmen",
-		slug: "SchulOrdnMa\u00dfnV_ST_2012",
+		slug: "SchulOrdnMa\u00dfnV_ST_2026",
 		jurisdiction: "ST"
 	},
 	"SchulPflG SL": {
@@ -5407,15 +9497,40 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "SchumG",
 		jurisdiction: "SL"
 	},
+	"Schutzdauer-RL": {
+		title: "Schutzdauerrichtlinie",
+		slug: "Schutzdauer-RL",
+		jurisdiction: "EU"
+	},
+	SchuVAbdrV: {
+		title: "Schuldnerverzeichnisabdruckverordnung",
+		slug: "SchuVAbdrV",
+		jurisdiction: "DE"
+	},
+	SchVG: {
+		title: "Schuldverschreibungsgesetz",
+		slug: "SchVG",
+		jurisdiction: "DE"
+	},
 	SchwarzArbG: {
 		title: "Schwarzarbeitsbek\u00e4mpfungsgesetz",
 		slug: "SchwarzArbG",
+		jurisdiction: "DE"
+	},
+	SchwbAwV: {
+		title: "Schwerbehindertenausweisverordnung",
+		slug: "SchwbAwV",
 		jurisdiction: "DE"
 	},
 	SchwbVWO: {
 		title: "Wahlordnung Schwerbehindertenvertretungen",
 		slug: "SchwbVWO",
 		jurisdiction: "DE"
+	},
+	ScreeningVO: {
+		title: "Screening-Verordnung",
+		slug: "ScreeningVO",
+		jurisdiction: "EU"
 	},
 	"SDG SL": {
 		title: "Saarl\u00e4ndisches Disziplinargesetz",
@@ -5425,6 +9540,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	SeeArbG: {
 		title: "Seearbeitsgesetz",
 		slug: "SeeArbG",
+		jurisdiction: "DE"
+	},
+	SektVO: {
+		title: "Sektorenverordnung",
+		slug: "SektVO",
 		jurisdiction: "DE"
 	},
 	SFDR: {
@@ -5472,6 +9592,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "SGB_12",
 		jurisdiction: "DE"
 	},
+	"SGB 14": {
+		title: "Sozialgesetzbuch \u2013 Vierzehntes Buch \u2013 Soziale Entsch\u00e4digung",
+		slug: "SGB_14",
+		jurisdiction: "DE"
+	},
 	"SGB 2": {
 		title: "Sozialgesetzbuch \u2013 Zweites Buch \u2013 B\u00fcrgergeld, Grundsicherung f\u00fcr Arbeitsuchende",
 		slug: "SGB_2",
@@ -5507,9 +9632,9 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "SGB_8",
 		jurisdiction: "DE"
 	},
-	"SGB IX": {
-		title: "Neuntes Buch Sozialgesetzbuch",
-		slug: "SGB_IX",
+	"SGB 9": {
+		title: "Sozialgesetzbuch \u2013 Neuntes Buch \u2013 Rehabilitation und Teilhabe von Menschen mit Behinderungen",
+		slug: "SGB_9",
 		jurisdiction: "DE"
 	},
 	SGG: {
@@ -5520,6 +9645,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"SH AbgG SH": {
 		title: "Schleswig-Holsteinisches Abgeordnetengesetz",
 		slug: "SH_AbgG",
+		jurisdiction: "SH"
+	},
+	"SHBesG SH": {
+		title: "Besoldungsgesetz Schleswig-Holstein",
+		slug: "SHBesG",
 		jurisdiction: "SH"
 	},
 	"SHVgVO SH": {
@@ -5557,6 +9687,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "SNG",
 		jurisdiction: "SL"
 	},
+	"Software-RL": {
+		title: "Richtlinie 2009/24 \u00fcber den Rechtsschutz von Computerprogrammen",
+		slug: "Software-RL",
+		jurisdiction: "EU"
+	},
 	"SOG HH": {
 		title: "Gesetz zum Schutz der \u00f6ffentlichen Sicherheit und Ordnung",
 		slug: "SOG",
@@ -5572,6 +9707,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "SOG_LSA",
 		jurisdiction: "ST"
 	},
+	"Solvency II": {
+		title: "Solvabilit\u00e4t-II-Richtlinie",
+		slug: "Solvency_II",
+		jurisdiction: "EU"
+	},
+	SolvV: {
+		title: "Solvabilit\u00e4tsverordnung",
+		slug: "SolvV",
+		jurisdiction: "DE"
+	},
 	"SolzG 1995": {
 		title: "Solidarit\u00e4tszuschlaggesetz 1995",
 		slug: "SolzG_1995",
@@ -5582,13 +9727,18 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "Sonn-_und_FeiertagsG",
 		jurisdiction: "HB"
 	},
+	"SortSchG 1985": {
+		title: "Sortenschutzgesetz",
+		slug: "SortSchG_1985",
+		jurisdiction: "DE"
+	},
 	"SperrV HE": {
 		title: "Verordnung \u00fcber die Sperrzeit",
 		slug: "SperrV",
 		jurisdiction: "HE"
 	},
 	"Sperrzeit GAVO ST": {
-		title: "Gefahrenabwehrverordnung\n\u00fcber die Festsetzung der Sperrzeit f\u00fcr Schank- und Speisewirtschaften\nsowie f\u00fcr \u00f6ffentliche Vergn\u00fcgungsst\u00e4tten",
+		title: "Gefahrenabwehrverordnung \u00fcber die Festsetzung der Sperrzeit f\u00fcr Schank- und Speisewirtschaften sowie f\u00fcr \u00f6ffentliche Vergn\u00fcgungsst\u00e4tten",
 		slug: "Sperrzeit_GAVO",
 		jurisdiction: "ST"
 	},
@@ -5606,6 +9756,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Spielhallengesetz Berlin",
 		slug: "SpielhG_Bln",
 		jurisdiction: "BE"
+	},
+	SpielV: {
+		title: "Spielverordnung",
+		slug: "SpielV",
+		jurisdiction: "DE"
 	},
 	"SpkG NW": {
 		title: "Sparkassengesetz",
@@ -5627,20 +9782,65 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "SprAuG",
 		jurisdiction: "DE"
 	},
+	SprengG: {
+		title: "Sprengstoffgesetz",
+		slug: "SprengG",
+		jurisdiction: "DE"
+	},
+	SpruchG: {
+		title: "Spruchverfahrensgesetz",
+		slug: "SpruchG",
+		jurisdiction: "DE"
+	},
+	"SRKG SL": {
+		title: "Saarl\u00e4ndisches Reisekostengesetz",
+		slug: "SRKG",
+		jurisdiction: "SL"
+	},
 	"SSpielhG SL": {
 		title: "Saarl\u00e4ndisches Spielhallengesetz",
 		slug: "SSpielhG",
 		jurisdiction: "SL"
+	},
+	"SStellV-VVG": {
+		title: "VVG-Schlichtungsstellenverordnung",
+		slug: "SStellV-VVG",
+		jurisdiction: "DE"
 	},
 	"Staatshaftungsgesetz BB": {
 		title: "Gesetz zur Regelung der Staatshaftung in der Deutschen Demokratischen Republik",
 		slug: "Staatshaftungsgesetz",
 		jurisdiction: "BB"
 	},
+	StabG: {
+		title: "Gesetz zur F\u00f6rderung der Stabilit\u00e4t und des Wachstums der Wirtschaft",
+		slug: "StabG",
+		jurisdiction: "DE"
+	},
+	StabiRatG: {
+		title: "Stabilit\u00e4tsratsgesetz",
+		slug: "StabiRatG",
+		jurisdiction: "DE"
+	},
+	StAbwG: {
+		title: "Steueroasen-Abwehrgesetz",
+		slug: "StAbwG",
+		jurisdiction: "DE"
+	},
 	"StAErmPV BY": {
 		title: "Ermittlungspersonen-Verordnung Staatsanwaltschaft",
 		slug: "StAErmPV",
 		jurisdiction: "BY"
+	},
+	StAG: {
+		title: "Staatsangeh\u00f6rigkeitsgesetz",
+		slug: "StAG",
+		jurisdiction: "DE"
+	},
+	StandAG: {
+		title: "Standortauswahlgesetz",
+		slug: "StandAG",
+		jurisdiction: "DE"
 	},
 	StaRUG: {
 		title: "Unternehmensstabilisierungs- und -restrukturierungsgesetz",
@@ -5650,6 +9850,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	StBerG: {
 		title: "Steuerberatungsgesetz",
 		slug: "StBerG",
+		jurisdiction: "DE"
+	},
+	StBVV: {
+		title: "Steuerberaterverg\u00fctungsverordnung",
+		slug: "StBVV",
+		jurisdiction: "DE"
+	},
+	StFG: {
+		title: "Stabilisierungsfondsgesetz",
+		slug: "StFG",
 		jurisdiction: "DE"
 	},
 	StGB: {
@@ -5671,6 +9881,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Staatshaftungsgesetz",
 		slug: "StHaftG_TH_1998",
 		jurisdiction: "TH"
+	},
+	StiftFinG: {
+		title: "Stiftungsfinanzierungsgesetz",
+		slug: "StiftFinG",
+		jurisdiction: "DE"
 	},
 	"StiftG BE": {
 		title: "Berliner Stiftungsgesetz",
@@ -5697,15 +9912,20 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "StiftG_LSA",
 		jurisdiction: "ST"
 	},
+	StiftRG: {
+		title: "Stiftungsregistergesetz",
+		slug: "StiftRG",
+		jurisdiction: "DE"
+	},
 	StPO: {
 		title: "Strafproze\u00dfordnung",
 		slug: "StPO",
 		jurisdiction: "DE"
 	},
-	StPOEG: {
-		title: "Einf\u00fchrungsgesetz zur Strafproze\u00dfordnung",
-		slug: "StPOEG",
-		jurisdiction: "DE"
+	"STR-VO": {
+		title: "Verordnung 2024/1028 \u00fcber Daten zur kurzfristigen Vermietung von Unterk\u00fcnften",
+		slug: "STR-VO",
+		jurisdiction: "EU"
 	},
 	StrEG: {
 		title: "Gesetz \u00fcber die Entsch\u00e4digung f\u00fcr Strafverfolgungsma\u00dfnahmen",
@@ -5718,7 +9938,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "BW"
 	},
 	"StrG SL": {
-		title: "Saarl\u00e4ndisches Stra\u00dfengesetz Vom 17. Dezember 1964 in der Fassung der Bekanntmachung",
+		title: "Saarl\u00e4ndisches Stra\u00dfengesetz",
 		slug: "StrG_SL",
 		jurisdiction: "SL"
 	},
@@ -5727,10 +9947,55 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "StrG_LSA",
 		jurisdiction: "ST"
 	},
+	StrlSchG: {
+		title: "Strahlenschutzgesetz",
+		slug: "StrlSchG",
+		jurisdiction: "DE"
+	},
+	StrlSchV: {
+		title: "Strahlenschutzverordnung",
+		slug: "StrlSchV",
+		jurisdiction: "DE"
+	},
+	StromNEV: {
+		title: "Stromnetzentgeltverordnung",
+		slug: "StromNEV",
+		jurisdiction: "DE"
+	},
+	StromPBG: {
+		title: "Strompreisbremsegesetz",
+		slug: "StromPBG",
+		jurisdiction: "DE"
+	},
+	StromStG: {
+		title: "Stromsteuergesetz",
+		slug: "StromStG",
+		jurisdiction: "DE"
+	},
+	StromStV: {
+		title: "Stromsteuer-Durchf\u00fchrungsverordnung",
+		slug: "StromStV",
+		jurisdiction: "DE"
+	},
+	StrRehaG: {
+		title: "Strafrechtliches Rehabilitierungsgesetz",
+		slug: "StrRehaG",
+		jurisdiction: "DE"
+	},
+	"StrReinG NW": {
+		title: "Stra\u00dfenreinigungsgesetz NRW",
+		slug: "StrReinG_NRW",
+		jurisdiction: "NW"
+	},
 	"StrRZustV RP": {
 		title: "Landesverordnung \u00fcber die Zust\u00e4ndigkeiten auf dem Gebiet des Stra\u00dfenrechts",
 		slug: "StrRZustV_RP",
 		jurisdiction: "RP"
+	},
+	"StrUG NW": {
+		title: "Strafrechtsbezogenes Unterbringungsgesetz NRW",
+		slug: "StrUG_NRW",
+		jurisdiction: "NW"
 	},
 	"StrVO ST": {
 		title: "Verordnung zur Durchf\u00fchrung stra\u00dfenrechtlicher Vorschriften f\u00fcr das Land Sachsen-Anhalt",
@@ -5758,7 +10023,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "MV"
 	},
 	"StrZuVO SN": {
-		title: "Verordnung der S\u00e4chsischen Staatsregierung und des S\u00e4chsischen Staatsministeriums f\u00fcr Wirtschaft, Arbeit und Verkehr \u00fcber Zust\u00e4ndigkeiten nach dem Bundesfernstra\u00dfengesetz und dem S\u00e4chsischen Stra\u00dfengesetz",
+		title: "Verordnung der S\u00e4chsischen Staatsregierung und des S\u00e4chsischen Staatsministeriums f\u00fcr Infrastruktur und Landesentwicklung \u00fcber Zust\u00e4ndigkeiten nach dem Bundesfernstra\u00dfengesetz und dem S\u00e4chsischen Stra\u00dfengesetz",
 		slug: "StrZuVO",
 		jurisdiction: "SN"
 	},
@@ -5770,6 +10035,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	StVO: {
 		title: "Stra\u00dfenverkehrs-Ordnung",
 		slug: "StVO",
+		jurisdiction: "DE"
+	},
+	StVollzG: {
+		title: "Strafvollzugsgesetz",
+		slug: "StVollzG",
 		jurisdiction: "DE"
 	},
 	"StVollzG MV": {
@@ -5797,10 +10067,35 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "StVZO",
 		jurisdiction: "DE"
 	},
+	StZG: {
+		title: "Stammzellgesetz",
+		slug: "StZG",
+		jurisdiction: "DE"
+	},
+	SubvG: {
+		title: "Subventionsgesetz",
+		slug: "SubvG",
+		jurisdiction: "DE"
+	},
+	"S\u00dcG": {
+		title: "Sicherheits\u00fcberpr\u00fcfungsgesetz",
+		slug: "S\u00dcG",
+		jurisdiction: "DE"
+	},
+	"S\u00dcG NW": {
+		title: "Sicherheits\u00fcberpr\u00fcfungsgesetz Nordrhein-Westfalen",
+		slug: "S\u00dcG_NRW",
+		jurisdiction: "NW"
+	},
 	"SUIG SL": {
 		title: "Saarl\u00e4ndisches Umweltinformationsgesetz",
 		slug: "SUIG",
 		jurisdiction: "SL"
+	},
+	SUrlV: {
+		title: "Sonderurlaubsverordnung",
+		slug: "SUrlV",
+		jurisdiction: "DE"
 	},
 	"SUVPG SL": {
 		title: "Saarl\u00e4ndisches Gesetz \u00fcber die Umweltvertr\u00e4glichkeitspr\u00fcfung",
@@ -5811,6 +10106,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Verfassung des Saarlandes",
 		slug: "SVerf",
 		jurisdiction: "SL"
+	},
+	SvEV: {
+		title: "Sozialversicherungsentgeltverordnung",
+		slug: "SvEV",
+		jurisdiction: "DE"
 	},
 	"SVwVfG SL": {
 		title: "Saarl\u00e4ndisches Verwaltungsverfahrensgesetz",
@@ -5827,6 +10127,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "SVwZG",
 		jurisdiction: "SL"
 	},
+	"SWErG BE": {
+		title: "Gesetz zur Errichtung der \u201eSicheres Wohnen \u2013 Beteiligung, Beratung, Pr\u00fcfung \u2013 Anstalt \u00f6ffentlichen Rechts\u201c",
+		slug: "SWErG",
+		jurisdiction: "BE"
+	},
 	"SWG BB": {
 		title: "Sorben/Wenden-Gesetz",
 		slug: "SWG",
@@ -5837,9 +10142,49 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "SWG",
 		jurisdiction: "SL"
 	},
+	SysStabV: {
+		title: "Systemstabilit\u00e4tsverordnung",
+		slug: "SysStabV",
+		jurisdiction: "DE"
+	},
+	"TA L\u00e4rm": {
+		title: "Technische Anleitung zum Schutz gegen L\u00e4rm",
+		slug: "TA_L\u00e4rm",
+		jurisdiction: "DE"
+	},
+	"TA Luft": {
+		title: "Technische Anleitung zur Reinhaltung der Luft",
+		slug: "TA_Luft",
+		jurisdiction: "DE"
+	},
+	TabStG: {
+		title: "Tabaksteuergesetz",
+		slug: "TabStG",
+		jurisdiction: "DE"
+	},
+	"Taxonomie-VO": {
+		title: "Taxonomie-Verordnung",
+		slug: "Taxonomie-VO",
+		jurisdiction: "EU"
+	},
 	TDDDG: {
 		title: "Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz",
 		slug: "TDDDG",
+		jurisdiction: "DE"
+	},
+	TEHG: {
+		title: "Treibhausgas-Emissionshandelsgesetz",
+		slug: "TEHG",
+		jurisdiction: "DE"
+	},
+	TFG: {
+		title: "Transfusionsgesetz",
+		slug: "TFG",
+		jurisdiction: "DE"
+	},
+	TGV: {
+		title: "Trennungsgeldverordnung",
+		slug: "TGV",
 		jurisdiction: "DE"
 	},
 	"Th\u00fcrAGKrWG TH": {
@@ -5862,9 +10207,29 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "Th\u00fcrBekVO",
 		jurisdiction: "TH"
 	},
+	"Th\u00fcrBesG TH": {
+		title: "Th\u00fcringer Besoldungsgesetz",
+		slug: "Th\u00fcrBesG",
+		jurisdiction: "TH"
+	},
+	"Th\u00fcrBestG TH": {
+		title: "Th\u00fcringer Bestattungsgesetz",
+		slug: "Th\u00fcrBestG",
+		jurisdiction: "TH"
+	},
+	"Th\u00fcrBfG TH": {
+		title: "Th\u00fcringer Bildungsfreistellungsgesetz",
+		slug: "Th\u00fcrBfG",
+		jurisdiction: "TH"
+	},
 	"Th\u00fcrBG TH": {
 		title: "Th\u00fcringer Beamtengesetz",
 		slug: "Th\u00fcrBG",
+		jurisdiction: "TH"
+	},
+	"Th\u00fcrBhV TH": {
+		title: "Th\u00fcringer Beihilfeverordnung",
+		slug: "Th\u00fcrBhV",
 		jurisdiction: "TH"
 	},
 	"Th\u00fcrBKG TH": {
@@ -5917,9 +10282,19 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "Th\u00fcrFGtG",
 		jurisdiction: "TH"
 	},
+	"Th\u00fcrGarVO TH": {
+		title: "Th\u00fcringer Garagenverordnung",
+		slug: "Th\u00fcrGarVO",
+		jurisdiction: "TH"
+	},
 	"Th\u00fcrGastG TH": {
 		title: "Th\u00fcringer Gastst\u00e4ttengesetz",
 		slug: "Th\u00fcrGastG",
+		jurisdiction: "TH"
+	},
+	"Th\u00fcrGemHV TH": {
+		title: "Th\u00fcringer Gemeindehaushaltsverordnung",
+		slug: "Th\u00fcrGemHV",
 		jurisdiction: "TH"
 	},
 	"Th\u00fcrGerOrgG TH": {
@@ -5933,7 +10308,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "TH"
 	},
 	"Th\u00fcrJAG TH": {
-		title: "Th\u00fcringer Juristenausbildungsgesetz -Th\u00fcrJAG-",
+		title: "Th\u00fcringer Juristenausbildungsgesetz",
 		slug: "Th\u00fcrJAG",
 		jurisdiction: "TH"
 	},
@@ -5957,6 +10332,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "Th\u00fcrKHG",
 		jurisdiction: "TH"
 	},
+	"Th\u00fcrKigaG TH": {
+		title: "Th\u00fcringer Kindergartengesetz",
+		slug: "Th\u00fcrKigaG",
+		jurisdiction: "TH"
+	},
+	"Th\u00fcrKiStG TH": {
+		title: "Th\u00fcringer Kirchensteuergesetz",
+		slug: "Th\u00fcrKiStG",
+		jurisdiction: "TH"
+	},
 	"Th\u00fcrKO TH": {
 		title: "Th\u00fcringer Kommunalordnung",
 		slug: "Th\u00fcrKO",
@@ -5970,6 +10355,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"Th\u00fcrLad\u00d6ffG TH": {
 		title: "Th\u00fcringer Laden\u00f6ffnungsgesetz",
 		slug: "Th\u00fcrLad\u00d6ffG",
+		jurisdiction: "TH"
+	},
+	"Th\u00fcrLaufbG TH": {
+		title: "Th\u00fcringer Laufbahngesetz",
+		slug: "Th\u00fcrLaufbG",
 		jurisdiction: "TH"
 	},
 	"Th\u00fcrLMG TH": {
@@ -5992,6 +10382,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "Th\u00fcrNatG",
 		jurisdiction: "TH"
 	},
+	"Th\u00fcrPersVG TH": {
+		title: "Th\u00fcringer Personalvertretungsgesetz",
+		slug: "Th\u00fcrPersVG",
+		jurisdiction: "TH"
+	},
 	"Th\u00fcrPOG TH": {
 		title: "Th\u00fcringer Polizeiorganisationsgesetz",
 		slug: "Th\u00fcrPOG",
@@ -6000,6 +10395,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"Th\u00fcrRiStAG TH": {
 		title: "Th\u00fcringer Richter- und Staatsanw\u00e4ltegesetz",
 		slug: "Th\u00fcrRiStAG",
+		jurisdiction: "TH"
+	},
+	"Th\u00fcrRKG TH": {
+		title: "Th\u00fcringer Reisekostengesetz",
+		slug: "Th\u00fcrRKG",
 		jurisdiction: "TH"
 	},
 	"Th\u00fcrSchStG TH": {
@@ -6020,6 +10420,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"Th\u00fcrTG TH": {
 		title: "Th\u00fcringer Transparenzgesetz",
 		slug: "Th\u00fcrTG",
+		jurisdiction: "TH"
+	},
+	"Th\u00fcrTierGefG TH": {
+		title: "Th\u00fcringer Gesetz zum Schutz der Bev\u00f6lkerung vor Tiergefahren",
+		slug: "Th\u00fcrTierGefG",
 		jurisdiction: "TH"
 	},
 	"Th\u00fcrUIG TH": {
@@ -6062,6 +10467,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "Th\u00fcrZustErmGeVO",
 		jurisdiction: "TH"
 	},
+	TierHaltKennzG: {
+		title: "Tierhaltungskennzeichnungsgesetz",
+		slug: "TierHaltKennzG",
+		jurisdiction: "DE"
+	},
 	TierSchG: {
 		title: "Tierschutzgesetz",
 		slug: "TierSchG",
@@ -6073,13 +10483,18 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "DE"
 	},
 	"TierSchMVG BW": {
-		title: "Gesetz \u00fcber Mitwirkungsrechte und\ndas Verbandsklagerecht f\u00fcr anerkannte Tierschutzorganisationen",
+		title: "Gesetz \u00fcber Mitwirkungsrechte und das Verbandsklagerecht f\u00fcr anerkannte Tierschutzorganisationen",
 		slug: "TierSchMVG",
 		jurisdiction: "BW"
 	},
 	TKG: {
 		title: "Telekommunikationsgesetz",
 		slug: "TKG",
+		jurisdiction: "DE"
+	},
+	"TK\u00dcV": {
+		title: "Telekommunikations-\u00dcberwachungsverordnung",
+		slug: "TK\u00dcV",
 		jurisdiction: "DE"
 	},
 	TPG: {
@@ -6092,14 +10507,559 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "TPG",
 		jurisdiction: "TH"
 	},
+	"TRBS 1001": {
+		title: "Struktur und Anwendung der Technischen Regeln f\u00fcr Betriebssicherheit",
+		slug: "TRBS_1001",
+		jurisdiction: "DE"
+	},
+	"TRBS 1111": {
+		title: "Gef\u00e4hrdungsbeurteilung",
+		slug: "TRBS_1111",
+		jurisdiction: "DE"
+	},
+	"TRBS 1112": {
+		title: "Instandhaltung",
+		slug: "TRBS_1112",
+		jurisdiction: "DE"
+	},
+	"TRBS 1112 Teil 1": {
+		title: "Explosionsgef\u00e4hrdungen bei und durch Instandhaltungsarbeiten \u2013 Beurteilungen und Schutzma\u00dfnahmen",
+		slug: "TRBS_1112_Teil_1",
+		jurisdiction: "DE"
+	},
+	"TRBS 1115": {
+		title: "Sicherheitsrelevante Mess-, Steuer- und Regeleinrichtungen",
+		slug: "TRBS_1115",
+		jurisdiction: "DE"
+	},
+	"TRBS 1115 Teil 1": {
+		title: "Cybersicherheit f\u00fcr sicherheitsrelevante Mess-, Steuer- und Regeleinrichtungen",
+		slug: "TRBS_1115_Teil_1",
+		jurisdiction: "DE"
+	},
+	"TRBS 1116": {
+		title: "Qualifikation, Unterweisung und Beauftragung von Besch\u00e4ftigten f\u00fcr die sichere Verwendung von Arbeitsmitteln",
+		slug: "TRBS_1116",
+		jurisdiction: "DE"
+	},
+	"TRBS 1122": {
+		title: "\u00c4nderungen von Gasf\u00fcllanlagen, Lageranlagen, F\u00fcllstellen, Tankstellen und Flugfeldbetankungsanlagen \u2013 Ermittlung der Pr\u00fcfpflicht nach Anhang 2 Abschnitt 3 BetrSichV und der Erlaubnispflicht gem\u00e4\u00df \u00a7 18 BetrSichV",
+		slug: "TRBS_1122",
+		jurisdiction: "DE"
+	},
+	"TRBS 1123": {
+		title: "Pr\u00fcfpflichtige \u00c4nderungen von Anlagen in explosionsgef\u00e4hrdeten Bereichen \u2013 Ermittlung der Pr\u00fcfnotwendigkeit gem\u00e4\u00df \u00a7 15 Absatz 1 BetrSichV",
+		slug: "TRBS_1123",
+		jurisdiction: "DE"
+	},
+	"TRBS 1151": {
+		title: "Gef\u00e4hrdungen an der Schnittstelle Mensch \u2013 Arbeitsmittel \u2013 physische und psychische Faktoren",
+		slug: "TRBS_1151",
+		jurisdiction: "DE"
+	},
+	"TRBS 1201": {
+		title: "Pr\u00fcfungen und Kontrollen von Arbeitsmitteln und \u00fcberwachungsbed\u00fcrftigen Anlagen",
+		slug: "TRBS_1201",
+		jurisdiction: "DE"
+	},
+	"TRBS 1201 Teil 1": {
+		title: "Pr\u00fcfung von Anlagen in explosionsgef\u00e4hrdeten Bereichen",
+		slug: "TRBS_1201_Teil_1",
+		jurisdiction: "DE"
+	},
+	"TRBS 1201 Teil 2": {
+		title: "Pr\u00fcfungen und Kontrollen bei Gef\u00e4hrdungen durch Dampf und Druck",
+		slug: "TRBS_1201_Teil_2",
+		jurisdiction: "DE"
+	},
+	"TRBS 1201 Teil 3": {
+		title: "Instandsetzung an Ger\u00e4ten, Schutzsystemen, Sicherheits-, Kontroll- und Regelvorrichtungen im Sinne der Richtlinie 2014/34/EU",
+		slug: "TRBS_1201_Teil_3",
+		jurisdiction: "DE"
+	},
+	"TRBS 1201 Teil 4": {
+		title: "Pr\u00fcfung von \u00fcberwachungsbed\u00fcrftigen Anlagen \u2013 Pr\u00fcfung von Aufzugsanlagen",
+		slug: "TRBS_1201_Teil_4",
+		jurisdiction: "DE"
+	},
+	"TRBS 1203": {
+		title: "Zur Pr\u00fcfung bef\u00e4higte Personen",
+		slug: "TRBS_1203",
+		jurisdiction: "DE"
+	},
+	"TRBS 2111": {
+		title: "Mechanische Gef\u00e4hrdungen \u2013 Allgemeine Anforderungen",
+		slug: "TRBS_2111",
+		jurisdiction: "DE"
+	},
+	"TRBS 2111 Teil 1": {
+		title: "Mechanische Gef\u00e4hrdungen \u2013 Ma\u00dfnahmen zum Schutz vor Gef\u00e4hrdungen beim Verwenden von mobilen Arbeitsmitteln",
+		slug: "TRBS_2111_Teil_1",
+		jurisdiction: "DE"
+	},
+	"TRBS 2121": {
+		title: "Gef\u00e4hrdung von Besch\u00e4ftigten durch Absturz \u2013 Allgemeine Anforderungen",
+		slug: "TRBS_2121",
+		jurisdiction: "DE"
+	},
+	"TRBS 2121 Teil 1": {
+		title: "Gef\u00e4hrdung von Besch\u00e4ftigten durch Absturz bei der Verwendung von Ger\u00fcsten",
+		slug: "TRBS_2121_Teil_1",
+		jurisdiction: "DE"
+	},
+	"TRBS 2121 Teil 2": {
+		title: "Gef\u00e4hrdung von Besch\u00e4ftigten bei der Verwendung von Leitern",
+		slug: "TRBS_2121_Teil_2",
+		jurisdiction: "DE"
+	},
+	"TRBS 2121 Teil 3": {
+		title: "Gef\u00e4hrdung von Besch\u00e4ftigten durch Absturz bei der Verwendung von Zugangs- und Positionierungsverfahren unter Zuhilfenahme von Seilen",
+		slug: "TRBS_2121_Teil_3",
+		jurisdiction: "DE"
+	},
+	"TRBS 2121 Teil 4": {
+		title: "Gef\u00e4hrdung von Besch\u00e4ftigten durch Absturz \u2013 Ausnahmsweises Heben von Besch\u00e4ftigten mit hierf\u00fcr nicht vorgesehenen Arbeitsmitteln",
+		slug: "TRBS_2121_Teil_4",
+		jurisdiction: "DE"
+	},
+	"TRBS 2141": {
+		title: "Gef\u00e4hrdungen durch Dampf und Druck",
+		slug: "TRBS_2141",
+		jurisdiction: "DE"
+	},
+	"TRBS 3121": {
+		title: "Betrieb von Aufzugsanlagen",
+		slug: "TRBS_3121",
+		jurisdiction: "DE"
+	},
+	"TRBS 3145": {
+		title: "Ortsbewegliche Druckgasbeh\u00e4lter \u2013 F\u00fcllen, Bereithalten, innerbetriebliche Bef\u00f6rderung, Entleeren",
+		slug: "TRBS_3145",
+		jurisdiction: "DE"
+	},
+	"TRBS 3146": {
+		title: "Ortsfeste Druckanlagen f\u00fcr Gase",
+		slug: "TRBS_3146",
+		jurisdiction: "DE"
+	},
+	"TRBS 3151": {
+		title: "Vermeidung von Brand-, Explosions- und Druckgef\u00e4hrdungen an Tankstellen und Gasf\u00fcllanlagen zur Bef\u00fcllung von Landfahrzeugen",
+		slug: "TRBS_3151",
+		jurisdiction: "DE"
+	},
+	"TRGS 001": {
+		title: "Das Technische Regelwerk zur Gefahrstoffverordnung \u2013 Allgemeines \u2013 Aufbau \u2013 \u00dcbersicht \u2013 Beachtung der Technischen Regeln f\u00fcr Gefahrstoffe",
+		slug: "TRGS_001",
+		jurisdiction: "DE"
+	},
+	"TRGS 201": {
+		title: "Einstufung und Kennzeichnung bei T\u00e4tigkeiten mit Gefahrstoffen",
+		slug: "TRGS_201",
+		jurisdiction: "DE"
+	},
+	"TRGS 220": {
+		title: "Nationale Aspekte beim Erstellen von Sicherheitsdatenbl\u00e4ttern",
+		slug: "TRGS_220",
+		jurisdiction: "DE"
+	},
+	"TRGS 400": {
+		title: "Gef\u00e4hrdungsbeurteilung f\u00fcr T\u00e4tigkeiten mit Gefahrstoffen",
+		slug: "TRGS_400",
+		jurisdiction: "DE"
+	},
+	"TRGS 401": {
+		title: "Gef\u00e4hrdung durch Hautkontakt \u2013 Ermittlung, Beurteilung, Ma\u00dfnahmen",
+		slug: "TRGS_401",
+		jurisdiction: "DE"
+	},
+	"TRGS 402": {
+		title: "Ermitteln und Beurteilen der Gef\u00e4hrdungen bei T\u00e4tigkeiten mit Gefahrstoffen: Inhalative Exposition",
+		slug: "TRGS_402",
+		jurisdiction: "DE"
+	},
+	"TRGS 406": {
+		title: "Sensibilisierende Stoffe f\u00fcr die Atemwege",
+		slug: "TRGS_406",
+		jurisdiction: "DE"
+	},
+	"TRGS 407": {
+		title: "T\u00e4tigkeiten mit Gasen \u2013 Gef\u00e4hrdungsbeurteilung",
+		slug: "TRGS_407",
+		jurisdiction: "DE"
+	},
+	"TRGS 410": {
+		title: "Expositionsverzeichnis bei Gef\u00e4hrdung gegen\u00fcber krebserzeugenden, keimzellmutagenen oder reproduktionstoxischen Gefahrstoffen der Kategorien 1A oder 1B",
+		slug: "TRGS_410",
+		jurisdiction: "DE"
+	},
+	"TRGS 420": {
+		title: "Verfahrens- und stoffspezifische Kriterien (VSK) f\u00fcr die Ermittlung und Beurteilung der inhalativen Exposition",
+		slug: "TRGS_420",
+		jurisdiction: "DE"
+	},
+	"TRGS 430": {
+		title: "Isocyanate \u2013 Gef\u00e4hrdungsbeurteilung und Schutzma\u00dfnahmen",
+		slug: "TRGS_430",
+		jurisdiction: "DE"
+	},
+	"TRGS 460": {
+		title: "Vorgehensweise zur Ermittlung des Standes der Technik",
+		slug: "TRGS_460",
+		jurisdiction: "DE"
+	},
+	"TRGS 500": {
+		title: "Schutzma\u00dfnahmen",
+		slug: "TRGS_500",
+		jurisdiction: "DE"
+	},
+	"TRGS 505": {
+		title: "Blei",
+		slug: "TRGS_505",
+		jurisdiction: "DE"
+	},
+	"TRGS 507": {
+		title: "Oberfl\u00e4chenbehandlung in R\u00e4umen und Beh\u00e4ltern",
+		slug: "TRGS_507",
+		jurisdiction: "DE"
+	},
+	"TRGS 509": {
+		title: "Lagern von fl\u00fcssigen und festen Gefahrstoffen in ortsfesten Beh\u00e4ltern sowie F\u00fcll- und Entleerstellen f\u00fcr ortsbewegliche Beh\u00e4lter",
+		slug: "TRGS_509",
+		jurisdiction: "DE"
+	},
+	"TRGS 510": {
+		title: "Lagerung von Gefahrstoffen in ortsbeweglichen Beh\u00e4ltern",
+		slug: "TRGS_510",
+		jurisdiction: "DE"
+	},
+	"TRGS 511": {
+		title: "Ammoniumnitrat",
+		slug: "TRGS_511",
+		jurisdiction: "DE"
+	},
+	"TRGS 512": {
+		title: "Begasungen",
+		slug: "TRGS_512",
+		jurisdiction: "DE"
+	},
+	"TRGS 513": {
+		title: "T\u00e4tigkeiten an Sterilisatoren mit Ethylenoxid und Formaldehyd",
+		slug: "TRGS_513",
+		jurisdiction: "DE"
+	},
+	"TRGS 517": {
+		title: "T\u00e4tigkeiten mit potenziell asbesthaltigen mineralischen Rohstoffen und daraus hergestellten Gemischen und Erzeugnissen",
+		slug: "TRGS_517",
+		jurisdiction: "DE"
+	},
+	"TRGS 519": {
+		title: "Asbest: Abbruch-, Sanierungs- oder Instandhaltungsarbeiten",
+		slug: "TRGS_519",
+		jurisdiction: "DE"
+	},
+	"TRGS 520": {
+		title: "Errichtung und Betrieb von Sammelstellen und Zwischenlagern f\u00fcr Kleinmengen gef\u00e4hrlicher Abf\u00e4lle",
+		slug: "TRGS_520",
+		jurisdiction: "DE"
+	},
+	"TRGS 521": {
+		title: "T\u00e4tigkeiten mit alter Mineralwolle",
+		slug: "TRGS_521",
+		jurisdiction: "DE"
+	},
+	"TRGS 522": {
+		title: "Raumdesinfektion mit Formaldehyd",
+		slug: "TRGS_522",
+		jurisdiction: "DE"
+	},
+	"TRGS 523": {
+		title: "Sch\u00e4dlingsbek\u00e4mpfung mit sehr giftigen, giftigen und gesundheitssch\u00e4dlichen Stoffen und Zubereitungen",
+		slug: "TRGS_523",
+		jurisdiction: "DE"
+	},
+	"TRGS 524": {
+		title: "Schutzma\u00dfnahmen bei T\u00e4tigkeiten in kontaminierten Bereichen",
+		slug: "TRGS_524",
+		jurisdiction: "DE"
+	},
+	"TRGS 525": {
+		title: "Gefahrstoffe in Einrichtungen der medizinischen Versorgung",
+		slug: "TRGS_525",
+		jurisdiction: "DE"
+	},
+	"TRGS 526": {
+		title: "Laboratorien",
+		slug: "TRGS_526",
+		jurisdiction: "DE"
+	},
+	"TRGS 527": {
+		title: "T\u00e4tigkeiten mit Nanomaterialien",
+		slug: "TRGS_527",
+		jurisdiction: "DE"
+	},
+	"TRGS 528": {
+		title: "Schwei\u00dftechnische Arbeiten",
+		slug: "TRGS_528",
+		jurisdiction: "DE"
+	},
+	"TRGS 529": {
+		title: "T\u00e4tigkeiten bei der Herstellung von Biogas",
+		slug: "TRGS_529",
+		jurisdiction: "DE"
+	},
+	"TRGS 530": {
+		title: "Friseurhandwerk",
+		slug: "TRGS_530",
+		jurisdiction: "DE"
+	},
+	"TRGS 540": {
+		title: "Verwendung von Biozid-Produkten \u2013 Grundanforderungen",
+		slug: "TRGS_540",
+		jurisdiction: "DE"
+	},
+	"TRGS 551": {
+		title: "Teer und andere Pyrolyseprodukte aus organischem Material",
+		slug: "TRGS_551",
+		jurisdiction: "DE"
+	},
+	"TRGS 552": {
+		title: "Krebserzeugende N-Nitrosamine der Kategorien 1A und 1B",
+		slug: "TRGS_552",
+		jurisdiction: "DE"
+	},
+	"TRGS 553": {
+		title: "Holzstaub",
+		slug: "TRGS_553",
+		jurisdiction: "DE"
+	},
+	"TRGS 554": {
+		title: "Abgase von Dieselmotoren",
+		slug: "TRGS_554",
+		jurisdiction: "DE"
+	},
+	"TRGS 555": {
+		title: "Betriebsanweisung und Information der Besch\u00e4ftigten",
+		slug: "TRGS_555",
+		jurisdiction: "DE"
+	},
+	"TRGS 557": {
+		title: "Dioxine",
+		slug: "TRGS_557",
+		jurisdiction: "DE"
+	},
+	"TRGS 558": {
+		title: "T\u00e4tigkeiten mit Hochtemperaturwolle",
+		slug: "TRGS_558",
+		jurisdiction: "DE"
+	},
+	"TRGS 559": {
+		title: "Quarzhaltiger Staub",
+		slug: "TRGS_559",
+		jurisdiction: "DE"
+	},
+	"TRGS 560": {
+		title: "Luftr\u00fcckf\u00fchrung bei T\u00e4tigkeiten mit krebserzeugenden, erbgutver\u00e4ndernden und fruchtbarkeitsgef\u00e4hrdenden St\u00e4uben",
+		slug: "TRGS_560",
+		jurisdiction: "DE"
+	},
+	"TRGS 561": {
+		title: "T\u00e4tigkeiten mit krebserzeugenden Metallen und ihren Verbindungen",
+		slug: "TRGS_561",
+		jurisdiction: "DE"
+	},
+	"TRGS 600": {
+		title: "Substitution",
+		slug: "TRGS_600",
+		jurisdiction: "DE"
+	},
+	"TRGS 608": {
+		title: "Ersatzstoffe, Ersatzverfahren und Verwendungsbeschr\u00e4nkungen f\u00fcr Hydrazin in Wasser- und Dampfsystemen",
+		slug: "TRGS_608",
+		jurisdiction: "DE"
+	},
+	"TRGS 610": {
+		title: "Ersatzstoffe und Ersatzverfahren f\u00fcr Vorstriche und Klebstoffe f\u00fcr den Bodenbereich",
+		slug: "TRGS_610",
+		jurisdiction: "DE"
+	},
+	"TRGS 611": {
+		title: "Verwendungsbeschr\u00e4nkungen f\u00fcr wassermischbare bzw. wassergemischte K\u00fchlschmierstoffe, bei deren Einsatz N-Nitrosamine auftreten k\u00f6nnen",
+		slug: "TRGS_611",
+		jurisdiction: "DE"
+	},
+	"TRGS 614": {
+		title: "Verwendungsbeschr\u00e4nkungen f\u00fcr Azofarbstoffe, die in krebserzeugende aromatische Amine gespalten werden k\u00f6nnen",
+		slug: "TRGS_614",
+		jurisdiction: "DE"
+	},
+	"TRGS 615": {
+		title: "Verwendungsbeschr\u00e4nkungen f\u00fcr Korrosionsschutzmittel, bei deren Einsatz N-Nitrosamine auftreten k\u00f6nnen",
+		slug: "TRGS_615",
+		jurisdiction: "DE"
+	},
+	"TRGS 617": {
+		title: "Ersatzstoffe f\u00fcr stark l\u00f6semittelhaltige Oberfl\u00e4chenbehandlungsmittel f\u00fcr Parkett und andere Holzfu\u00dfb\u00f6den",
+		slug: "TRGS_617",
+		jurisdiction: "DE"
+	},
+	"TRGS 619": {
+		title: "Substitution f\u00fcr Produkte aus Aluminiumsilikatwolle",
+		slug: "TRGS_619",
+		jurisdiction: "DE"
+	},
+	"TRGS 720": {
+		title: "Gef\u00e4hrliche explosionsf\u00e4hige Gemische \u2013 Allgemeines",
+		slug: "TRGS_720",
+		jurisdiction: "DE"
+	},
+	"TRGS 721": {
+		title: "Gef\u00e4hrliche explosionsf\u00e4hige Gemische \u2013 Beurteilung der Explosionsgef\u00e4hrdung",
+		slug: "TRGS_721",
+		jurisdiction: "DE"
+	},
+	"TRGS 722": {
+		title: "Vermeidung oder Einschr\u00e4nkung gef\u00e4hrlicher explosionsf\u00e4higer Gemische",
+		slug: "TRGS_722",
+		jurisdiction: "DE"
+	},
+	"TRGS 723": {
+		title: "Gef\u00e4hrliche explosionsf\u00e4hige Gemische \u2013 Vermeidung der Entz\u00fcndung gef\u00e4hrlicher explosionsf\u00e4higer Gemische",
+		slug: "TRGS_723",
+		jurisdiction: "DE"
+	},
+	"TRGS 724": {
+		title: "Gef\u00e4hrliche explosionsf\u00e4hige Gemische \u2013 Ma\u00dfnahmen des konstruktiven Explosionsschutzes, welche die Auswirkung einer Explosion auf ein unbedenkliches Ma\u00df beschr\u00e4nken",
+		slug: "TRGS_724",
+		jurisdiction: "DE"
+	},
+	"TRGS 725": {
+		title: "Gef\u00e4hrliche explosionsf\u00e4hige Gemische \u2013 Mess-, Steuer- und Regeleinrichtungen im Rahmen von Explosionsschutzma\u00dfnahmen",
+		slug: "TRGS_725",
+		jurisdiction: "DE"
+	},
+	"TRGS 727": {
+		title: "Vermeidung von Z\u00fcndgefahren infolge elektrostatischer Aufladungen",
+		slug: "TRGS_727",
+		jurisdiction: "DE"
+	},
+	"TRGS 741": {
+		title: "Organische Peroxide",
+		slug: "TRGS_741",
+		jurisdiction: "DE"
+	},
+	"TRGS 800": {
+		title: "Brandschutzma\u00dfnahmen",
+		slug: "TRGS_800",
+		jurisdiction: "DE"
+	},
+	"TRGS 900": {
+		title: "Arbeitsplatzgrenzwerte",
+		slug: "TRGS_900",
+		jurisdiction: "DE"
+	},
+	"TRGS 903": {
+		title: "Biologische Grenzwerte (BGW)",
+		slug: "TRGS_903",
+		jurisdiction: "DE"
+	},
+	"TRGS 905": {
+		title: "Verzeichnis krebserzeugender, keimzellmutagener oder reproduktionstoxischer Stoffe",
+		slug: "TRGS_905",
+		jurisdiction: "DE"
+	},
+	"TRGS 906": {
+		title: "Verzeichnis krebserzeugender oder keimzellmutagener T\u00e4tigkeiten oder Verfahren nach \u00a7 2 Absatz 3 Nummer 4 GefStoffV",
+		slug: "TRGS_906",
+		jurisdiction: "DE"
+	},
+	"TRGS 907": {
+		title: "Verzeichnis sensibilisierender Stoffe und von T\u00e4tigkeiten mit sensibilisierenden Stoffen",
+		slug: "TRGS_907",
+		jurisdiction: "DE"
+	},
+	"TRGS 910": {
+		title: "Risikobezogenes Ma\u00dfnahmenkonzept f\u00fcr T\u00e4tigkeiten mit krebserzeugenden Gefahrstoffen",
+		slug: "TRGS_910",
+		jurisdiction: "DE"
+	},
+	TrinkwV: {
+		title: "Trinkwasserverordnung",
+		slug: "TrinkwV",
+		jurisdiction: "DE"
+	},
 	"TtVG HB": {
 		title: "Tariftreue- und Vergabegesetz",
 		slug: "TtVG",
 		jurisdiction: "HB"
 	},
+	"TV-\u00c4rzte BY": {
+		title: "Tarifvertrag f\u00fcr \u00c4rztinnen und \u00c4rzte an Universit\u00e4tskliniken",
+		slug: "TV-\u00c4rzte",
+		jurisdiction: "BY"
+	},
+	"TV-\u00c4rzte VKA": {
+		title: "Tarifvertrag f\u00fcr \u00c4rztinnen und \u00c4rzte an kommunalen Krankenh\u00e4usern",
+		slug: "TV-\u00c4rzte_VKA",
+		jurisdiction: "DE"
+	},
+	"TV-H": {
+		title: "Tarifvertrag f\u00fcr den \u00f6ffentlichen Dienst des Landes Hessen",
+		slug: "TV-H",
+		jurisdiction: "DE"
+	},
+	"TV-L": {
+		title: "Tarifvertrag f\u00fcr den \u00f6ffentlichen Dienst der L\u00e4nder",
+		slug: "TV-L",
+		jurisdiction: "DE"
+	},
+	"TVA\u00f6D": {
+		title: "Tarifvertrag f\u00fcr Auszubildende des \u00f6ffentlichen Dienstes",
+		slug: "TVA\u00f6D",
+		jurisdiction: "DE"
+	},
 	TVG: {
 		title: "Tarifvertragsgesetz",
 		slug: "TVG",
+		jurisdiction: "DE"
+	},
+	"TVgG MV": {
+		title: "Tariftreue- und Vergabegesetz Mecklenburg-Vorpommern",
+		slug: "TVgG_M-V",
+		jurisdiction: "MV"
+	},
+	"TV\u00f6D": {
+		title: "Tarifvertrag f\u00fcr den \u00f6ffentlichen Dienst",
+		slug: "TV\u00f6D",
+		jurisdiction: "DE"
+	},
+	"TV\u00f6D-BT-B": {
+		title: "TV\u00f6D Besonderer Teil Pflege- und Betreuungseinrichtungen",
+		slug: "TV\u00f6D-BT-B",
+		jurisdiction: "DE"
+	},
+	"TV\u00f6D-BT-E": {
+		title: "TV\u00f6D Besonderer Teil Entsorgung",
+		slug: "TV\u00f6D-BT-E",
+		jurisdiction: "DE"
+	},
+	"TV\u00f6D-BT-F": {
+		title: "TV\u00f6D Besonderer Teil Flugh\u00e4fen",
+		slug: "TV\u00f6D-BT-F",
+		jurisdiction: "DE"
+	},
+	"TV\u00f6D-BT-K": {
+		title: "TV\u00f6D Besonderer Teil Krankenh\u00e4user",
+		slug: "TV\u00f6D-BT-K",
+		jurisdiction: "DE"
+	},
+	"TV\u00f6D-BT-S": {
+		title: "TV\u00f6D Besonderer Teil Sparkassen",
+		slug: "TV\u00f6D-BT-S",
+		jurisdiction: "DE"
+	},
+	"TV\u00f6D-BT-V": {
+		title: "TV\u00f6D Besonderer Teil Verwaltung",
+		slug: "TV\u00f6D-BT-V",
 		jurisdiction: "DE"
 	},
 	TzBfG: {
@@ -6112,14 +11072,39 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "UAbgG_SH",
 		jurisdiction: "SH"
 	},
+	UAG: {
+		title: "Umweltauditgesetz",
+		slug: "UAG",
+		jurisdiction: "DE"
+	},
 	"UAG TH": {
 		title: "Untersuchungsausschu\u00dfgesetz",
 		slug: "UAG",
 		jurisdiction: "TH"
 	},
+	"\u00dcAnlG": {
+		title: "Gesetz \u00fcber \u00fcberwachungsbed\u00fcrftige Anlagen",
+		slug: "\u00dcAnlG",
+		jurisdiction: "DE"
+	},
+	UBAG: {
+		title: "Gesetz \u00fcber die Errichtung eines Umweltbundesamtes",
+		slug: "UBAG",
+		jurisdiction: "DE"
+	},
 	UBGG: {
 		title: "Gesetz \u00fcber Unternehmensbeteiligungsgesellschaften",
 		slug: "UBGG",
+		jurisdiction: "DE"
+	},
+	"UGP-RL": {
+		title: "Richtlinie \u00fcber unlautere Gesch\u00e4ftspraktiken",
+		slug: "UGP-RL",
+		jurisdiction: "EU"
+	},
+	UhVorschG: {
+		title: "Unterhaltsvorschussgesetz",
+		slug: "UhVorschG",
 		jurisdiction: "DE"
 	},
 	UIG: {
@@ -6167,9 +11152,19 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "UmwRG",
 		jurisdiction: "DE"
 	},
+	UmwStG: {
+		title: "Umwandlungssteuergesetz",
+		slug: "UmwStG",
+		jurisdiction: "DE"
+	},
 	"UmwStG 2006": {
 		title: "Umwandlungssteuergesetz",
 		slug: "UmwStG_2006",
+		jurisdiction: "DE"
+	},
+	UrhDaG: {
+		title: "Urheberrechts-Diensteanbieter-Gesetz",
+		slug: "UrhDaG",
 		jurisdiction: "DE"
 	},
 	UrhG: {
@@ -6182,6 +11177,16 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "USchadG",
 		jurisdiction: "DE"
 	},
+	UStAE: {
+		title: "Umsatzsteuer-Anwendungserlass",
+		slug: "UStAE",
+		jurisdiction: "DE"
+	},
+	UStatG: {
+		title: "Umweltstatistikgesetz",
+		slug: "UStatG",
+		jurisdiction: "DE"
+	},
 	UStDV: {
 		title: "Umsatzsteuer-Durchf\u00fchrungsverordnung",
 		slug: "UStDV",
@@ -6192,10 +11197,25 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "UStG",
 		jurisdiction: "DE"
 	},
+	UStZustV: {
+		title: "Umsatzsteuerzust\u00e4ndigkeitsverordnung",
+		slug: "UStZustV",
+		jurisdiction: "DE"
+	},
+	UVgO: {
+		title: "Unterschwellenvergabeordnung",
+		slug: "UVgO",
+		jurisdiction: "DE"
+	},
 	"UVollzG Bin BE": {
 		title: "Berliner Untersuchungshaftvollzugsgesetz",
 		slug: "UVollzG_Bin",
 		jurisdiction: "BE"
+	},
+	"UVollzG MV": {
+		title: "Untersuchungshaftvollzugsgesetz Mecklenburg-Vorpommern",
+		slug: "UVollzG_M-V",
+		jurisdiction: "MV"
 	},
 	UVPG: {
 		title: "Gesetz \u00fcber die Umweltvertr\u00e4glichkeitspr\u00fcfung",
@@ -6211,6 +11231,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Gesetz gegen den unlauteren Wettbewerb",
 		slug: "UWG",
 		jurisdiction: "DE"
+	},
+	UZK: {
+		title: "Zollkodex der Union",
+		slug: "UZK",
+		jurisdiction: "EU"
 	},
 	"UZwG BE": {
 		title: "Unmittelbarer-Zwang-Gesetz Berlin",
@@ -6247,13 +11272,33 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "VAGBbg",
 		jurisdiction: "BB"
 	},
+	VBVG: {
+		title: "Vorm\u00fcnder- und Betreuerverg\u00fctungsgesetz",
+		slug: "VBVG",
+		jurisdiction: "DE"
+	},
+	VDG: {
+		title: "Vertrauensdienstegesetz",
+		slug: "VDG",
+		jurisdiction: "DE"
+	},
+	VDuG: {
+		title: "Verbraucherrechtedurchsetzungsgesetz",
+		slug: "VDuG",
+		jurisdiction: "DE"
+	},
+	VerbriefungsVO: {
+		title: "Verbriefungsverordnung",
+		slug: "VerbriefungsVO",
+		jurisdiction: "EU"
+	},
 	VereinsG: {
 		title: "Vereinsgesetz",
 		slug: "VereinsG",
 		jurisdiction: "DE"
 	},
 	"Verf 2014 SH": {
-		title: "Verfassung des Landes Schleswig-Holstein\nin der Fassung",
+		title: "Verfassung des Landes Schleswig-Holstein",
 		slug: "Verf_SH_2014",
 		jurisdiction: "SH"
 	},
@@ -6303,7 +11348,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "HB"
 	},
 	"VerfGG 1982 HH": {
-		title: "Gesetz \u00fcber das Hamburgische Verfassungsgericht\nin der Fassung",
+		title: "Gesetz \u00fcber das Hamburgische Verfassungsgericht",
 		slug: "VerfGG_HA_1982",
 		jurisdiction: "HH"
 	},
@@ -6342,15 +11387,50 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "VerfSchG-LSA",
 		jurisdiction: "ST"
 	},
+	VergStatVO: {
+		title: "Vergabestatistikverordnung",
+		slug: "VergStatVO",
+		jurisdiction: "DE"
+	},
 	"VerkG BW": {
 		title: "Verk\u00fcndungsgesetz",
 		slug: "VerkG",
 		jurisdiction: "BW"
 	},
+	VerlG: {
+		title: "Gesetz \u00fcber das Verlagsrecht",
+		slug: "VerlG",
+		jurisdiction: "DE"
+	},
+	VermAnlG: {
+		title: "Verm\u00f6gensanlagengesetz",
+		slug: "VermAnlG",
+		jurisdiction: "DE"
+	},
+	VermG: {
+		title: "Verm\u00f6gensgesetz",
+		slug: "VermG",
+		jurisdiction: "DE"
+	},
 	"VermG BW": {
 		title: "Vermessungsgesetz f\u00fcr Baden-W\u00fcrttemberg",
 		slug: "VermG",
 		jurisdiction: "BW"
+	},
+	"Vermiet- und Verleih-RL": {
+		title: "Vermiet- und Verleihrichtlinie",
+		slug: "Vermiet-_und_Verleih-RL",
+		jurisdiction: "EU"
+	},
+	VermVV: {
+		title: "Verm\u00f6gensverzeichnisverordnung",
+		slug: "VermVV",
+		jurisdiction: "DE"
+	},
+	VerpackDG: {
+		title: "Verpackungsrecht-Durchf\u00fchrungsgesetz",
+		slug: "VerpackDG",
+		jurisdiction: "DE"
 	},
 	VersammlG: {
 		title: "Versammlungsgesetz",
@@ -6388,14 +11468,39 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "NW"
 	},
 	"VersGZuV BW": {
-		title: "Verordnung des Innenministeriums\n\u00fcber Zust\u00e4ndigkeiten nach dem Versammlungsgesetz",
+		title: "Verordnung des Innenministeriums \u00fcber Zust\u00e4ndigkeiten nach dem Versammlungsgesetz",
 		slug: "VersGZuV",
 		jurisdiction: "BW"
+	},
+	VersMedV: {
+		title: "Versorgungsmedizin-Verordnung",
+		slug: "VersMedV",
+		jurisdiction: "DE"
+	},
+	"VersStG 2021": {
+		title: "Versicherungsteuergesetz",
+		slug: "VersStG_2021",
+		jurisdiction: "DE"
 	},
 	VerstV: {
 		title: "Versteigererverordnung",
 		slug: "VerstV",
 		jurisdiction: "DE"
+	},
+	VersVergV: {
+		title: "Versicherungs-Verg\u00fctungsverordnung",
+		slug: "VersVergV",
+		jurisdiction: "DE"
+	},
+	VersVermV: {
+		title: "Versicherungsvermittlungsverordnung",
+		slug: "VersVermV",
+		jurisdiction: "DE"
+	},
+	"Verwaiste-Werke-RL": {
+		title: "Richtlinie \u00fcber verwaiste Werke",
+		slug: "Verwaiste-Werke-RL",
+		jurisdiction: "EU"
 	},
 	"VerwGebVO SH": {
 		title: "Verwaltungsgeb\u00fchrenverordnung",
@@ -6407,10 +11512,20 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "VfGHG",
 		jurisdiction: "BY"
 	},
+	"VG-RL": {
+		title: "Verwertungsgesellschaften-Richtlinie",
+		slug: "VG-RL",
+		jurisdiction: "EU"
+	},
 	"VGemO BY": {
 		title: "Verwaltungsgemeinschaftsordnung",
 		slug: "VGemO",
 		jurisdiction: "BY"
+	},
+	VGG: {
+		title: "Verwertungsgesellschaftengesetz",
+		slug: "VGG",
+		jurisdiction: "DE"
 	},
 	"VGHG RP": {
 		title: "Landesgesetz \u00fcber den Verfassungsgerichtshof",
@@ -6442,6 +11557,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "VIVBVEG",
 		jurisdiction: "NW"
 	},
+	VkBkmG: {
+		title: "Verk\u00fcndungs- und Bekanntmachungsgesetz",
+		slug: "VkBkmG",
+		jurisdiction: "DE"
+	},
 	"VKO HH": {
 		title: "Vollstreckungskostenordnung",
 		slug: "VKO",
@@ -6457,6 +11577,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "VO_VwVG_NRW",
 		jurisdiction: "NW"
 	},
+	"VOB A": {
+		title: "Vergabe- und Vertragsordnung f\u00fcr Bauleistungen Teil A",
+		slug: "VOB_A",
+		jurisdiction: "DE"
+	},
 	"VolksentscheidG HB": {
 		title: "Gesetz \u00fcber das Verfahren beim Volksentscheid",
 		slug: "VolksentscheidG",
@@ -6467,25 +11592,70 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "VollzBeaVO",
 		jurisdiction: "NI"
 	},
+	"VorVfG NW": {
+		title: "Vorschaltverfahrengesetz",
+		slug: "VorVfG_NRW",
+		jurisdiction: "NW"
+	},
 	"VSG NW": {
 		title: "Verfassungsschutzgesetz Nordrhein-Westfalen",
 		slug: "VSG_NRW",
 		jurisdiction: "NW"
+	},
+	"VSt\u00e4ttV BY": {
+		title: "Versammlungsst\u00e4ttenverordnung",
+		slug: "VSt\u00e4ttV",
+		jurisdiction: "BY"
 	},
 	"VSt\u00e4ttVO BW": {
 		title: "Versammlungsst\u00e4ttenverordnung",
 		slug: "VSt\u00e4ttVO",
 		jurisdiction: "BW"
 	},
+	"VSt\u00e4ttVO HH": {
+		title: "Versammlungsst\u00e4ttenverordnung",
+		slug: "VSt\u00e4ttVO",
+		jurisdiction: "HH"
+	},
 	"Vst\u00e4ttVO MV": {
 		title: "Versammlungsst\u00e4ttenverordnung",
 		slug: "Vst\u00e4ttVO_M-V",
 		jurisdiction: "MV"
 	},
+	"VSt\u00e4ttVO RP": {
+		title: "Versammlungsst\u00e4ttenverordnung",
+		slug: "VSt\u00e4ttVO",
+		jurisdiction: "RP"
+	},
+	"VSt\u00e4ttVO SH": {
+		title: "Versammlungsst\u00e4ttenverordnung",
+		slug: "VSt\u00e4ttVO",
+		jurisdiction: "SH"
+	},
+	"VSt\u00e4ttVO SL": {
+		title: "Versammlungsst\u00e4ttenverordnung",
+		slug: "VSt\u00e4ttVO",
+		jurisdiction: "SL"
+	},
+	"VSt\u00e4ttVO ST": {
+		title: "Versammlungsst\u00e4ttenverordnung",
+		slug: "VSt\u00e4ttVO",
+		jurisdiction: "ST"
+	},
 	VStGB: {
 		title: "V\u00f6lkerstrafgesetzbuch",
 		slug: "VStGB",
 		jurisdiction: "DE"
+	},
+	VSVgV: {
+		title: "Vergabeverordnung Verteidigung und Sicherheit",
+		slug: "VSVgV",
+		jurisdiction: "DE"
+	},
+	VVA: {
+		title: "Verordnung 1013/2006 \u00fcber die Verbringung von Abf\u00e4llen",
+		slug: "VVA",
+		jurisdiction: "EU"
 	},
 	VVG: {
 		title: "Versicherungsvertragsgesetz",
@@ -6495,11 +11665,6 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"VVG-InfoV": {
 		title: "VVG-Informationspflichtenverordnung",
 		slug: "VVG-InfoV",
-		jurisdiction: "DE"
-	},
-	VVGEG: {
-		title: "Einf\u00fchrungsgesetz zum Versicherungsvertragsgesetz",
-		slug: "VVGEG",
 		jurisdiction: "DE"
 	},
 	"VVKVO SH": {
@@ -6513,7 +11678,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "ST"
 	},
 	"VwBehG HH": {
-		title: "Gesetz \u00fcber Verwaltungsbeh\u00f6rden\nin der Fassung",
+		title: "Gesetz \u00fcber Verwaltungsbeh\u00f6rden",
 		slug: "VwBehG_HA",
 		jurisdiction: "HH"
 	},
@@ -6528,7 +11693,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "DE"
 	},
 	"VwGOAG HH": {
-		title: "Gesetz zur Ausf\u00fchrung der Verwaltungsgerichtsordnung\nvom 21. Januar 1960",
+		title: "Gesetz zur Ausf\u00fchrung der Verwaltungsgerichtsordnung",
 		slug: "VwGOAG_HA",
 		jurisdiction: "HH"
 	},
@@ -6551,6 +11716,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		title: "Gesetz \u00fcber den Landeswohlfahrtsverband Hessen",
 		slug: "VwMiStufG_HE_1953",
 		jurisdiction: "HE"
+	},
+	"VwV-StVO": {
+		title: "Verwaltungsvorschrift zur Stra\u00dfenverkehrs-Ordnung",
+		slug: "VwV-StVO",
+		jurisdiction: "DE"
 	},
 	VwVfG: {
 		title: "Verwaltungsverfahrensgesetz",
@@ -6617,6 +11787,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "VwZVG",
 		jurisdiction: "BY"
 	},
+	VZOG: {
+		title: "Verm\u00f6genszuordnungsgesetz",
+		slug: "VZOG",
+		jurisdiction: "DE"
+	},
 	"WaffFVerbotV HH": {
 		title: "Verordnung \u00fcber das Verbot des F\u00fchrens von Waffen und gef\u00e4hrlichen Gegenst\u00e4nden",
 		slug: "WaffFVerbotV_HA",
@@ -6627,8 +11802,28 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "WaffG",
 		jurisdiction: "DE"
 	},
+	"WaffGDVO NW": {
+		title: "Verordnung zur Durchf\u00fchrung des Waffengesetzes",
+		slug: "WaffGDVO_NRW",
+		jurisdiction: "NW"
+	},
+	WaffRG: {
+		title: "Waffenregistergesetz",
+		slug: "WaffRG",
+		jurisdiction: "DE"
+	},
+	WaffRGDV: {
+		title: "Waffenregistergesetz-Durchf\u00fchrungsverordnung",
+		slug: "WaffRGDV",
+		jurisdiction: "DE"
+	},
+	WahlPrG: {
+		title: "Wahlpr\u00fcfungsgesetz",
+		slug: "WahlPrG",
+		jurisdiction: "DE"
+	},
 	"WahlPrG 2002 HE": {
-		title: "Wahlpr\u00fcfungsgesetz\nin der Fassung der Bekanntmachung",
+		title: "Wahlpr\u00fcfungsgesetz",
 		slug: "WahlPrG_HE_2002",
 		jurisdiction: "HE"
 	},
@@ -6647,10 +11842,40 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "WaStrG",
 		jurisdiction: "DE"
 	},
+	"WBG SH": {
+		title: "Weiterbildungsgesetz Schleswig-Holstein",
+		slug: "WBG",
+		jurisdiction: "SH"
+	},
+	WBO: {
+		title: "Wehrbeschwerdeordnung",
+		slug: "WBO",
+		jurisdiction: "DE"
+	},
+	WBVG: {
+		title: "Wohn- und Betreuungsvertragsgesetz",
+		slug: "WBVG",
+		jurisdiction: "DE"
+	},
+	WDO: {
+		title: "Wehrdisziplinarordnung",
+		slug: "WDO",
+		jurisdiction: "DE"
+	},
 	WEG: {
 		title: "Wohnungseigentumsgesetz",
 		slug: "WEG",
 		jurisdiction: "DE"
+	},
+	"Werbe-RL": {
+		title: "Richtlinie 2006/114 \u00fcber irref\u00fchrende und vergleichende Werbung",
+		slug: "Werbe-RL",
+		jurisdiction: "EU"
+	},
+	"WFNG NW": {
+		title: "Gesetz zur F\u00f6rderung und Nutzung von Wohnraum f\u00fcr das Land Nordrhein-Westfalen",
+		slug: "WFNG_NRW",
+		jurisdiction: "NW"
 	},
 	WG: {
 		title: "Wechselgesetz",
@@ -6672,6 +11897,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "WHG",
 		jurisdiction: "DE"
 	},
+	"Whistleblower-RL": {
+		title: "Whistleblower-Richtlinie",
+		slug: "Whistleblower-RL",
+		jurisdiction: "EU"
+	},
 	"WiBeZustVO SH": {
 		title: "Landesverordnung \u00fcber die Zust\u00e4ndigkeit f\u00fcr Widerspruchsbescheide",
 		slug: "WiBeZustVO",
@@ -6680,6 +11910,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	WindBG: {
 		title: "Windenergiefl\u00e4chenbedarfsgesetz",
 		slug: "WindBG",
+		jurisdiction: "DE"
+	},
+	WindSeeG: {
+		title: "Windenergie-auf-See-Gesetz",
+		slug: "WindSeeG",
 		jurisdiction: "DE"
 	},
 	WissZeitVG: {
@@ -6697,29 +11932,69 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "WO",
 		jurisdiction: "DE"
 	},
+	"WoBauG2\u00c4ndG": {
+		title: "Gesetz zur \u00c4nderung des Zweiten Wohnungsbaugesetzes, anderer wohnungsbaurechtlicher Vorschriften und \u00fcber die R\u00fcckerstattung von Baukostenzusch\u00fcssen",
+		slug: "WoBauG2\u00c4ndG",
+		jurisdiction: "DE"
+	},
+	WoBindG: {
+		title: "Wohnungsbindungsgesetz",
+		slug: "WoBindG",
+		jurisdiction: "DE"
+	},
+	WoFG: {
+		title: "Wohnraumf\u00f6rderungsgesetz",
+		slug: "WoFG",
+		jurisdiction: "DE"
+	},
+	WoFlV: {
+		title: "Wohnfl\u00e4chenverordnung",
+		slug: "WoFlV",
+		jurisdiction: "DE"
+	},
 	WoGG: {
 		title: "Wohngeldgesetz",
 		slug: "WoGG",
 		jurisdiction: "DE"
 	},
+	"WohnStG NW": {
+		title: "Wohnraumst\u00e4rkungsgesetz",
+		slug: "WohnStG",
+		jurisdiction: "NW"
+	},
+	"WoPG 1996": {
+		title: "Wohnungsbau-Pr\u00e4miengesetz",
+		slug: "WoPG_1996",
+		jurisdiction: "DE"
+	},
 	"WoSchG\u00a79Abs1V 2018 HH": {
-		title: "Verordnung \u00fcber die Feststellung einer Gef\u00e4hrdungslage nach \u00a7\u00a09 Absatz\u00a01 des Hamburgischen Wohnraumschutzgesetzes",
+		title: "Verordnung \u00fcber die Feststellung einer Gef\u00e4hrdungslage nach \u00a7 9 Absatz 1 des Hamburgischen Wohnraumschutzgesetzes",
 		slug: "WoSchG\u00a79Abs1V_HA_2018",
 		jurisdiction: "HH"
-	},
-	"WoVErG BE": {
-		title: "Gesetz zur Errichtung der \u201eSicheres Wohnen \u2013 Beteiligung, Beratung, Pr\u00fcfung \u2013 Anstalt \u00f6ffentlichen Rechts\u201c",
-		slug: "WoVErG_BE",
-		jurisdiction: "BE"
 	},
 	WoVermRG: {
 		title: "Gesetz zur Regelung der Wohnungsvermittlung",
 		slug: "WoVermRG",
 		jurisdiction: "DE"
 	},
+	WPflG: {
+		title: "Wehrpflichtgesetz",
+		slug: "WPflG",
+		jurisdiction: "DE"
+	},
+	WPG: {
+		title: "W\u00e4rmeplanungsgesetz",
+		slug: "WPG",
+		jurisdiction: "DE"
+	},
 	WpHG: {
 		title: "Wertpapierhandelsgesetz",
 		slug: "WpHG",
+		jurisdiction: "DE"
+	},
+	WpIG: {
+		title: "Wertpapierinstitutsgesetz",
+		slug: "WpIG",
 		jurisdiction: "DE"
 	},
 	WPO: {
@@ -6737,8 +12012,48 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "WPr\u00fcfG_LSA",
 		jurisdiction: "ST"
 	},
+	"Wp\u00dcG": {
+		title: "Wertpapiererwerbs- und \u00dcbernahmegesetz",
+		slug: "Wp\u00dcG",
+		jurisdiction: "DE"
+	},
+	"Wp\u00dcGAngebV": {
+		title: "Wp\u00dcG-Angebotsverordnung",
+		slug: "Wp\u00dcGAngebV",
+		jurisdiction: "DE"
+	},
+	WRegG: {
+		title: "Wettbewerbsregistergesetz",
+		slug: "WRegG",
+		jurisdiction: "DE"
+	},
+	WRMG: {
+		title: "Wasch- und Reinigungsmittelgesetz",
+		slug: "WRMG",
+		jurisdiction: "DE"
+	},
+	WRV: {
+		title: "Die Verfassung des Deutschen Reichs",
+		slug: "WRV",
+		jurisdiction: "DE"
+	},
+	"WRV 1919": {
+		title: "Weimarer Reichsverfassung (1919)",
+		slug: "WRV_1919",
+		jurisdiction: "DE"
+	},
+	WStBG: {
+		title: "Wirtschaftsstabilisierungsbeschleunigungsgesetz",
+		slug: "WStBG",
+		jurisdiction: "DE"
+	},
+	WStG: {
+		title: "Wehrstrafgesetz",
+		slug: "WStG",
+		jurisdiction: "DE"
+	},
 	"WUAusrSt\u00e4rkG BE": {
-		title: "Gesetz zur sozialen Ausrichtung und St\u00e4rkung\nder landeseigenen Wohnungsunternehmen\nf\u00fcr eine langfristig gesicherte Wohnraumversorgung",
+		title: "Gesetz zur sozialen Ausrichtung und St\u00e4rkung der landeseigenen Wohnungsunternehmen f\u00fcr eine langfristig gesicherte Wohnraumversorgung",
 		slug: "WUAusrSt\u00e4rkG_BE",
 		jurisdiction: "BE"
 	},
@@ -6747,14 +12062,39 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		slug: "ZAG",
 		jurisdiction: "DE"
 	},
+	ZerlG: {
+		title: "Zerlegungsgesetz",
+		slug: "ZerlG",
+		jurisdiction: "DE"
+	},
+	ZHG: {
+		title: "Gesetz \u00fcber die Aus\u00fcbung der Zahnheilkunde",
+		slug: "ZHG",
+		jurisdiction: "DE"
+	},
+	"ZIdPr\u00fcfV": {
+		title: "Zahlungskonto-Identit\u00e4tspr\u00fcfungsverordnung",
+		slug: "ZIdPr\u00fcfV",
+		jurisdiction: "DE"
+	},
+	ZKDSG: {
+		title: "Zugangskontrolldiensteschutz-Gesetz",
+		slug: "ZKDSG",
+		jurisdiction: "DE"
+	},
+	ZollV: {
+		title: "Zollverordnung",
+		slug: "ZollV",
+		jurisdiction: "DE"
+	},
+	ZollVG: {
+		title: "Zollverwaltungsgesetz",
+		slug: "ZollVG",
+		jurisdiction: "DE"
+	},
 	ZPO: {
 		title: "Zivilprozessordnung",
 		slug: "ZPO",
-		jurisdiction: "DE"
-	},
-	ZPOEG: {
-		title: "Gesetz, betreffend die Einf\u00fchrung der Zivilproze\u00dfordnung",
-		slug: "ZPOEG",
 		jurisdiction: "DE"
 	},
 	ZSHG: {
@@ -6788,7 +12128,7 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 		jurisdiction: "BY"
 	},
 	"ZustVO GewAIR ST": {
-		title: "Verordnung \u00fcber die Regelung von Zust\u00e4ndigkeiten im\nImmissionsschutz-, Gewerbe- und Arbeitsschutzrecht sowie in anderen Rechtsgebieten",
+		title: "Verordnung \u00fcber die Regelung von Zust\u00e4ndigkeiten im Immissionsschutz-, Gewerbe- und Arbeitsschutzrecht sowie in anderen Rechtsgebieten",
 		slug: "ZustVO_GewAIR",
 		jurisdiction: "ST"
 	},
@@ -6800,6 +12140,11 @@ export const gesetzeCoGesetze: Record<string, GesetzeCoGesetz> = {
 	"ZustVO-NPOG NI": {
 		title: "Verordnung \u00fcber Zust\u00e4ndigkeiten auf verschiedenen Gebieten der Gefahrenabwehr",
 		slug: "ZustVO-NPOG",
+		jurisdiction: "NI"
+	},
+	"ZustVO-Wirtschaft NI": {
+		title: "Verordnung \u00fcber Zust\u00e4ndigkeiten auf dem Gebiet des Wirtschaftsrechts sowie in anderen Rechtsgebieten",
+		slug: "ZustVO-Wirtschaft",
 		jurisdiction: "NI"
 	},
 	ZVG: {
